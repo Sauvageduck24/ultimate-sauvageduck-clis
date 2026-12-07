@@ -1,17 +1,38 @@
 # Checklist del cat?logo
 
-309 propuestas originales. Una marca indica una primera implementaci?n.
+309 propuestas originales. Las herramientas implementadas aparecen primero en `Done`; despu?s se conserva el cat?logo pendiente por categor?as.
 
-## Primera entrega
+## Done
 
 - [x] [wallapop-cli](clis/wallapop)
 - [x] [boe-cli](clis/boe)
 - [x] [autodoc-cli](clis/autodoc)
-
-## Proyectos UMA
-
 - [x] [CLI-CV-UMA](clis/uma)
 - [x] [CLI-CV-UMA-UNCHAINED](clis/uma_unchained)
+- [x] [partsouq-cli](clis/partsouq) | Partsouq | Consultar despieces y referencias OEM (inicial: enlace de consulta por OEM)
+- [x] [realoem-cli](clis/realoem) | RealOEM | Consultar referencias BMW (inicial: enlace de consulta BMW)
+- [x] [ovoko-cli](clis/ovoko) | Ovoko | Comparar recambios usados europeos (inicial: busqueda manual por OEM)
+- [x] [cochesnet-cli](clis/cochesnet) | Coches.net | Analizar precios de vehículos (inicial: enlaces y estadisticas locales)
+- [x] [autoscout24-cli](clis/autoscout24) | AutoScout24 | Comparar vehículos europeos (inicial: enlaces y comparacion local)
+- [x] [mobile-de-cli](clis/mobile_de) | Mobile.de | Detectar oportunidades de importación (inicial: acceso manual y suma de costes conocidos)
+- [x] [rastreator-cli](clis/rastreator) | Rastreator | Comparar seguros y servicios (inicial: comparador web y presupuestos propios en CSV)
+- [x] [insurance-renewal-cli](clis/insurance_renewal) | Multiplataforma | Controlar vencimientos y renovaciones
+- [x] [insurance-compare-cli](clis/insurance_compare) | Multiplataforma | Comparar precios y exclusiones
+- [x] [maintenance-cli](clis/maintenance) | Multimarca | Generar planes de mantenimiento
+- [x] [fuel-spain-cli](clis/fuel_spain) | MITECO | Consultar precios de combustible
+- [x] [idealista-cli](clis/idealista) | Idealista | Analizar anuncios inmobiliarios (inicial: busqueda manual y comparacion local por m2)
+- [x] [catastro-cli](clis/catastro) | Catastro | Consultar referencias y superficies
+- [x] [boe-subastas-cli](clis/boe_subastas) | BOE | Detectar subastas de bienes
+- [x] [borme-cli](clis/boe) mediante boe daily --gazette borme
+- [x] [contratacion-cli](clis/contratacion) | Plataforma de Contratación | Detectar licitaciones públicas (inicial: lectura de una pagina Atom o copia local)
+- [x] [ine-cli](clis/ine) | INE | Consultar estadísticas
+- [x] [eurostat-cli](clis/eurostat) | Eurostat | Analizar datos europeos
+- [x] [datosgob-cli](clis/datosgob) | Datos.gob.es | Descubrir datasets públicos
+- [x] [uma-campus-cli](clis/uma) mediante el subm?dulo oficial del proyecto
+- [x] [academic-deadlines-cli](clis/academic_deadlines) | Multiplataforma | Unificar fechas de entrega
+- [x] [automotive-unified-cli](clis/automotive_unified) | Multiplataforma | Unificar catálogos y comparar recambios por OEM (inicial: enlaces y comparacion local por OEM)
+
+## Pendientes
 
 ## AUTOMOCIÓN: RECAMBIOS Y CATÁLOGOS
 
@@ -25,11 +46,9 @@
 - [ ] spareto-cli | Spareto | Buscar referencias y fabricantes
 - [ ] trodo-cli | Trodo | Comparar piezas compatibles
 - [ ] tecdoc-cli | TecDoc | Consultar catálogo y equivalencias
-- [x] [partsouq-cli](clis/partsouq) | Partsouq | Consultar despieces y referencias OEM (inicial: enlace de consulta por OEM)
 - [ ] 7zap-cli | 7zap | Consultar catálogos de fabricantes
 - [ ] catcar-cli | Catcar | Buscar diagramas y referencias
 - [ ] nemigaparts-cli | Nemiga Parts | Consultar despieces OEM
-- [x] [realoem-cli](clis/realoem) | RealOEM | Consultar referencias BMW (inicial: enlace de consulta BMW)
 - [ ] ilcats-cli | ILCATS | Consultar catálogos de piezas
 - [ ] amayama-cli | Amayama | Buscar recambios originales japoneses
 - [ ] rockauto-cli | RockAuto | Comparar recambios internacionales
@@ -54,16 +73,12 @@
 - [ ] desguaceslatorre-cli | Desguaces La Torre | Consultar stock de piezas
 - [ ] desguacesmelli-cli | Desguaces Melli | Buscar recambios usados
 - [ ] rodes-cli | RO-DES | Localizar piezas entre desguaces
-- [x] [ovoko-cli](clis/ovoko) | Ovoko | Comparar recambios usados europeos (inicial: busqueda manual por OEM)
 - [ ] bparts-cli | B-Parts | Buscar piezas originales usadas
 - [ ] opisto-cli | Opisto | Consultar desguaces franceses
 - [ ] proxyparts-cli | ProxyParts | Comparar piezas usadas
 - [ ] autoparts24-cli | Autoparts24 | Buscar recambios de desguace europeos
 - [ ] milanuncios-cli | Milanuncios | Detectar anuncios por filtros
 - [ ] ebay-motors-cli | eBay Motors | Comparar recambios y subastas
-- [x] [cochesnet-cli](clis/cochesnet) | Coches.net | Analizar precios de vehículos (inicial: enlaces y estadisticas locales)
-- [x] [autoscout24-cli](clis/autoscout24) | AutoScout24 | Comparar vehículos europeos (inicial: enlaces y comparacion local)
-- [x] [mobile-de-cli](clis/mobile_de) | Mobile.de | Detectar oportunidades de importación (inicial: acceso manual y suma de costes conocidos)
 - [ ] autocasion-cli | Autocasión | Analizar ofertas de vehículos
 - [ ] motorflash-cli | Motorflash | Analizar inventarios de concesionarios
 - [ ] flexicar-cli | Flexicar | Monitorizar precios de vehículos
@@ -112,7 +127,6 @@
 
 ## COMPARADORES DE SEGUROS Y SERVICIOS
 
-- [x] [rastreator-cli](clis/rastreator) | Rastreator | Comparar seguros y servicios (inicial: comparador web y presupuestos propios en CSV)
 - [ ] acierto-cli | Acierto | Comparar presupuestos de seguros
 - [ ] kelisto-cli | Kelisto | Comparar seguros, energía y telecomunicaciones
 - [ ] check24-cli | CHECK24 | Comparar seguros y productos
@@ -124,8 +138,6 @@
 - [ ] iahorro-cli | iAhorro | Comparar hipotecas
 - [ ] seguro-match-cli | Seguro Match | Comparar pólizas
 - [ ] insurance-pdf-cli | Multiplataforma | Extraer y normalizar condiciones de pólizas
-- [x] [insurance-renewal-cli](clis/insurance_renewal) | Multiplataforma | Controlar vencimientos y renovaciones
-- [x] [insurance-compare-cli](clis/insurance_compare) | Multiplataforma | Comparar precios y exclusiones
 - [ ] insurance-claims-cli | Multiplataforma | Preparar documentación de siniestros
 
 ## DIAGNÓSTICO Y MANTENIMIENTO
@@ -150,43 +162,41 @@
 - [ ] identifix-cli | Identifix | Buscar soluciones documentadas a averías
 - [ ] obd2-cli | Adaptadores OBD-II | Leer sensores y códigos DTC
 - [ ] dtc-cli | Catálogos de averías | Interpretar códigos de error
-- [x] [maintenance-cli](clis/maintenance) | Multimarca | Generar planes de mantenimiento
 - [ ] vehicle-repair-cli | Multimarca | Estimar costes de reparación
-- [ ] vehicle-history-cli | Multimarca | Gestionar historial de mantenimiento
-- [ ] workshop-invoice-cli | Multimarca | Analizar presupuestos de talleres
+- [x] [vehicle-history-cli](clis/vehicle_history) | Multimarca | Gestionar historial de mantenimiento (inicial: validaci?n CSV local)
+- [x] [workshop-invoice-cli](clis/workshop_invoice) | Multimarca | Analizar presupuestos de talleres (inicial: suma de conceptos en CSV)
 - [ ] car-manual-cli | Manuales técnicos | Buscar instrucciones y especificaciones
 
 ## VEHÍCULOS, ITV, COMBUSTIBLE Y TRANSPORTE
 
 - [ ] dgt-cli | DGT | Consultar información y trámites autorizados
 - [ ] midgt-cli | miDGT | Consultar documentación propia
-- [ ] dgt-opendata-cli | DGT Datos Abiertos | Analizar matriculaciones y tráfico
+- [x] [dgt-opendata-cli](clis/dgt_data) | DGT Datos Abiertos | Analizar matriculaciones y tr?fico (inicial: enlaces al cat?logo estatal)
 - [ ] carfax-cli | CARFAX | Procesar historiales contratados
 - [ ] carvertical-cli | carVertical | Analizar informes de vehículos
 - [ ] autodna-cli | autoDNA | Procesar historiales
-- [ ] nhtsa-cli | NHTSA | Decodificar VIN y consultar campañas
-- [ ] eu-recalls-cli | Safety Gate | Consultar alertas y retiradas
+- [x] [nhtsa-cli](clis/nhtsa) | NHTSA | Decodificar VIN (inicial: consulta del API p?blico vPIC)
+- [x] [eu-recalls-cli](clis/eu_recalls) | Safety Gate | Consultar alertas y retiradas (inicial: enlaces oficiales)
 - [ ] veiasa-cli | VEIASA | Consultar disponibilidad de ITV en Andalucía
 - [ ] applus-itv-cli | Applus+ | Consultar centros y citas
 - [ ] tuv-itv-cli | TÜV Rheinland | Consultar servicios ITV
 - [ ] itv-monitor-cli | Multiplataforma | Detectar disponibilidad de citas
-- [x] [fuel-spain-cli](clis/fuel_spain) | MITECO | Consultar precios de combustible
 - [ ] repsol-cli | Repsol | Consultar estaciones y servicios
 - [ ] moeve-cli | Moeve | Consultar estaciones y precios
 - [ ] bp-cli | BP | Localizar estaciones
 - [ ] ballenoil-cli | Ballenoil | Comparar precios
 - [ ] petroprix-cli | Petroprix | Localizar gasolineras económicas
 - [ ] electromaps-cli | Electromaps | Consultar puntos de recarga
-- [ ] openchargemap-cli | Open Charge Map | Localizar cargadores eléctricos
+- [x] [openchargemap-cli](clis/ev_chargers) | Open Charge Map | Localizar cargadores el?ctricos (inicial: b?squeda API con clave propia)
 - [ ] chargemap-cli | Chargemap | Planificar recargas
 - [ ] telpark-cli | Telpark | Consultar aparcamientos y tarifas
 - [ ] elparking-cli | ElParking | Consultar aparcamientos
-- [ ] vehicle-cost-cli | Multiplataforma | Calcular coste total de propiedad
+- [x] [vehicle-cost-cli](clis/vehicle_cost) | Multiplataforma | Calcular coste total de propiedad (inicial: c?lculo con cifras propias)
 - [ ] vehicle-tax-cli | Ayuntamientos | Calcular impuestos de circulación
 
 ## NEUMÁTICOS Y EQUIPAMIENTO
 
-- [ ] neumaticosonline-cli | Neumáticos Online | Comparar neumáticos
+- [x] [neumaticosonline-cli](clis/tire_compare) | Neum?ticos Online | Comparar neum?ticos (inicial: comparaci?n local CSV)
 - [ ] muchoneumatico-cli | Muchoneumático | Consultar precios y medidas
 - [ ] oponeo-cli | Oponeo | Comparar neumáticos compatibles
 - [ ] popgom-cli | Popgom | Comparar neumáticos y montaje
@@ -231,7 +241,6 @@
 
 ## INMOBILIARIA Y SUBASTAS
 
-- [x] [idealista-cli](clis/idealista) | Idealista | Analizar anuncios inmobiliarios (inicial: busqueda manual y comparacion local por m2)
 - [ ] fotocasa-cli | Fotocasa | Comparar precios por zona
 - [ ] pisoscom-cli | Pisos.com | Detectar cambios de precio
 - [ ] habitaclia-cli | Habitaclia | Analizar mercado inmobiliario
@@ -242,8 +251,6 @@
 - [ ] aliseda-cli | Aliseda | Consultar activos bancarios
 - [ ] altamira-cli | Altamira | Analizar propiedades
 - [ ] haya-cli | Haya | Consultar activos inmobiliarios
-- [x] [catastro-cli](clis/catastro) | Catastro | Consultar referencias y superficies
-- [x] [boe-subastas-cli](clis/boe_subastas) | BOE | Detectar subastas de bienes
 - [ ] escrapalia-cli | Escrapalia | Consultar subastas industriales
 - [ ] surplex-cli | Surplex | Buscar maquinaria en subasta
 - [ ] troostwijk-cli | Troostwijk | Analizar subastas industriales
@@ -252,18 +259,13 @@
 
 ## ADMINISTRACIÓN PÚBLICA Y EMPRESAS
 
-- [ ] boja-cli | BOJA | Consultar normativa andaluza
-- [x] [borme-cli](clis/boe) mediante boe daily --gazette borme
+- [x] [boja-cli](clis/boja) | BOJA | Consultar normativa andaluza (inicial: enlace de b?squeda)
 - [ ] bop-malaga-cli | BOP Málaga | Detectar anuncios y convocatorias
-- [x] [contratacion-cli](clis/contratacion) | Plataforma de Contratación | Detectar licitaciones públicas (inicial: lectura de una pagina Atom o copia local)
-- [ ] ted-cli | TED Europa | Consultar licitaciones europeas
+- [x] [ted-cli](clis/ted) | TED Europa | Consultar licitaciones europeas (inicial: enlaces de b?squeda)
 - [ ] bdns-cli | BDNS | Buscar subvenciones
 - [ ] cdti-cli | CDTI | Detectar ayudas tecnológicas
 - [ ] enisa-cli | ENISA | Consultar financiación empresarial
 - [ ] redes-cli | Red.es | Detectar programas de ayudas
-- [x] [ine-cli](clis/ine) | INE | Consultar estadísticas
-- [x] [eurostat-cli](clis/eurostat) | Eurostat | Analizar datos europeos
-- [x] [datosgob-cli](clis/datosgob) | Datos.gob.es | Descubrir datasets públicos
 - [ ] informa-cli | Informa | Consultar información empresarial contratada
 - [ ] einforma-cli | eInforma | Analizar información empresarial
 - [ ] axesor-cli | Axesor | Consultar informes empresariales
@@ -334,7 +336,6 @@
 
 ## UNIVERSIDAD Y EDUCACIÓN
 
-- [x] [uma-campus-cli](clis/uma) mediante el subm?dulo oficial del proyecto
 - [ ] uma-duma-cli | DUMA | Consultar información académica
 - [ ] moodle-agent-cli | Moodle | Gestionar asignaturas y actividades
 - [ ] blackboard-cli | Blackboard | Consultar contenidos
@@ -349,11 +350,9 @@
 - [ ] researchgate-cli | ResearchGate | Consultar publicaciones accesibles
 - [ ] coursera-cli | Coursera | Gestionar cursos
 - [ ] udemy-cli | Udemy | Organizar formación
-- [x] [academic-deadlines-cli](clis/academic_deadlines) | Multiplataforma | Unificar fechas de entrega
 
 ## PROYECTOS TRANSVERSALES ADICIONALES
 
-- [x] [automotive-unified-cli](clis/automotive_unified) | Multiplataforma | Unificar catálogos y comparar recambios por OEM (inicial: enlaces y comparacion local por OEM)
 - [ ] insurance-unified-cli | Multiplataforma | Normalizar y comparar ofertas aseguradoras
 - [ ] procurement-cli | Multiplataforma | Comparar proveedores, portes, disponibilidad y preparar pedidos
 - [ ] university-cli | Multiplataforma | Unificar calendarios, materiales y entregas académicas

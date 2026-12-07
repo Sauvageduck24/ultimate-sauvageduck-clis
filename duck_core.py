@@ -103,9 +103,10 @@ def dated_rows(files, label_key, date_key, start, days, *, source_key=None):
     return sorted(result)
 
 
-def public_json(url):
+def public_json(url, *, params=None, headers=None):
+    request_headers={"Accept": "application/json", **(headers or {})}
     try:
-        with requests.get(url, headers={"Accept": "application/json"}, timeout=(5, 20)) as response:
+        with requests.get(url, params=params, headers=request_headers, timeout=(5, 20)) as response:
             if response.status_code == 429:
                 raise click.ClickException("La API ha limitado las consultas. Inténtalo más tarde.")
             response.raise_for_status()
