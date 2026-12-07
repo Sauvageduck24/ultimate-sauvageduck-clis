@@ -18,7 +18,7 @@ PROVIDERS = {
 
 @click.group()
 def cli():
-    """Consulta por OEM en varios catálogos y compara costes propios."""
+    """Search several catalogs by OEM and compare user-provided costs."""
 
 
 @cli.command()
@@ -26,7 +26,7 @@ def cli():
 @click.option("--provider", type=click.Choice(PROVIDERS), multiple=True)
 @json_option
 def search(oem, provider, as_json):
-    """Devuelve enlaces para una referencia OEM común."""
+    """Return links for a shared OEM reference."""
     reference = canonical(oem)
     selected = provider or ("autodoc", "ovoko", "partsouq")
     emit([{"provider": name, "oem": reference, "url": PROVIDERS[name](reference)}

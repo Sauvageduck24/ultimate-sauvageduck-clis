@@ -19,6 +19,6 @@ def cli(file,as_json):
                 if km<0 or km<previous: raise click.ClickException(f"Fila {line}: el kilometraje debe ser no negativo y no decreciente.")
                 if not row["description"].strip(): raise click.ClickException(f"Fila {line}: description vac?a.")
                 previous=km; rows.append({"date":day.isoformat(),"odometer_km":km,"description":row["description"].strip()})
-    except (OSError,UnicodeError,csv.Error) as exc: raise click.ClickException("No se pudo leer el CSV UTF-8.") from exc
+    except (OSError,UnicodeError,csv.Error) as exc: raise click.ClickException("Could not read the UTF-8 CSV.") from exc
     emit({"count":len(rows),"events":rows},as_json)
 cli.help="Valida un historial de veh?culo en CSV local."

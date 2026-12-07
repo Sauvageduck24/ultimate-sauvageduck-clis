@@ -15,17 +15,17 @@ SEARCH = "https://es.wallapop.com/search"
 
 @click.group()
 def cli():
-    """Abre búsquedas y fichas de Wallapop."""
+    """Open Wallapop searches and item pages."""
 
 
 @cli.command()
-@click.option("--query", required=True, help="Términos de búsqueda.")
+@click.option("--query", required=True, help="Search terms.")
 @click.option("--min-price", type=click.FloatRange(min=0))
 @click.option("--max-price", type=click.FloatRange(min=0))
 @open_option
 @json_option
 def search(query, min_price, max_price, open_browser, as_json):
-    """Genera un enlace público con filtros de precio en euros."""
+    """Build a public link with price filters in euros."""
     url = listing_url(query, min_price, max_price)
     open_link(url, as_json, open_browser, query=query.strip())
 
@@ -46,7 +46,7 @@ def listing_url(query, min_price, max_price):
               default=lambda: Path.home() / ".ultimate-sauvageduck" / "wallapop.sqlite3")
 @click.pass_context
 def watch(ctx, db):
-    """Gestiona búsquedas propias almacenadas en el equipo."""
+    """Manage user-created searches stored locally."""
     ctx.obj = db
 
 
@@ -58,7 +58,7 @@ def watch(ctx, db):
 @json_option
 @click.pass_obj
 def save(db, name, query, min_price, max_price, as_json):
-    """Crea o actualiza una búsqueda local."""
+    """Create or update a local search."""
     url = listing_url(query, min_price, max_price)
     try:
         db.parent.mkdir(parents=True, exist_ok=True)
@@ -66,7 +66,7 @@ def save(db, name, query, min_price, max_price, as_json):
             conn.execute("CREATE TABLE IF NOT EXISTS searches (name TEXT PRIMARY KEY, url TEXT NOT NULL)")
             conn.execute("INSERT OR REPLACE INTO searches VALUES (?, ?)", (name, url))
     except (OSError, sqlite3.Error) as exc:
-        raise click.ClickException("No se pudo guardar la búsqueda local.") from exc
+        raise click.ClickException("Could not save the local search.") from exc
     emit({"name": name, "url": url}, as_json)
 
 
@@ -74,7 +74,7 @@ def save(db, name, query, min_price, max_price, as_json):
 @json_option
 @click.pass_obj
 def watch_list(db, as_json):
-    """Lista las búsquedas locales sin hacer peticiones."""
+    """List local searches without making network requests."""
     rows = []
     if db.exists():
         try:
@@ -83,7 +83,7 @@ def watch_list(db, as_json):
                     "SELECT name, url FROM searches ORDER BY name"
                 )]
         except sqlite3.Error as exc:
-            raise click.ClickException("No se pudo leer la base de búsquedas local.") from exc
+            raise click.ClickException("Could not read the local search database.") from exc
     emit(rows, as_json)
 
 
@@ -92,7 +92,7 @@ def watch_list(db, as_json):
 @open_option
 @json_option
 def item(url, open_browser, as_json):
-    """Valida un enlace público a un anuncio y permite abrirlo."""
+    """Validate a public listing link and optionally open it."""
     try:
         parsed = urlsplit(url)
         valid = (

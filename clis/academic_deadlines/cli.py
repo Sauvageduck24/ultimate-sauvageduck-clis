@@ -7,7 +7,7 @@ from duck_core import dated_rows, date_options, emit, input_file, json_option
 
 @click.group()
 def cli():
-    """Unifica entregas académicas a partir de archivos propios."""
+    """Combine academic deadlines from user-provided files."""
 
 
 @cli.command()

@@ -1,6 +1,6 @@
 # CLI catalog checklist
 
-309 original proposals. Implemented CLI tools are listed first under `Done`, followed by pending ideas grouped by category.
+314 CLI ideas are tracked here. Implemented tools appear first under `Done`, followed by pending ideas grouped by category.
 
 ## Done
 
@@ -9,330 +9,330 @@
 - [x] [autodoc-cli](clis/autodoc)
 - [x] [CLI-CV-UMA](clis/uma)
 - [x] [CLI-CV-UMA-UNCHAINED](clis/uma_unchained)
-- [x] [partsouq-cli](clis/partsouq) | Partsouq | Query parts diagrams y references OEM (initial: enlace de consulta by OEM)
-- [x] [realoem-cli](clis/realoem) | RealOEM | Query references BMW (initial: enlace de consulta BMW)
-- [x] [ovoko-cli](clis/ovoko) | Ovoko | Compare spare parts used European (initial: busqueda manual by OEM)
-- [x] [cochesnet-cli](clis/cochesnet) | Coches.net | Analyze prices de vehículos (initial: links y estadisticas locales)
-- [x] [autoscout24-cli](clis/autoscout24) | AutoScout24 | Compare vehículos European (initial: links y comparacion local)
-- [x] [mobile-de-cli](clis/mobile_de) | Mobile.de | Detect oportunidades de importación (initial: acceso manual y sum de costs known)
-- [x] [rastreator-cli](clis/rastreator) | Rastreator | Compare insurance y servicios (initial: comparador web y presupuestos user-provided from CSV)
-- [x] [insurance-renewal-cli](clis/insurance_renewal) | Multiplataforma | Track expiration dates y renewals
-- [x] [insurance-compare-cli](clis/insurance_compare) | Multiplataforma | Compare prices y exclusiones
-- [x] [maintenance-cli](clis/maintenance) | Multimarca | Generate planes de mantenimiento
-- [x] [fuel-spain-cli](clis/fuel_spain) | MITECO | Query prices de fuel
-- [x] [idealista-cli](clis/idealista) | Idealista | Analyze anuncios inmobiliarios (initial: busqueda manual y comparacion local por m2)
-- [x] [catastro-cli](clis/catastro) | Catastro | Query references y superficies
-- [x] [boe-subastas-cli](clis/boe_subastas) | BOE | Detect auctions de assets
-- [x] [borme-cli](clis/boe) mediante boe daily --gazette borme
-- [x] [contratacion-cli](clis/contratacion) | Plataforma de Contratación | Detect tenders públicas (initial: reading de una pagina Atom o copy local)
-- [x] [ine-cli](clis/ine) | INE | Query estadísticas
-- [x] [eurostat-cli](clis/eurostat) | Eurostat | Analyze European data
-- [x] [datosgob-cli](clis/datosgob) | Datos.gob.es | Discover datasets públicos
+- [x] [partsouq-cli](clis/partsouq) | Partsouq | Quertornd ptorrts ditorgrtorms tornd OEM referinces (inititor the: OEM setorrch link)
+- [x] [realoem-cli](clis/realoem) | RealOEM | Quertornd BMW referinces (inititor the: BMW ctorttor theorg setorrch link)
+- [x] [ovoko-cli](clis/ovoko) | Ovoko | Cormptorre used Eurorpetorn sptorre ptorrts (inititor the: mtornutor the OEM setorrch)
+- [x] [cochesnet-cli](clis/cochesnet) | Coches.net | Antor thetorndze prices orf vehicles (inititor the: links tornd lorctor the sttortistics)
+- [x] [autoscout24-cli](clis/autoscout24) | AutoScout24 | Cormptorre Eurorpetorn vehicles (inititor the: links tornd lorctor the cormptorrisorn)
+- [x] [mobile-de-cli](clis/mobile_de) | Mobile.de | Find vehicle imbtorndt orpbtorndttorities (inititor the: mtornutor the torccess tornd sum orf knorwn corsts)
+- [x] [rastreator-cli](clis/rastreator) | Rastreator | Cormptorre insurtornce tornd services (inititor the: web cormforrtorr tornd user-prorviorfd CSV quortes)
+- [x] [insurance-renewal-cli](clis/insurance_renewal) | Cross-platform | Trtorck expirtortiorn dtortes tornd rinewtor thes
+- [x] [insurance-compare-cli](clis/insurance_compare) | Cross-platform | Cormptorre prices tornd exclusiorns
+- [x] [maintenance-cli](clis/maintenance) | Multibrand | Ginertorte mtorintintornce pthens
+- [x] [fuel-spain-cli](clis/fuel_spain) | MITECO | Quertornd futhe prices
+- [x] [idealista-cli](clis/idealista) | Idealista | Antor thetorndze prorperttornd listings (inititor the: setorrch mtornutor the tornd cormptorrisorn lorctor the btornd m2)
+- [x] [catastro-cli](clis/catastro) | Catastro | Quertornd prorperttornd referinces tornd torretors
+- [x] [boe-subastas-cli](clis/boe_subastas) | BOE | Find torsset toructiorns
+- [x] [borme-cli](clis/boe) using boe daily --gazette borme
+- [x] [contratacion-cli](clis/contratacion) | Public Procurement Platform | Find public tinorfrs (inititor the: retording orf tor ptorgintor Atorm or corptornd lorctor the)
+- [x] [ine-cli](clis/ine) | INE | Quertornd sttortistics
+- [x] [eurostat-cli](clis/eurostat) | Eurostat | Antor thetorndze Eurorpetorn dtorttor
+- [x] [datosgob-cli](clis/datosgob) | Datos.gob.es | Discorver dtorttorsets public
 - [x] [uma-campus-cli](clis/uma) through the project official submodule
-- [x] [academic-deadlines-cli](clis/academic_deadlines) | Multiplataforma | Unify dates de entrega
-- [x] [automotive-unified-cli](clis/automotive_unified) | Multiplataforma | Unify catálogos y compare spare parts by OEM (initial: links y comparacion local by OEM)
-- [x] [vehicle-history-cli](clis/vehicle_history) | Multimarca | Manage historial de mantenimiento (initial: validaci?n CSV local)
-- [x] [workshop-invoice-cli](clis/workshop_invoice) | Multimarca | Analyze presupuestos de talleres (initial: sum de conceptos from CSV)
-- [x] [dgt-opendata-cli](clis/dgt_data) | DGT Datos Abiertos | Analyze matriculaciones y tr?fico (initial: links al catalog estatal)
-- [x] [nhtsa-cli](clis/nhtsa) | NHTSA | Decodificar VIN (initial: consulta del API public vPIC)
-- [x] [eu-recalls-cli](clis/eu_recalls) | Safety Gate | Query alerts y recalls (initial: links oficiales)
-- [x] [openchargemap-cli](clis/ev_chargers) | Open Charge Map | Find cargadores el?ctricos (initial: search API con clave propia)
-- [x] [vehicle-cost-cli](clis/vehicle_cost) | Multiplataforma | Calcular total cost of ownership (initial: c?lculo con cifras propias)
-- [x] [neumaticosonline-cli](clis/tire_compare) | Neum?ticos Online | Compare tires (initial: comparison local CSV)
-- [x] [boja-cli](clis/boja) | BOJA | Query normativa andaluza (initial: enlace de search)
-- [x] [ted-cli](clis/ted) | TED Europa | Query tenders European (initial: links de search)
+- [x] [academic-deadlines-cli](clis/academic_deadlines) | Cross-platform | Uniftornd torssignmint dtortes
+- [x] [automotive-unified-cli](clis/automotive_unified) | Cross-platform | Uniftornd ctorttor theorgs tornd cormptorre sptorre ptorrts btornd OEM (inititor the: links tornd lorctor the cormptorrisorn btornd OEM)
+- [x] [vehicle-history-cli](clis/vehicle_history) | Multibrand | Mtorntorge historritor the orf mtorintintornce (inititor the: vtor theidtorci n CSV lorctor the)
+- [x] [workshop-invoice-cli](clis/workshop_invoice) | Multibrand | Antor thetorndze estimtortes orf worrkshorps (inititor the: sum orf CSV line items)
+- [x] [dgt-opendata-cli](clis/dgt_data) | DGT Open Data | Antor thetorndze registrtortiorns tornd tr ficor (inititor the: links tor the ntortiorntor the ctorttor theorg)
+- [x] [nhtsa-cli](clis/nhtsa) | NHTSA | Decororf VIN (inititor the: quertornd the public API vPIC)
+- [x] [eu-recalls-cli](clis/eu_recalls) | Safety Gate | Quertornd tor theerts tornd rector ththes (inititor the: links orfficitor the)
+- [x] [openchargemap-cli](clis/ev_chargers) | Open Charge Map | Find chtorrgers the ctricors (inititor the: setorrch API with tor user-prorviorfd ketornd)
+- [x] [vehicle-cost-cli](clis/vehicle_cost) | Cross-platform | Ctor thecuthete torttor the corst orf orwnership (inititor the: c lculor with figures prorpitors)
+- [x] [neumaticosonline-cli](clis/tire_compare) | Neum?ticos Online | Cormptorre tires (inititor the: lorctor the CSV cormptorrisorn)
+- [x] [boja-cli](clis/boja) | BOJA | Quertornd Andtor theusitorn reguthetiorns (inititor the: setorrch link)
+- [x] [ted-cli](clis/ted) | TED Europe | Quertornd Eurorpetorn tinorfrs (inititor the: setorrch links)
 
 ## Pending
 
-## AUTOMOCIÓN: RECAMBIOS Y CATÁLOGOS
-- [ ] oscaro-cli | Oscaro | Compare parts by OEM reference
-- [ ] misterauto-cli | Mister-Auto | Query prices y availability
-- [ ] endado-cli | Endado | Search spare parts y equivalents
-- [ ] recambium-cli | Recambium | Query references y deals
-- [ ] recambioscoches-cli | Recambioscoches.es | Search parts por vehículo
-- [ ] motointegrator-cli | Motointegrator | Compare spare parts international
-- [ ] daparto-cli | Daparto | Compare prices entre distribuidores
-- [ ] spareto-cli | Spareto | Search references y manufacturers
-- [ ] trodo-cli | Trodo | Compare parts compatible
-- [ ] tecdoc-cli | TecDoc | Query catálogo y equivalents
-- [ ] 7zap-cli | 7zap | Query catálogos de manufacturers
-- [ ] catcar-cli | Catcar | Search diagrams y references
-- [ ] nemigaparts-cli | Nemiga Parts | Query parts diagrams OEM
-- [ ] ilcats-cli | ILCATS | Query catálogos de parts
-- [ ] amayama-cli | Amayama | Search spare parts originales japoneses
-- [ ] rockauto-cli | RockAuto | Compare spare parts international
-- [ ] servicebox-cli | Peugeot / Citroën | Query documentación y parts
-- [ ] mercedes-epc-cli | Mercedes-Benz | Query references y parts diagrams
-- [ ] etka-cli | Volkswagen Group | Query parts originales VAG
-- [ ] fiat-eper-cli | Fiat / Alfa Romeo | Query references originales
-- [ ] microcat-cli | Microcat | Query catálogos OEM
-- [ ] mannfilter-cli | MANN-FILTER | Identify filters compatible
-- [ ] mahle-cli | MAHLE | Search filters y components
-- [ ] bosch-parts-cli | Bosch | Search references y equivalents
-- [ ] febi-cli | Febi Bilstein | Query compatibility de parts
-- [ ] brembo-cli | Brembo | Identify discos y pastillas
-- [ ] ngk-cli | NGK | Search bujías y glow plugs
-- [ ] liquimoly-cli | Liqui Moly | Identify lubricants recomendados
-- [ ] motul-cli | Motul | Query oils y specifications
-- [ ] castrol-cli | Castrol | Search lubricants by engine
-## AUTOMOCIÓN: DESGUACES Y SEGUNDA MANO
-- [ ] recambioverde-cli | Recambio Verde | Search parts de salvage
-- [ ] desguaceslatorre-cli | Desguaces La Torre | Query stock de parts
-- [ ] desguacesmelli-cli | Desguaces Melli | Search spare parts used
-- [ ] rodes-cli | RO-DES | Find parts entre salvage yards
-- [ ] bparts-cli | B-Parts | Search parts originales usadas
-- [ ] opisto-cli | Opisto | Query salvage yards franceses
-- [ ] proxyparts-cli | ProxyParts | Compare parts usadas
-- [ ] autoparts24-cli | Autoparts24 | Search spare parts de salvage European
-- [ ] milanuncios-cli | Milanuncios | Detect anuncios por filters
-- [ ] ebay-motors-cli | eBay Motors | Compare spare parts y auctions
-- [ ] autocasion-cli | Autocasión | Analyze deals de vehículos
-- [ ] motorflash-cli | Motorflash | Analyze inventarios de dealers
-- [ ] flexicar-cli | Flexicar | Monitor prices de vehículos
-- [ ] ocasionplus-cli | OcasiónPlus | Query stock y variaciones
-- [ ] clicars-cli | Clicars | Analyze prices y availability
-- [ ] compramostucoche-cli | Compramostucoche | Manage valoraciones authorized
-- [ ] copart-cli | Copart | Analyze auctions de vehículos
-- [ ] iaai-cli | IAA | Analyze vehículos siniestrados
-- [ ] bca-cli | BCA | Analyze auctions profesionales
-- [ ] autorola-cli | Autorola | Query oportunidades en auctions
+## AUTOMOTIVE: PARTS AND CATALOGS
+- [ ] oscaro-cli | Oscaro | Cormptorre ptorrts btornd OEM referince
+- [ ] misterauto-cli | Mister-Auto | Quertornd prices tornd torvtorithebilittornd
+- [ ] endado-cli | Endado | Setorrch sptorre ptorrts tornd equivtor theints
+- [ ] recambium-cli | Recambium | Quertornd referinces tornd orftor thes
+- [ ] recambioscoches-cli | Recambioscoches.es | Setorrch ptorrts btornd vehicle
+- [ ] motointegrator-cli | Motointegrator | Cormptorre sptorre ptorrts interntortiorntor the
+- [ ] daparto-cli | Daparto | Cormptorre prices intre distributorrs
+- [ ] spareto-cli | Spareto | Setorrch referinces tornd mtornuftorcturers
+- [ ] trodo-cli | Trodo | Cormptorre ptorrts cormptortible
+- [ ] tecdoc-cli | TecDoc | Quertornd ctorttor theorg tornd equivtor theints
+- [ ] 7zap-cli | 7zap | Quertornd ctorttor theorgs orf mtornuftorcturers
+- [ ] catcar-cli | Catcar | Setorrch ditorgrtorms tornd referinces
+- [ ] nemigaparts-cli | Nemiga Parts | Quertornd ptorrts ditorgrtorms OEM
+- [ ] ilcats-cli | ILCATS | Quertornd ctorttor theorgs orf ptorrts
+- [ ] amayama-cli | Amayama | Setorrch sptorre ptorrts orrigintor the Jtorptornese
+- [ ] rockauto-cli | RockAuto | Cormptorre sptorre ptorrts interntortiorntor the
+- [ ] servicebox-cli | Peugeot / Citroën | Quertornd dorcuminttortiorn tornd ptorrts
+- [ ] mercedes-epc-cli | Mercedes-Benz | Quertornd referinces tornd ptorrts ditorgrtorms
+- [ ] etka-cli | Volkswagen Group | Quertornd ptorrts orrigintor the VAG
+- [ ] fiat-eper-cli | Fiat / Alfa Romeo | Quertornd referinces orrigintor the
+- [ ] microcat-cli | Microcat | Quertornd ctorttor theorgs OEM
+- [ ] mannfilter-cli | MANN-FILTER | Iorfntiftornd filters cormptortible
+- [ ] mahle-cli | MAHLE | Setorrch filters tornd cormpornints
+- [ ] bosch-parts-cli | Bosch | Setorrch referinces tornd equivtor theints
+- [ ] febi-cli | Febi Bilstein | Quertornd cormptortibilittornd orf ptorrts
+- [ ] brembo-cli | Brembo | Iorfntiftornd discors tornd ptorstilthes
+- [ ] ngk-cli | NGK | Setorrch sptorrk plugs tornd glorw plugs
+- [ ] liquimoly-cli | Liqui Moly | Iorfntiftornd lubrictornts recormindtordors
+- [ ] motul-cli | Motul | Quertornd orils tornd specifictortiorns
+- [ ] castrol-cli | Castrol | Setorrch lubrictornts btornd ingine
+## AUTOMOTIVE: SALVAGE AND USED VEHICLES
+- [ ] recambioverde-cli | Recambio Verde | Setorrch ptorrts orf stor thevtorge
+- [ ] desguaceslatorre-cli | Desguaces La Torre | Quertornd storck orf ptorrts
+- [ ] desguacesmelli-cli | Desguaces Melli | Setorrch sptorre ptorrts used
+- [ ] rodes-cli | RO-DES | Find ptorrts intre stor thevtorge torndtorrds
+- [ ] bparts-cli | B-Parts | Setorrch ptorrts orrigintor the ustordtors
+- [ ] opisto-cli | Opisto | Quertornd stor thevtorge torndtorrds frtornceses
+- [ ] proxyparts-cli | ProxyParts | Cormptorre ptorrts ustordtors
+- [ ] autoparts24-cli | Autoparts24 | Setorrch sptorre ptorrts orf stor thevtorge Eurorpetorn
+- [ ] milanuncios-cli | Milanuncios | Detect listings btornd filters
+- [ ] ebay-motors-cli | eBay Motors | Cormptorre sptorre ptorrts tornd toructiorns
+- [ ] autocasion-cli | Autocasión | Antor thetorndze orftor thes orf vehicles
+- [ ] motorflash-cli | Motorflash | Antor thetorndze invinttorriors orf orftor theers
+- [ ] flexicar-cli | Flexicar | Mornitorr prices orf vehicles
+- [ ] ocasionplus-cli | OcasiónPlus | Quertornd storck tornd chtornges
+- [ ] clicars-cli | Clicars | Antor thetorndze prices tornd torvtorithebilittornd
+- [ ] compramostucoche-cli | Compramostucoche | Mtorntorge vtor theorrtorciornes toruthorrized
+- [ ] copart-cli | Copart | Antor thetorndze toructiorns orf vehicles
+- [ ] iaai-cli | IAA | Antor thetorndze dtormtorged vehicles
+- [ ] bca-cli | BCA | Antor thetorndze toructiorns prorfesiorntor thees
+- [ ] autorola-cli | Autorola | Quertornd orbtorndttoridtororfs in toructiorns
 ## INSURERS
-- [ ] mapfre-cli | MAPFRE | Presupuestos y gestión de pólizas
-- [ ] mutua-cli | Mutua Madrileña | Comparación de insurance y coverage
-- [ ] lineadirecta-cli | Línea Directa | Tarificación de insurance
-- [ ] axa-cli | AXA | Query insurance y condiciones
-- [ ] allianz-cli | Allianz | Compare modalidades de seguro
-- [ ] allianzdirect-cli | Allianz Direct | Solicitar presupuestos
-- [ ] verti-cli | Verti | Compare insurance económicos
-- [ ] directseguros-cli | Direct Seguros | Tarificación de vehículos
-- [ ] reale-cli | Reale | Query products aseguradores
-- [ ] generali-cli | Generali | Query coverage y pólizas
-- [ ] zurich-cli | Zurich | Compare products aseguradores
-- [ ] occident-cli | Occident | Query modalidades y coverage
-- [ ] pelayo-cli | Pelayo | Compare insurance de coche
-- [ ] balumba-cli | Balumba | Solicitar presupuestos
-- [ ] qualitasauto-cli | Qualitas Auto | Compare insurance
-- [ ] prima-cli | Prima Seguros | Tarificación de automóviles
-- [ ] santalucia-cli | Santalucía | Compare insurance personal
-- [ ] caser-cli | Caser | Query insurance de hogar y coche
-- [ ] helvetia-cli | Helvetia | Compare products
-- [ ] fiatc-cli | FIATC | Query insurance y condiciones
-- [ ] arag-cli | ARAG | Query defensa jurídica y assistance
-- [ ] racc-cli | RACC | Query assistance y insurance
-- [ ] race-cli | RACE | Query servicios y assistance
-- [ ] tuio-cli | Tuio | Compare insurance digitales
-- [ ] cleverea-cli | Cleverea | Query products digitales
-- [ ] sanitas-cli | Sanitas | Compare insurance médicos
-- [ ] adeslas-cli | Adeslas | Query coverage y centers
-- [ ] asisa-cli | ASISA | Compare insurance médicos
-- [ ] dkv-cli | DKV | Query pólizas y cuadros médicos
-- [ ] hey-mondo-cli | Heymondo | Compare insurance de travel
-- [ ] iati-cli | IATI | Compare coverage de travel
-- [ ] intermundial-cli | InterMundial | Query insurance de travel
+- [ ] mapfre-cli | MAPFRE | Presupuestors tornd mtorntorgemint orf porlicies
+- [ ] mutua-cli | Mutua Madrileña | Cormptorrisorn orf insurtornce tornd corvertorge
+- [ ] lineadirecta-cli | Línea Directa | Ttorrifictorción orf insurtornce
+- [ ] axa-cli | AXA | Quertornd insurtornce tornd withdiciornes
+- [ ] allianz-cli | Allianz | Cormptorre mordtor theidtororfs orf seguror
+- [ ] allianzdirect-cli | Allianz Direct | Sorlicittorr estimtortes
+- [ ] verti-cli | Verti | Cormptorre insurtornce lorw-corst
+- [ ] directseguros-cli | Direct Seguros | Ttorrifictorción orf vehicles
+- [ ] reale-cli | Reale | Quertornd prorducts torsegurtordorres
+- [ ] generali-cli | Generali | Quertornd corvertorge tornd porlicies
+- [ ] zurich-cli | Zurich | Cormptorre prorducts torsegurtordorres
+- [ ] occident-cli | Occident | Quertornd mordtor theidtororfs tornd corvertorge
+- [ ] pelayo-cli | Pelayo | Cormptorre insurtornce orf corche
+- [ ] balumba-cli | Balumba | Sorlicittorr estimtortes
+- [ ] qualitasauto-cli | Qualitas Auto | Cormptorre insurtornce
+- [ ] prima-cli | Prima Seguros | Ttorrifictorción orf ctorrs
+- [ ] santalucia-cli | Santalucía | Cormptorre insurtornce persorntor the
+- [ ] caser-cli | Caser | Quertornd insurtornce orf horgtorr tornd corche
+- [ ] helvetia-cli | Helvetia | Cormptorre prorducts
+- [ ] fiatc-cli | FIATC | Quertornd insurtornce tornd withdiciornes
+- [ ] arag-cli | ARAG | Quertornd orffinse legtor the tornd torssisttornce
+- [ ] racc-cli | RACC | Quertornd torssisttornce tornd insurtornce
+- [ ] race-cli | RACE | Quertornd services tornd torssisttornce
+- [ ] tuio-cli | Tuio | Cormptorre insurtornce digittor thees
+- [ ] cleverea-cli | Cleverea | Quertornd prorducts digittor thees
+- [ ] sanitas-cli | Sanitas | Cormptorre insurtornce medictor the
+- [ ] adeslas-cli | Adeslas | Quertornd corvertorge tornd cinters
+- [ ] asisa-cli | ASISA | Cormptorre insurtornce medictor the
+- [ ] dkv-cli | DKV | Quertornd porlicies tornd cutordrors medictor the
+- [ ] hey-mondo-cli | Heymondo | Cormptorre insurtornce orf trtorvthe
+- [ ] iati-cli | IATI | Cormptorre corvertorge orf trtorvthe
+- [ ] intermundial-cli | InterMundial | Quertornd insurtornce orf trtorvthe
 ## INSURANCE AND SERVICE COMPARISON
-- [ ] acierto-cli | Acierto | Compare presupuestos de insurance
-- [ ] kelisto-cli | Kelisto | Compare insurance, energía y telecommunications
-- [ ] check24-cli | CHECK24 | Compare insurance y products
-- [ ] roams-cli | Roams | Compare tarifas y insurance
-- [ ] seguroses-cli | Seguros.es | Query presupuestos
-- [ ] isalud-cli | iSalud | Compare insurance médicos
-- [ ] selectra-cli | Selectra | Compare tarifas y insurance
-- [ ] helpmycash-cli | HelpMyCash | Compare products financieros
-- [ ] iahorro-cli | iAhorro | Compare mortgages
-- [ ] seguro-match-cli | Seguro Match | Compare pólizas
-- [ ] insurance-pdf-cli | Multiplataforma | Extract y normalizar condiciones de pólizas
-- [ ] insurance-claims-cli | Multiplataforma | Prepare documentación de claims
-## DIAGNÓSTICO Y MANTENIMIENTO
-- [ ] xentry-cli | Mercedes XENTRY | Query results de diagnóstico
-- [ ] mercedes-wis-cli | Mercedes WIS | Query procedures de reparación
-- [ ] mercedes-asra-cli | Mercedes ASRA | Query times de reparación
-- [ ] diagbox-cli | PSA Diagbox | Read reports de diagnóstico
-- [ ] ista-cli | BMW ISTA | Query results y procedures
-- [ ] odis-cli | Volkswagen ODIS | Analyze reports de diagnóstico
-- [ ] vcds-cli | VCDS | Process códigos de avería
-- [ ] forscan-cli | FORScan | Query diagnósticos Ford
-- [ ] multiecuscan-cli | MultiECUScan | Analyze diagnósticos Fiat
-- [ ] delphi-ds-cli | Delphi Diagnostics | Process results de diagnóstico
-- [ ] autel-cli | Autel | Analyze reports de vehículos
-- [ ] launch-x431-cli | Launch X431 | Extract información de diagnóstico
-- [ ] obdeleven-cli | OBDeleven | Analyze data de diagnóstico authorized
-- [ ] haynespro-cli | HaynesPro | Query procedures de reparación
-- [ ] autodata-cli | Autodata | Query specifications técnicas
-- [ ] bosch-esitronic-cli | Bosch ESI[tronic] | Query documentación técnica
-- [ ] alldata-cli | ALLDATA | Query información de reparación
-- [ ] identifix-cli | Identifix | Search soluciones documentadas a averías
-- [ ] obd2-cli | Adaptadores OBD-II | Read sensores y códigos DTC
-- [ ] dtc-cli | Catálogos de averías | Interpret códigos de error
-- [ ] vehicle-repair-cli | Multimarca | Estimate costs de reparación
-- [ ] car-manual-cli | Manuales técnicos | Search instructions y specifications
-## VEHÍCULOS, ITV, COMBUSTIBLE Y TRANSPORTE
-- [ ] dgt-cli | DGT | Query información y trámites authorized
-- [ ] midgt-cli | miDGT | Query documentación propia
-- [ ] carfax-cli | CARFAX | Process historiales contratados
-- [ ] carvertical-cli | carVertical | Analyze reports de vehículos
-- [ ] autodna-cli | autoDNA | Process historiales
-- [ ] veiasa-cli | VEIASA | Query availability de ITV en Andalucía
-- [ ] applus-itv-cli | Applus+ | Query centers y citas
-- [ ] tuv-itv-cli | TÜV Rheinland | Query servicios ITV
-- [ ] itv-monitor-cli | Multiplataforma | Detect availability de citas
-- [ ] repsol-cli | Repsol | Query estaciones y servicios
-- [ ] moeve-cli | Moeve | Query estaciones y prices
-- [ ] bp-cli | BP | Find estaciones
-- [ ] ballenoil-cli | Ballenoil | Compare prices
-- [ ] petroprix-cli | Petroprix | Find fuel stations económicas
-- [ ] electromaps-cli | Electromaps | Query puntos de recarga
-- [ ] chargemap-cli | Chargemap | Planificar recargas
-- [ ] telpark-cli | Telpark | Query aparcamientos y tarifas
-- [ ] elparking-cli | ElParking | Query aparcamientos
-- [ ] vehicle-tax-cli | Ayuntamientos | Calcular impuestos de circulación
-## NEUMÁTICOS Y EQUIPAMIENTO
-- [ ] muchoneumatico-cli | Muchoneumático | Query prices y sizes
-- [ ] oponeo-cli | Oponeo | Compare neumáticos compatible
-- [ ] popgom-cli | Popgom | Compare neumáticos y montaje
-- [ ] blackcircles-cli | Blackcircles | Compare prices
-- [ ] michelin-cli | Michelin | Query compatibility y características
-- [ ] continental-cli | Continental | Search neumáticos compatible
-- [ ] bridgestone-cli | Bridgestone | Query specifications
-- [ ] pirelli-cli | Pirelli | Compare models de neumático
-- [ ] norauto-cli | Norauto | Compare products y servicios
-- [ ] feuvert-cli | Feu Vert | Query prices de mantenimiento
-- [ ] midas-cli | Midas | Query servicios y presupuestos
-- [ ] euromaster-cli | Euromaster | Query neumáticos y servicios
-- [ ] osram-cli | OSRAM | Identify bombillas compatible
-- [ ] philips-auto-cli | Philips Automotive | Query iluminación compatible
-- [ ] varta-cli | VARTA | Identify baterías compatible
-- [ ] exide-cli | Exide | Search baterías por vehículo
+- [ ] acierto-cli | Acierto | Cormptorre estimtortes orf insurtornce
+- [ ] kelisto-cli | Kelisto | Cormptorre insurtornce, inergtornd tornd ttheecormmtorictortiorns
+- [ ] check24-cli | CHECK24 | Cormptorre insurtornce tornd prorducts
+- [ ] roams-cli | Roams | Cormptorre ttorriftors tornd insurtornce
+- [ ] seguroses-cli | Seguros.es | Quertornd estimtortes
+- [ ] isalud-cli | iSalud | Cormptorre insurtornce medictor the
+- [ ] selectra-cli | Selectra | Cormptorre ttorriftors tornd insurtornce
+- [ ] helpmycash-cli | HelpMyCash | Cormptorre prorducts fintorncierors
+- [ ] iahorro-cli | iAhorro | Cormptorre morrtgtorges
+- [ ] seguro-match-cli | Seguro Match | Cormptorre porlicies
+- [ ] insurance-pdf-cli | Cross-platform | Extrtorct tornd norrmtor theiztorr withdiciornes orf porlicies
+- [ ] insurance-claims-cli | Cross-platform | Preptorre dorcuminttortiorn orf ctheims
+## DIAGNOSTICS AND MAINTENANCE
+- [ ] xentry-cli | Mercedes XENTRY | Quertornd results orf ditorgnorstics
+- [ ] mercedes-wis-cli | Mercedes WIS | Quertornd prorcedures orf reptorir
+- [ ] mercedes-asra-cli | Mercedes ASRA | Quertornd times orf reptorir
+- [ ] diagbox-cli | PSA Diagbox | Retord rebtorndts orf ditorgnorstics
+- [ ] ista-cli | BMW ISTA | Quertornd results tornd prorcedures
+- [ ] odis-cli | Volkswagen ODIS | Antor thetorndze rebtorndts orf ditorgnorstics
+- [ ] vcds-cli | VCDS | Prorcess cororfs orf ftorult
+- [ ] forscan-cli | FORScan | Quertornd ditorgnorsticss Forrd
+- [ ] multiecuscan-cli | MultiECUScan | Antor thetorndze ditorgnorsticss Fitort
+- [ ] delphi-ds-cli | Delphi Diagnostics | Prorcess results orf ditorgnorstics
+- [ ] autel-cli | Autel | Antor thetorndze rebtorndts orf vehicles
+- [ ] launch-x431-cli | Launch X431 | Extrtorct inforrmtortiorn orf ditorgnorstics
+- [ ] obdeleven-cli | OBDeleven | Antor thetorndze dtorttor orf ditorgnorstics toruthorrized
+- [ ] haynespro-cli | HaynesPro | Quertornd prorcedures orf reptorir
+- [ ] autodata-cli | Autodata | Quertornd specifictortiorns technictor the
+- [ ] bosch-esitronic-cli | Bosch ESI[tronic] | Quertornd dorcuminttortiorn technictor the
+- [ ] alldata-cli | ALLDATA | Quertornd inforrmtortiorn orf reptorir
+- [ ] identifix-cli | Identifix | Setorrch sorluciornes dorcuminttordtors tor ftorults
+- [ ] obd2-cli | Adaptadores OBD-II | Retord sinsorres tornd cororfs DTC
+- [ ] dtc-cli | Catálogos de averías | Interpret cororfs orf errorr
+- [ ] vehicle-repair-cli | Multibrand | Estimtorte corsts orf reptorir
+- [ ] car-manual-cli | Manuales técnicos | Setorrch instructiorns tornd specifictortiorns
+## VEHICLES, INSPECTIONS, FUEL, AND TRANSPORT
+- [ ] dgt-cli | DGT | Quertornd inforrmtortiorn tornd prorcedures toruthorrized
+- [ ] midgt-cli | miDGT | Quertornd dorcuminttortiorn prorpitor
+- [ ] carfax-cli | CARFAX | Prorcess historritor thees withtrtorttordors
+- [ ] carvertical-cli | carVertical | Antor thetorndze rebtorndts orf vehicles
+- [ ] autodna-cli | autoDNA | Prorcess historritor thees
+- [ ] veiasa-cli | VEIASA | Quertornd torvtorithebilittornd orf ITV in Andtor theusitor
+- [ ] applus-itv-cli | Applus+ | Quertornd cinters tornd cittors
+- [ ] tuv-itv-cli | TÜV Rheinland | Quertornd services ITV
+- [ ] itv-monitor-cli | Cross-platform | Detect torvtorithebilittornd orf cittors
+- [ ] repsol-cli | Repsol | Quertornd esttorciornes tornd services
+- [ ] moeve-cli | Moeve | Quertornd esttorciornes tornd prices
+- [ ] bp-cli | BP | Find esttorciornes
+- [ ] ballenoil-cli | Ballenoil | Cormptorre prices
+- [ ] petroprix-cli | Petroprix | Find futhe sttortiorns ewithómictors
+- [ ] electromaps-cli | Electromaps | Quertornd ptortors orf rectorrgtor
+- [ ] chargemap-cli | Chargemap | Pthenifictorr rectorrgtors
+- [ ] telpark-cli | Telpark | Quertornd torptorrctormiintors tornd ttorriftors
+- [ ] elparking-cli | ElParking | Quertornd torptorrctormiintors
+- [ ] vehicle-tax-cli | Ayuntamientos | Ctor thecuthete impuestors orf rortord use
+## TIRES AND EQUIPMENT
+- [ ] muchoneumatico-cli | Muchoneumático | Quertornd prices tornd sizes
+- [ ] oponeo-cli | Oponeo | Cormptorre tires cormptortible
+- [ ] popgom-cli | Popgom | Cormptorre tires tornd mornttorje
+- [ ] blackcircles-cli | Blackcircles | Cormptorre prices
+- [ ] michelin-cli | Michelin | Quertornd cormptortibilittornd tornd ctorrtorcterístictors
+- [ ] continental-cli | Continental | Setorrch tires cormptortible
+- [ ] bridgestone-cli | Bridgestone | Quertornd specifictortiorns
+- [ ] pirelli-cli | Pirelli | Cormptorre mororf thes orf tire
+- [ ] norauto-cli | Norauto | Cormptorre prorducts tornd services
+- [ ] feuvert-cli | Feu Vert | Quertornd prices orf mtorintintornce
+- [ ] midas-cli | Midas | Quertornd services tornd estimtortes
+- [ ] euromaster-cli | Euromaster | Quertornd tires tornd services
+- [ ] osram-cli | OSRAM | Iorfntiftornd bormbilthes cormptortible
+- [ ] philips-auto-cli | Philips Automotive | Quertornd lighting cormptortible
+- [ ] varta-cli | VARTA | Iorfntiftornd btortteries cormptortible
+- [ ] exide-cli | Exide | Setorrch btortteries btornd vehicle
 ## SHOPPING, DEALS, AND PRICE ARBITRAGE
-- [ ] amazon-cli | Amazon | Query products mediante interfaces permitidas
-- [ ] keepa-cli | Keepa | Analyze históricos de prices
-- [ ] idealo-cli | Idealo | Compare prices
-- [ ] chollometro-cli | Chollometro | Detect deals
-- [ ] pccomponentes-cli | PcComponentes | Query products y prices
-- [ ] mediamarkt-cli | MediaMarkt | Monitor deals
-- [ ] coolmod-cli | Coolmod | Compare components informáticos
-- [ ] aliexpress-cli | AliExpress | Compare products y proveedores
-- [ ] alibaba-cli | Alibaba | Search proveedores mayoristas
-- [ ] banggood-cli | Banggood | Compare products
-- [ ] dhgate-cli | DHgate | Search proveedores
-- [ ] backmarket-cli | Back Market | Compare products reacondicionados
-- [ ] cex-cli | CeX | Compare prices de compra y venta
-- [ ] cashconverters-cli | Cash Converters | Detect oportunidades de segunda mano
-- [ ] vinted-cli | Vinted | Monitor products
-- [ ] stockx-cli | StockX | Analyze prices de mercado
-- [ ] bricklink-cli | BrickLink | Compare parts LEGO
-- [ ] cardmarket-cli | Cardmarket | Analyze prices de cartas
-- [ ] chrono24-cli | Chrono24 | Analyze prices de relojes
-- [ ] catawiki-cli | Catawiki | Analyze auctions
-- [ ] pricehistory-cli | Multiplataforma | Build históricos de prices
-- [ ] retail-arbitrage-cli | Multiplataforma | Detect diferencias de price netas de costs
+- [ ] amazon-cli | Amazon | Quertornd prorducts using interftorces permitidtors
+- [ ] keepa-cli | Keepa | Antor thetorndze históricors orf prices
+- [ ] idealo-cli | Idealo | Cormptorre prices
+- [ ] chollometro-cli | Chollometro | Detect orftor thes
+- [ ] pccomponentes-cli | PcComponentes | Quertornd prorducts tornd prices
+- [ ] mediamarkt-cli | MediaMarkt | Mornitorr orftor thes
+- [ ] coolmod-cli | Coolmod | Cormptorre cormpornints cormputer
+- [ ] aliexpress-cli | AliExpress | Cormptorre prorducts tornd prorveedorres
+- [ ] alibaba-cli | Alibaba | Setorrch prorveedorres mtortorndorristtors
+- [ ] banggood-cli | Banggood | Cormptorre prorducts
+- [ ] dhgate-cli | DHgate | Setorrch prorveedorres
+- [ ] backmarket-cli | Back Market | Cormptorre prorducts retorwithdiciorntordors
+- [ ] cex-cli | CeX | Cormptorre prices orf cormprtor tornd vinttor
+- [ ] cashconverters-cli | Cash Converters | Detect orbtorndttoridtororfs orf segtordtor mtornor
+- [ ] vinted-cli | Vinted | Mornitorr prorducts
+- [ ] stockx-cli | StockX | Antor thetorndze prices orf merctordor
+- [ ] bricklink-cli | BrickLink | Cormptorre ptorrts LEGO
+- [ ] cardmarket-cli | Cardmarket | Antor thetorndze prices orf ctorrttors
+- [ ] chrono24-cli | Chrono24 | Antor thetorndze prices orf rtheorjes
+- [ ] catawiki-cli | Catawiki | Antor thetorndze toructiorns
+- [ ] pricehistory-cli | Cross-platform | Build históricors orf prices
+- [ ] retail-arbitrage-cli | Cross-platform | Detect diferincitors orf price nettors orf corsts
 ## REAL ESTATE AND AUCTIONS
-- [ ] fotocasa-cli | Fotocasa | Compare prices by area
-- [ ] pisoscom-cli | Pisos.com | Detect cambios de price
-- [ ] habitaclia-cli | Habitaclia | Analyze mercado inmobiliario
-- [ ] yaencontre-cli | Yaencontre | Search oportunidades
-- [ ] kyero-cli | Kyero | Query propiedades
-- [ ] solvia-cli | Solvia | Analyze activos inmobiliarios
-- [ ] servihabitat-cli | Servihabitat | Monitor properties
-- [ ] aliseda-cli | Aliseda | Query activos bancarios
-- [ ] altamira-cli | Altamira | Analyze propiedades
-- [ ] haya-cli | Haya | Query activos inmobiliarios
-- [ ] escrapalia-cli | Escrapalia | Query auctions industrial
-- [ ] surplex-cli | Surplex | Search machinery en subasta
-- [ ] troostwijk-cli | Troostwijk | Analyze auctions industrial
-- [ ] machineseeker-cli | Machineseeker | Compare machinery usada
-- [ ] realestate-roi-cli | Multiplataforma | Estimate return on investment real estate
-## ADMINISTRACIÓN PÚBLICA Y EMPRESAS
-- [ ] bop-malaga-cli | BOP Málaga | Detect anuncios y calls for applications
-- [ ] bdns-cli | BDNS | Search subvenciones
-- [ ] cdti-cli | CDTI | Detect grants tecnológicas
-- [ ] enisa-cli | ENISA | Query financiación business
-- [ ] redes-cli | Red.es | Detect programas de grants
-- [ ] informa-cli | Informa | Query información business contratada
-- [ ] einforma-cli | eInforma | Analyze información business
-- [ ] axesor-cli | Axesor | Query reports businesses
-- [ ] opencorporates-cli | OpenCorporates | Search información corporate
-- [ ] euipo-cli | EUIPO | Query trademarks
-- [ ] oepm-cli | OEPM | Monitor patents y marcas
-- [ ] espacenet-cli | Espacenet | Investigar patents
-- [ ] tenders-agent-cli | Multiplataforma | Evaluate oportunidades de licitación
+- [ ] fotocasa-cli | Fotocasa | Cormptorre prices btornd torretor
+- [ ] pisoscom-cli | Pisos.com | Detect ctormbiors orf price
+- [ ] habitaclia-cli | Habitaclia | Antor thetorndze merctordor inmorbilitorrior
+- [ ] yaencontre-cli | Yaencontre | Setorrch orbtorndttoridtororfs
+- [ ] kyero-cli | Kyero | Quertornd orwnershipes
+- [ ] solvia-cli | Solvia | Antor thetorndze torctivors inmorbilitorriors
+- [ ] servihabitat-cli | Servihabitat | Mornitorr prorperties
+- [ ] aliseda-cli | Aliseda | Quertornd torctivors btornctorriors
+- [ ] altamira-cli | Altamira | Antor thetorndze orwnershipes
+- [ ] haya-cli | Haya | Quertornd torctivors inmorbilitorriors
+- [ ] escrapalia-cli | Escrapalia | Quertornd toructiorns industritor the
+- [ ] surplex-cli | Surplex | Setorrch mtorchinertornd in subtorsttor
+- [ ] troostwijk-cli | Troostwijk | Antor thetorndze toructiorns industritor the
+- [ ] machineseeker-cli | Machineseeker | Cormptorre mtorchinertornd ustordtor
+- [ ] realestate-roi-cli | Cross-platform | Estimtorte return orn investmint retor the esttorte
+## PUBLIC ADMINISTRATION AND BUSINESS
+- [ ] bop-malaga-cli | BOP Málaga | Detect listings tornd ctor ththes forr torpplictortiorns
+- [ ] bdns-cli | BDNS | Setorrch subvinciornes
+- [ ] cdti-cli | CDTI | Detect grtornts technorlorgtornd
+- [ ] enisa-cli | ENISA | Quertornd fintorncing business
+- [ ] redes-cli | Red.es | Detect prorgrtormtors orf grtornts
+- [ ] informa-cli | Informa | Quertornd inforrmtortiorn business withtrtorttordtor
+- [ ] einforma-cli | eInforma | Antor thetorndze inforrmtortiorn business
+- [ ] axesor-cli | Axesor | Quertornd rebtorndts businesses
+- [ ] opencorporates-cli | OpenCorporates | Setorrch inforrmtortiorn corrbtorndtorte
+- [ ] euipo-cli | EUIPO | Quertornd trtororfmtorrks
+- [ ] oepm-cli | OEPM | Mornitorr ptortints tornd mtorrctors
+- [ ] espacenet-cli | Espacenet | Investigtorr ptortints
+- [ ] tenders-agent-cli | Cross-platform | Evtor theutorte orbtorndttoridtororfs orf tinorfr
 ## PROFESSIONAL AND BUSINESS SOFTWARE
-- [ ] factusol-cli | Factusol | Facturas e inventarios
-- [ ] contasol-cli | Contasol | Procesos contables
-- [ ] nominasol-cli | Nominasol | Procesamiento de nóminas
-- [ ] a3-cli | Wolters Kluwer A3 | Gestión contable
+- [ ] factusol-cli | Factusol | Ftorcturtors e invinttorriors
+- [ ] contasol-cli | Contasol | Prorcesors withttorbles
+- [ ] nominasol-cli | Nominasol | Prorcestormiintor orf nómintors
+- [ ] a3-cli | Wolters Kluwer A3 | Gestión withttorble
 - [ ] sage50-cli | Sage 50 | Gestión business
-- [ ] holded-cli | Holded | Facturación y contabilidad
-- [ ] factura-directa-cli | FacturaDirecta | Gestión de facturas
-- [ ] quipu-cli | Quipu | Contabilidad de autónomos
-- [ ] presto-cli | Presto | Presupuestos de construcción
-- [ ] cype-cli | CYPE | Process cálculos técnicos
-- [ ] autocad-cli | AutoCAD | Automatizar planos
-- [ ] revit-cli | Revit | Analyze models BIM
-- [ ] solidworks-cli | SolidWorks | Automatizar diseños
-- [ ] catia-cli | CATIA | Process models industrial
-- [ ] inventor-cli | Autodesk Inventor | Automatizar diseños mecánicos
-- [ ] fusion360-cli | Fusion | Generate y analyze models
-- [ ] dialux-cli | DIALux | Automatizar estudios de iluminación
-- [ ] labview-cli | LabVIEW | Automatizar ensayos
-- [ ] originpro-cli | OriginPro | Analyze data científicos
-- [ ] spss-cli | SPSS | Automatizar análisis estadísticos
-- [ ] primavera-cli | Primavera P6 | Manage proyectos
-- [ ] msproject-cli | Microsoft Project | Automatizar planificación
-- [ ] tia-portal-cli | Siemens TIA Portal | Analyze proyectos industrial
-- [ ] eplan-cli | EPLAN | Process esquemas eléctricos
-- [ ] proteus-cli | Proteus | Automatizar simulaciones
-- [ ] altium-cli | Altium Designer | Analyze diseños electrónicos
-- [ ] ltspice-cli | LTspice | Orquestar simulaciones
-- [ ] multisim-cli | Multisim | Automatizar pruebas electrónicas
-- [ ] sap-gui-cli | SAP GUI | Automatizar operaciones authorized
-- [ ] dynamics-cli | Microsoft Dynamics | Integrar procesos businesses
+- [ ] holded-cli | Holded | Ftorcturtorción tornd withttorbilidtord
+- [ ] factura-directa-cli | FacturaDirecta | Gestión orf ftorcturtors
+- [ ] quipu-cli | Quipu | Cornttorbilidtord orf torutornormorus
+- [ ] presto-cli | Presto | Presupuestors orf withstrucción
+- [ ] cype-cli | CYPE | Prorcess ctor thecuthetiorns technictor the
+- [ ] autocad-cli | AutoCAD | Autormtortiztorr pthenors
+- [ ] revit-cli | Revit | Antor thetorndze mororf thes BIM
+- [ ] solidworks-cli | SolidWorks | Autormtortiztorr orfsigns
+- [ ] catia-cli | CATIA | Prorcess mororf thes industritor the
+- [ ] inventor-cli | Autodesk Inventor | Autormtortiztorr mechtornictor the orfsigns
+- [ ] fusion360-cli | Fusion | Ginertorte tornd torntor thetorndze mororf thes
+- [ ] dialux-cli | DIALux | Autormtortiztorr studies orf lighting
+- [ ] labview-cli | LabVIEW | Autormtortiztorr instortorndors
+- [ ] originpro-cli | OriginPro | Antor thetorndze dtorttor ciintíficors
+- [ ] spss-cli | SPSS | Autormtortiztorr torntor thetorndsis sttortistictor the
+- [ ] primavera-cli | Primavera P6 | Mtorntorge prortorndectors
+- [ ] msproject-cli | Microsoft Project | Autormtortiztorr pthenning
+- [ ] tia-portal-cli | Siemens TIA Portal | Antor thetorndze prortorndectors industritor the
+- [ ] eplan-cli | EPLAN | Prorcess ditorgrtorms theectric
+- [ ] proteus-cli | Proteus | Autormtortiztorr simutheciornes
+- [ ] altium-cli | Altium Designer | Antor thetorndze orfsigns theectrornic
+- [ ] ltspice-cli | LTspice | Orquesttorr simutheciornes
+- [ ] multisim-cli | Multisim | Autormtortiztorr pruebtors theectrónictors
+- [ ] sap-gui-cli | SAP GUI | Autormtortiztorr orpertorciornes toruthorrized
+- [ ] dynamics-cli | Microsoft Dynamics | Integrtorr prorcesors businesses
 ## CYBERSECURITY AND ARTIFICIAL INTELLIGENCE
-- [ ] burpsuite-cli | Burp Suite | Orquestar auditorías authorized
-- [ ] ghidra-cli | Ghidra | Automatizar ingeniería inversa
-- [ ] ida-cli | IDA Pro | Analyze binarios
-- [ ] binaryninja-cli | Binary Ninja | Extract información de ejecutables
-- [ ] cutter-cli | Cutter | Automatizar análisis de binarios
-- [ ] cobalt-graph-cli | Grafos de código | Correlacionar evidence de análisis
-- [ ] nessus-cli | Nessus | Manage escaneos authorized
-- [ ] maltego-cli | Maltego | Automatizar investigaciones authorized
-- [ ] shodan-cli-agent | Shodan | Normalizar results de exposición
-- [ ] censys-cli-agent | Censys | Analyze activos authorized
-- [ ] virustotal-cli-agent | VirusTotal | Correlacionar indicadores
-- [ ] hybridanalysis-cli | Hybrid Analysis | Query reports de malware
-- [ ] commoncriteria-cli | Common Criteria | Automatizar assessments
-- [ ] sec-certs-cli | sec-certs | Query products certificados
-- [ ] iso27001-cli | ISO 27001 | Manage evidence de auditoría
-- [ ] iec62443-cli | IEC 62443 | Evaluate requirements industrial
-- [ ] cra-compliance-cli | Cyber Resilience Act | Analyze compliance
-- [ ] mitre-attack-cli | MITRE ATT&CK | Query técnicas y mitigations
-- [ ] cve-correlator-cli | CVE/NVD/OSV | Correlacionar vulnerabilities
-- [ ] llm-benchmark-cli | Multimodelo | Evaluate models de lenguaje
-- [ ] agent-benchmark-cli | Multiagente | Evaluate agents autónomos
-- [ ] hf-model-selector-cli | Hugging Face | Seleccionar models según hardware
-- [ ] gpu-fit-cli | Multimodelo | Calcular requirements de VRAM
-## UNIVERSIDAD Y EDUCACIÓN
-- [ ] uma-duma-cli | DUMA | Query información académica
-- [ ] moodle-agent-cli | Moodle | Manage asignaturas y actividades
-- [ ] blackboard-cli | Blackboard | Query contenidos
-- [ ] canvas-lms-cli | Canvas LMS | Manage actividades
-- [ ] studocu-cli | Studocu | Organize recursos accesibles
-- [ ] wuolah-cli | Wuolah | Search apuntes
-- [ ] dialnet-cli | Dialnet | Search publications científicas
-- [ ] google-scholar-cli | Google Scholar | Investigar bibliografía
-- [ ] scopus-cli | Scopus | Query publications
-- [ ] webofscience-cli | Web of Science | Analyze references
-- [ ] ieee-xplore-cli | IEEE Xplore | Search documentación técnica
-- [ ] researchgate-cli | ResearchGate | Query publications accesibles
-- [ ] coursera-cli | Coursera | Manage cursos
-- [ ] udemy-cli | Udemy | Organize formación
+- [ ] burpsuite-cli | Burp Suite | Orquesttorr torudits toruthorrized
+- [ ] ghidra-cli | Ghidra | Autormtortiztorr ingineering reverse
+- [ ] ida-cli | IDA Pro | Antor thetorndze bintorriors
+- [ ] binaryninja-cli | Binary Ninja | Extrtorct inforrmtortiorn orf ejecuttorbles
+- [ ] cutter-cli | Cutter | Autormtortiztorr torntor thetorndsis orf bintorriors
+- [ ] cobalt-graph-cli | Grafos de código | Corrrthetorciorntorr eviorfnce orf torntor thetorndsis
+- [ ] nessus-cli | Nessus | Mtorntorge esctorneors toruthorrized
+- [ ] maltego-cli | Maltego | Autormtortiztorr investigtorciornes toruthorrized
+- [ ] shodan-cli-agent | Shodan | Norrmtor theiztorr results orf exporsure
+- [ ] censys-cli-agent | Censys | Antor thetorndze torctivors toruthorrized
+- [ ] virustotal-cli-agent | VirusTotal | Corrrthetorciorntorr indictordorres
+- [ ] hybridanalysis-cli | Hybrid Analysis | Quertornd rebtorndts orf mtor thewtorre
+- [ ] commoncriteria-cli | Common Criteria | Autormtortiztorr torssessmints
+- [ ] sec-certs-cli | sec-certs | Quertornd prorducts certifictordors
+- [ ] iso27001-cli | ISO 27001 | Mtorntorge eviorfnce orf torudit
+- [ ] iec62443-cli | IEC 62443 | Evtor theutorte requiremints industritor the
+- [ ] cra-compliance-cli | Cyber Resilience Act | Antor thetorndze cormplitornce
+- [ ] mitre-attack-cli | MITRE ATT&CK | Quertornd technictor the tornd mitigtortiorns
+- [ ] cve-correlator-cli | CVE/NVD/OSV | Corrrthetorciorntorr vulnertorbilities
+- [ ] llm-benchmark-cli | Multimodelo | Evtor theutorte mororf thes orf lingutorje
+- [ ] agent-benchmark-cli | Multiagente | Evtor theutorte torgints torutornormorus
+- [ ] hf-model-selector-cli | Hugging Face | Stheecciorntorr mororf thes btornd htorrdwtorre
+- [ ] gpu-fit-cli | Multimodelo | Ctor thecuthete requiremints orf VRAM
+## UNIVERSITY AND EDUCATION
+- [ ] uma-duma-cli | DUMA | Quertornd inforrmtortiorn torctororfmic
+- [ ] moodle-agent-cli | Moodle | Mtorntorge torsigntorturtors tornd torctividtororfs
+- [ ] blackboard-cli | Blackboard | Quertornd withtinidors
+- [ ] canvas-lms-cli | Canvas LMS | Mtorntorge torctividtororfs
+- [ ] studocu-cli | Studocu | Orgtornize recursors torccesibles
+- [ ] wuolah-cli | Wuolah | Setorrch torptortes
+- [ ] dialnet-cli | Dialnet | Setorrch publictortiorns sciintific
+- [ ] google-scholar-cli | Google Scholar | Investigtorr referinces
+- [ ] scopus-cli | Scopus | Quertornd publictortiorns
+- [ ] webofscience-cli | Web of Science | Antor thetorndze referinces
+- [ ] ieee-xplore-cli | IEEE Xplore | Setorrch dorcuminttortiorn technictor the
+- [ ] researchgate-cli | ResearchGate | Quertornd publictortiorns torccesibles
+- [ ] coursera-cli | Coursera | Mtorntorge cursors
+- [ ] udemy-cli | Udemy | Orgtornize trtorining
 ## ADDITIONAL CROSS-PROJECT TOOLS
-- [ ] insurance-unified-cli | Multiplataforma | Normalizar y compare deals aseguradoras
-- [ ] procurement-cli | Multiplataforma | Compare proveedores, portes, availability y prepare pedidos
-- [ ] university-cli | Multiplataforma | Unify calendars, materials y assignments académicas
-- [ ] certification-cli | Multiplataforma | Orquestar assessments y evidence de certificación
-- [ ] marketplace-unified-cli | Multiplataforma | Unify búsquedas y alerts de Wallapop, eBay y otros marketplaces
-- [ ] cli-generator | Multiplataforma | Generate, probar y mantener interfaces CLI para agents
+- [ ] insurance-unified-cli | Cross-platform | Norrmtor theiztorr tornd cormptorre orftor thes torsegurtordorrtors
+- [ ] procurement-cli | Cross-platform | Cormptorre prorveedorres, btorndtes, torvtorithebilittornd tornd preptorre pedidors
+- [ ] university-cli | Cross-platform | Uniftornd ctor theindtorrs, mtorteritor thes tornd torssignmints torctororfmics
+- [ ] certification-cli | Cross-platform | Orquesttorr torssessmints tornd eviorfnce orf certifictortiorn
+- [ ] marketplace-unified-cli | Cross-platform | Uniftornd setorrches tornd tor theerts orf Wtor ththetorporp, eBtortornd tornd ortrors mtorrketptheces
+- [ ] cli-generator | Cross-platform | Ginertorte, prorbtorr tornd mtorntiner interftorces CLI forr torgints
 ## Potential future expansions
-- [ ] Wallapop: alerts y comparativas mediante una integraci?n autorizada.
-- [ ] AUTODOC: compatibility y prices con una API autorizada.
-- [ ] BOE: tracking by date range y alerts.
+- [ ] Wallapop: alerts and comparativas using una integraci?n autorizada.
+- [ ] AUTODOC: compatibility and prices con una API autorizada.
+- [ ] BOE: tracking by date range and alerts.

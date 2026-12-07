@@ -12,7 +12,7 @@ def part_url(oem):
 
 @click.group()
 def cli():
-    """Consulta referencias en el catálogo BMW de RealOEM."""
+    """Query references in the RealOEM BMW catalog."""
 
 
 @cli.command()

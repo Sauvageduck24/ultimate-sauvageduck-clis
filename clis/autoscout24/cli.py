@@ -16,14 +16,14 @@ def cli():
 @open_option
 @json_option
 def browse(make, model, open_browser, as_json):
-    """Prepara un enlace al catálogo español por marca y modelo."""
+    """Build a link to the Spanish catalog by make and model."""
     make, model = url_segment(make), url_segment(model)
     open_link(f"https://www.autoscout24.es/lst/{make}/{model}", as_json, open_browser, make=make, model=model)
 
 
 @cli.command()
 @click.argument("file", type=input_file)
-@click.option("--country", help="Filtra por el código de país escrito en tu CSV.")
+@click.option("--country", help="Filter by the country code in your CSV.")
 @json_option
 def compare(file, country, as_json):
     """Ordena ofertas propias por precio en euros."""

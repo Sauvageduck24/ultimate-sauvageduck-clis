@@ -11,14 +11,14 @@ BASE = "https://ovc.catastro.meh.es/OVCServWeb/OVCWcfCallejero/COVCCallejero.svc
 
 @click.group()
 def cli():
-    """Consulta datos catastrales públicos por referencia."""
+    """Query public property data by reference."""
 
 
 @cli.command()
 @click.argument("cadastral_reference")
 @json_option
 def property(cadastral_reference, as_json):
-    """Devuelve uso, superficie construida y año cuando figuran."""
+    """Return property use, built area, and year when available."""
     reference = re.sub(r"\s+", "", cadastral_reference).upper()
     if not re.fullmatch(r"[A-Z0-9]{18}(?:[A-Z0-9]{2})?", reference):
         raise click.BadParameter("usa la referencia del inmueble de 18 o 20 caracteres", param_hint="CADASTRAL_REFERENCE")
@@ -28,6 +28,6 @@ def property(cadastral_reference, as_json):
         if not isinstance(details, dict):
             raise TypeError
     except (TypeError, KeyError) as exc:
-        raise click.ClickException("El Catastro no devolvió datos descriptivos para esa referencia.") from exc
+        raise click.ClickException("The public property service returned no descriptive data for that reference.") from exc
     emit({"reference": reference, "use": details.get("luso"),
           "built_area_m2": details.get("sfc"), "construction_year": details.get("ant")}, as_json)

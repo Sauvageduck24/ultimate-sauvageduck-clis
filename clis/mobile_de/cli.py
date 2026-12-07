@@ -14,12 +14,12 @@ def cli():
 @open_option
 @json_option
 def browse(open_browser, as_json):
-    """Genera el enlace a la versión española de mobile.de."""
+    """Build a link to the Spanish version of mobile.de."""
     open_link("https://www.mobile.de/es", as_json, open_browser)
 
 
 @cli.command()
-@click.option("--price", required=True, help="Precio del vehículo en euros.")
+@click.option("--price", required=True, help="Vehicle price in euros.")
 @click.option("--transport", required=True, help="Presupuesto de transporte en euros.")
 @click.option("--fees", required=True, help="Otros costes ya conocidos, en euros.")
 @json_option

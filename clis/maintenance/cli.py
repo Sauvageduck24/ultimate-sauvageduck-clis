@@ -12,14 +12,14 @@ def thresholds(row, line):
     due_date = row["due_date"]
     due_km = row["due_km"]
     if not due_date and not due_km:
-        raise click.ClickException(f"Línea {line}: indica due_date, due_km o ambos.")
+        raise click.ClickException(f"Line {line}: provide due_date, due_km, or both.")
     try:
         day = date.fromisoformat(due_date) if due_date else None
         if due_km and not re.fullmatch(r"[0-9]{1,9}", due_km):
             raise ValueError
         km = int(due_km) if due_km else None
     except ValueError as exc:
-        raise click.ClickException(f"Línea {line}: usa una fecha AAAA-MM-DD y un kilometraje entero.") from exc
+        raise click.ClickException(f"Line {line}: use a YYYY-MM-DD date and an integer odometer value.") from exc
     return day, km
 
 
@@ -37,7 +37,7 @@ def cli():
 @click.option("--all", "show_all", is_flag=True)
 @json_option
 def plan(file, odometer, today, days, km_window, show_all, as_json):
-    """Distingue tareas vencidas, próximas y posteriores."""
+    """Classify tasks as overdue, upcoming, or later."""
     end = today + timedelta(days=min(days, (date.max - today).days))
     rows = []
     for line, row in csv_rows(file, ("task",), optional=("due_date", "due_km")):

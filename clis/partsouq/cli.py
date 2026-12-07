@@ -12,7 +12,7 @@ def part_url(oem):
 
 @click.group()
 def cli():
-    """Abre búsquedas de referencias de recambio en PartSouq."""
+    """Open replacement part reference searches on PartSouq."""
 
 
 @cli.command()
@@ -20,6 +20,6 @@ def cli():
 @open_option
 @json_option
 def search(oem, open_browser, as_json):
-    """Genera un enlace al catálogo de PartSouq."""
+    """Build a link to the PartSouq catalog."""
     reference = canonical(oem)
     open_link(part_url(reference), as_json, open_browser, oem=reference)

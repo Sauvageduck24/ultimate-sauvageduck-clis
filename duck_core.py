@@ -57,7 +57,7 @@ def csv_rows(file, required, *, optional=()):
                 raise click.ClickException(f"{file.name}: columnas obligatorias: {', '.join(required)}.")
             for row in reader:
                 if None in row or any(not row.get(key) or not row[key].strip() for key in required):
-                    raise click.ClickException(f"{file.name}, línea {reader.line_num}: fila incompleta o inválida.")
+                    raise click.ClickException(f"{file.name}, line {reader.line_num}: incomplete or invalid row.")
                 values = {key: "" for key in optional}
                 values.update({key: (value or "").strip() for key, value in row.items()})
                 yield reader.line_num, values
@@ -66,7 +66,7 @@ def csv_rows(file, required, *, optional=()):
 
 
 def decimal_field(value, key, line, *, positive=False):
-    location = f"Línea {line}: " if line is not None else ""
+    location = f"Line {line}: " if line is not None else ""
     if not re.fullmatch(r"[0-9]{1,14}(?:[.,][0-9]{1,6})?", value):
         raise click.ClickException(f"{location}{key} requiere un decimal no negativo sin separador de miles.")
     number = Decimal(value.replace(",", "."))
@@ -78,7 +78,7 @@ def decimal_field(value, key, line, *, positive=False):
 def url_segment(value):
     slug = value.strip().lower()
     if not re.fullmatch(r"[a-z0-9]+(?:[_-][a-z0-9]+)*", slug):
-        raise click.BadParameter("usa el identificador de la URL pública con letras, números, guiones o guiones bajos")
+        raise click.BadParameter("use the public URL identifier with letters, digits, hyphens, or underscores")
     return slug
 
 
@@ -97,7 +97,7 @@ def dated_rows(files, label_key, date_key, start, days, *, source_key=None):
             try:
                 day = date.fromisoformat(row[date_key])
             except ValueError as exc:
-                raise click.ClickException(f"{file.name}, línea {line}: {date_key} must use YYYY-MM-DD.") from exc
+                raise click.ClickException(f"{file.name}, line {line}: {date_key} must use YYYY-MM-DD.") from exc
             if start <= day <= end:
                 result.add((day, row[label_key], row.get(source_key) or ""))
     return sorted(result)
@@ -108,10 +108,10 @@ def public_json(url, *, params=None, headers=None):
     try:
         with requests.get(url, params=params, headers=request_headers, timeout=(5, 20)) as response:
             if response.status_code == 429:
-                raise click.ClickException("La API ha limitado las consultas. Inténtalo más tarde.")
+                raise click.ClickException("The API rate limit was reached. Try again later.")
             response.raise_for_status()
             return response.json()
     except requests.HTTPError as exc:
-        raise click.ClickException(f"La API devolvió HTTP {exc.response.status_code}.") from exc
+        raise click.ClickException(f"The API returned HTTP {exc.response.status_code}.") from exc
     except requests.RequestException as exc:
         raise click.ClickException("Could not read a JSON response from the API.") from exc

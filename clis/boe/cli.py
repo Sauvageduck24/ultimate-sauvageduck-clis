@@ -32,16 +32,16 @@ def records(node):
 
 @click.group()
 def cli():
-    """Consulta publicaciones y legislación consolidada del BOE."""
+    """Query BOE publications and consolidated legislation."""
 
 
 @cli.command()
 @click.argument("day", callback=as_date)
 @click.option("--gazette", type=click.Choice(["boe", "borme"]), default="boe", show_default=True)
-@click.option("--contains", help="Filtra por palabras del título y omite diferencias de acentos.")
+@click.option("--contains", help="Filter title terms without accent sensitivity.")
 @json_option
 def daily(day, gazette, contains, as_json):
-    """Lista las disposiciones de un día indicado como AAAA-MM-DD."""
+    """List notices for a date in YYYY-MM-DD format."""
     terms = normalize(contains or "").split()
     output = [row for row in daily_records(day, gazette)
               if all(term in normalize(row["title"]) for term in terms)]

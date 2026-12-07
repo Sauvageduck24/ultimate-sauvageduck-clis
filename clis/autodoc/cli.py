@@ -16,7 +16,7 @@ def canonical(reference):
     value = unicodedata.normalize("NFKC", reference).upper()
     result = re.sub(r"[\s.\-_/]+", "", value)
     if not re.fullmatch(r"[A-Z0-9]{1,60}", result):
-        raise click.BadParameter("usa una referencia alfanumérica con separadores comunes")
+        raise click.BadParameter("use an alphanumeric reference with common separators")
     return result
 
 
@@ -27,16 +27,16 @@ def cli():
 
 @cli.command()
 @click.option("--oem", help="Referencia OEM.")
-@click.option("--query", help="Texto libre para buscar en el catálogo.")
+@click.option("--query", help="Free text to search the catalog.")
 @open_option
 @json_option
 def search(oem, query, open_browser, as_json):
-    """Genera un enlace de búsqueda para abrir en el navegador."""
+    """Build a search link to open in your browser."""
     if (oem is None) == (query is None):
         raise click.UsageError("Especifica --oem o --query.")
     keyword = canonical(oem) if oem is not None else query.strip()
     if not keyword:
-        raise click.BadParameter("usa texto no vacío", param_hint="--query")
+        raise click.BadParameter("enter non-empty text", param_hint="--query")
     open_link(catalog_url(keyword), as_json, open_browser, keyword=keyword)
 
 

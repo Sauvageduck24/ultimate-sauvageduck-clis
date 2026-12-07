@@ -7,7 +7,7 @@ from duck_core import dated_rows, date_options, emit, input_file, json_option
 
 @click.group()
 def cli():
-    """Organiza fechas de renovación aportadas por el usuario."""
+    """Organize renewal dates supplied by the user."""
 
 
 @cli.command()

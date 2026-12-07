@@ -20,7 +20,7 @@ def fetch_atom():
             content = bytearray()
             for chunk in response.iter_content(chunk_size=65536):
                 if len(content) + len(chunk) > MAX_BYTES:
-                    raise click.ClickException("El feed excede el límite de 16 MiB.")
+                    raise click.ClickException("The feed exceeds the 16 MiB limit.")
                 content.extend(chunk)
             return bytes(content)
     except requests.RequestException as exc:
@@ -53,12 +53,12 @@ def cli():
 
 
 @cli.command()
-@click.option("--contains", help="Filtra por palabras del título, sin distinguir acentos.")
+@click.option("--contains", help="Filter title terms without accent sensitivity.")
 @click.option("--limit", type=click.IntRange(1, 200), default=20, show_default=True)
 @click.option("--input", "source_file", type=input_file, help="Lee un archivo Atom de la plataforma.")
 @json_option
 def notices(contains, limit, source_file, as_json):
-    """Consulta una página del feed oficial o una copia local."""
+    """Read one page from the official feed or a local copy."""
     if source_file:
         try:
             with source_file.open("rb") as stream:
@@ -66,7 +66,7 @@ def notices(contains, limit, source_file, as_json):
         except OSError as exc:
             raise click.ClickException("No se pudo leer el archivo Atom.") from exc
         if len(content) > MAX_BYTES:
-            raise click.ClickException("El archivo excede el límite de 16 MiB.")
+            raise click.ClickException("The file exceeds the 16 MiB limit.")
     else:
         content = fetch_atom()
     words = normalize(contains or "").split()

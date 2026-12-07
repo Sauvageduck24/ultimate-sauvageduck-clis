@@ -41,9 +41,9 @@ def prices(province, municipality, fuel, limit, source_file, as_json):
     try:
         stations = payload["ListaEESSPrecio"]
     except (TypeError, KeyError) as exc:
-        raise click.ClickException("El servicio no devolvió una lista de estaciones.") from exc
+        raise click.ClickException("The service did not return a list of stations.") from exc
     if not isinstance(stations, list):
-        raise click.ClickException("El servicio no devolvió una lista de estaciones.")
+        raise click.ClickException("The service did not return a list of stations.")
     rows = []
     for value in stations:
         if not isinstance(value, dict):
@@ -65,5 +65,5 @@ def prices(province, municipality, fuel, limit, source_file, as_json):
         emit({"fuel": fuel, "published_at": payload.get("Fecha"), "stations": ranked}, True)
     else:
         if payload.get("Fecha"):
-            click.echo(f"Publicación  {payload['Fecha']}")
+            click.echo(f"Published  {payload['Fecha']}")
         emit(ranked, False)

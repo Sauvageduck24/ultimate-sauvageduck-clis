@@ -16,16 +16,16 @@ def cli():
 
 
 @cli.command()
-@click.option("--oem", help="Referencia OEM para una búsqueda exacta.")
-@click.option("--query", help="Pieza, vehículo o texto libre.")
+@click.option("--oem", help="OEM reference for an exact search.")
+@click.option("--query", help="Part, vehicle, or free text.")
 @open_option
 @json_option
 def search(oem, query, open_browser, as_json):
-    """Genera un enlace al catálogo de Ovoko."""
+    """Build a link to the Ovoko catalog."""
     if (oem is None) == (query is None):
         raise click.UsageError("Indica --oem o --query.")
     keyword = canonical(oem) if oem is not None else query.strip()
     if not keyword:
-        raise click.BadParameter("usa texto no vacío", param_hint="--query")
+        raise click.BadParameter("enter non-empty text", param_hint="--query")
     url = catalog_url(keyword, exact=oem is not None)
     open_link(url, as_json, open_browser, query=keyword)
