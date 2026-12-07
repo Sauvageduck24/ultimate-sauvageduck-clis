@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ultimate-sauvageduck-clis"
-version = "0.2.0"
+version = "0.3.0"
 description = "Open source CLIs for people and AI agents"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -28,6 +28,16 @@ eurostat = "clis.eurostat.cli:cli"
 datosgob = "clis.datosgob.cli:cli"
 insurance-renewal = "clis.insurance_renewal.cli:cli"
 academic-deadlines = "clis.academic_deadlines.cli:cli"
+partsouq = "clis.partsouq.cli:cli"
+realoem = "clis.realoem.cli:cli"
+cochesnet = "clis.cochesnet.cli:cli"
+autoscout24 = "clis.autoscout24.cli:cli"
+mobile-de = "clis.mobile_de.cli:cli"
+automotive-unified = "clis.automotive_unified.cli:cli"
+catastro = "clis.catastro.cli:cli"
+contratacion = "clis.contratacion.cli:cli"
+maintenance = "clis.maintenance.cli:cli"
+insurance-compare = "clis.insurance_compare.cli:cli"
 
 [tool.setuptools]
 py-modules = ["duck_core"]

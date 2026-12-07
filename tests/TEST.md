@@ -20,3 +20,10 @@
 - Respuestas reales verificadas en INE, Eurostat, Datos.gob.es y BOE Subastas. El sumario del 5 de diciembre de 2026 incluyó 49 avisos que mencionaban subastas.
 - El servicio REST de carburantes respondió HTTP 503. Se verificó el filtrado por provincia, la ordenación y el uso de una copia local en sus pruebas.
 - Ovoko, Rastreator e Idealista se probaron con enlaces y datos locales. Los submódulos UMA quedaron fuera de estas pruebas.
+
+## Ampliación 0.3.0
+
+- `python -m pip install -e ".[test]"` y `python -m pytest -q`: 30 pruebas superadas.
+- Se comprobó `--help` en los diez comandos instalados y la documentación de los 23 puntos de entrada.
+- Se verificaron datos descriptivos del Catastro con la referencia que publica su documentación y tres registros reales del feed de contratación.
+- Los enlaces de recambios y vehículos se verificaron sin abrir un navegador. Las comparativas y el mantenimiento usaron datos sintéticos.

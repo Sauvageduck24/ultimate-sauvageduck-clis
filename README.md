@@ -33,6 +33,12 @@ Las herramientas UMA conservan su propia instalación. Para obtener también sus
 - Datos públicos: [BOE Subastas](clis/boe_subastas), [carburantes](clis/fuel_spain), [INE](clis/ine), [Eurostat](clis/eurostat) y [Datos.gob.es](clis/datosgob).
 - Archivos propios: [renovaciones de seguros](clis/insurance_renewal) y [plazos académicos](clis/academic_deadlines).
 
+## Más catálogos y comparadores
+
+- Recambios: [PartSouq](clis/partsouq), [RealOEM](clis/realoem) y [búsqueda unificada por OEM](clis/automotive_unified).
+- Vehículos: [Coches.net](clis/cochesnet), [AutoScout24](clis/autoscout24), [mobile.de](clis/mobile_de) y [planes de mantenimiento](clis/maintenance).
+- Datos públicos y presupuestos: [Catastro](clis/catastro), [Contratación del Sector Público](clis/contratacion) y [comparador local de seguros](clis/insurance_compare).
+
 ## Mejorar o añadir una CLI
 
 Cualquiera puede mejorar una CLI existente o proponer otra. Abre un issue para describir la operación o un pull request con un cambio concreto, un ejemplo y su resultado de validación. Cada carpeta tiene un `PROMPT.md` para pedirle a Codex que actualice esa herramienta. [PROMPTS.md](PROMPTS.md) contiene el punto de entrada para añadir otra.
