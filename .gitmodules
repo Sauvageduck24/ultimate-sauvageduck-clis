@@ -1,0 +1,6 @@
+[submodule "clis/uma/upstream"]
+	path = clis/uma/upstream
+	url = https://github.com/Sauvageduck24/CLI-CV-UMA.git
+[submodule "clis/uma_unchained/upstream"]
+	path = clis/uma_unchained/upstream
+	url = https://github.com/Sauvageduck24/CLI-CV-UMA-UNCHAINED.git
