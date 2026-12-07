@@ -1,7 +1,7 @@
-# academic-deadlines
+# Academic deadlines
 
-Combina CSV UTF-8 con `title,due_date` y `course` opcional. Ordena por día y elimina duplicados por título, fecha y asignatura. Usa fechas `AAAA-MM-DD`.
+Combine UTF-8 CSV files with `title,due_date` and optional `course` columns. Sort by date and remove duplicates by title, date, and course. Dates use `YYYY-MM-DD`.
 
 ```powershell
-academic-deadlines upcoming curso1.csv curso2.csv --from 2026-12-07 --days 30 --json
+academic-deadlines upcoming course1.csv course2.csv --from 2026-12-07 --days 30 --json
 ```

@@ -1,3 +1,5 @@
-# Actualiza fuel-spain
+# Update fuel-spain
 
-> Implementa [cambio solicitado] en fuel-spain. Revisa [las operaciones del ministerio](https://sedeaplicaciones.minetur.gob.es/ServiciosRestCarburantes/PreciosCarburantes/help). Prueba precios con coma, precios ausentes y filtro de municipio. Valida el cambio, conserva los comandos existentes y actualiza README.md.
+> Implement **[requested change]** for `fuel-spain`. Read this folder?s `AGENTS.md`, `README.md`, and only the affected code and tests. Preserve current commands and JSON output. Add a focused test, update this README, and validate locally. Keep network use within documented public interfaces and service limits. Do not change unrelated CLIs.
+
+Respect documented service terms, attribution, and rate limits. Use local user-provided data when no authorized API is available.

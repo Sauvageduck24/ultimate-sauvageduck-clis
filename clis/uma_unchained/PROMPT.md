@@ -1,3 +1,3 @@
-# Actualiza uma-unchained
+# Update UMA CV UNCHAINED
 
-> Implementa [cambio solicitado] en uma-unchained. Lee upstream/README.md. Revisa cambios offline y usa datos sintéticos. Cualquier validación con escrituras reales requiere una petición explícita y un entorno autorizado. Actualiza el puntero al commit de origen. Documenta el ejemplo nuevo y qué has comprobado.
+> Read the upstream project instructions and implement the requested change in this submodule. Preserve its public interface and tests. Keep credentials and academic data out of Git. Do not modify unrelated CLIs.

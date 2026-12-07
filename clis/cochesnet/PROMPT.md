@@ -1,3 +1,5 @@
-# Actualiza cochesnet
+# Update cochesnet
 
-> Implementa [cambio solicitado] en cochesnet. Verifica [la ruta pública de ejemplo](https://www.coches.net/toyota/corolla/segunda-mano/zaragoza/). Prueba una muestra par, una vacía y el rechazo de importes inválidos. Valida el cambio, conserva los comandos existentes y actualiza README.md.
+> Implement **[requested change]** for `cochesnet`. Read this folder?s `AGENTS.md`, `README.md`, and only the affected code and tests. Preserve current commands and JSON output. Add a focused test, update this README, and validate locally. Keep network use within documented public interfaces and service limits. Do not change unrelated CLIs.
+
+Respect documented service terms, attribution, and rate limits. Use local user-provided data when no authorized API is available.

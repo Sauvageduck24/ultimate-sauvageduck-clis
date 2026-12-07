@@ -1,5 +1,3 @@
-# uma
+# UMA CV
 
-El código vive en el submódulo upstream, que es CLI-CV-UMA. Úsalo como CLI independiente de solo lectura y mantén las sesiones fuera de Git.
-
-Para cambios, lee [PROMPT.md](PROMPT.md) y conserva la interfaz pública.
+The implementation lives in the `upstream` Git submodule. Keep it as an independent project. Read its upstream README and instructions before making changes.

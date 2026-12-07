@@ -1,8 +1,8 @@
-# autoscout24
+# AutoScout24
 
-`browse` genera la URL del catálogo español. `compare` ordena un CSV UTF-8 de ofertas propias con `label,country,price_eur`. El país se filtra según las etiquetas del archivo.
+`browse` creates a URL for the Spanish catalog. `compare` sorts your own UTF-8 CSV with `label,country,price_eur`. Country filtering uses values from the file.
 
 ```powershell
 autoscout24 browse toyota corolla --json
-autoscout24 compare ofertas.csv --country DE --json
+autoscout24 compare listings.csv --country DE --json
 ```

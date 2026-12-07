@@ -1,8 +1,8 @@
-# contratacion
+# Public procurement
 
-Lee una página Atom oficial de perfiles del contratante. Devuelve identificador, título, actualización y enlace. `--input` lee una copia UTF-8. El filtro por título ignora acentos. Cada entrada refleja lo que publicó el feed.
+Read a public Atom feed from a contracting authority profile. Results include identifier, title, update time, and link. `--input` reads a UTF-8 copy. Title filtering ignores accents. Each entry reflects the feed's published content.
 
 ```powershell
-contratacion notices --contains "servicio" --limit 5 --json
-contratacion notices --input licitaciones.atom --json
+contratacion notices --contains "service" --limit 5 --json
+contratacion notices --input tenders.atom --json
 ```

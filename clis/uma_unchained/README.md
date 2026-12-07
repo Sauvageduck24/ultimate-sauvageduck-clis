@@ -1,6 +1,5 @@
-# CV UMA UNCHAINED
+# UMA CV UNCHAINED
 
-> [!CAUTION]
-> **Se ejecuta bajo la responsabilidad de cada uno y bajo su propio criterio.** Puede preparar cambios en Moodle. Revisa la advertencia y las instrucciones del proyecto de origen.
+Separate Moodle write-capable project; see its prominent warning and confirmation requirements. The implementation is maintained in the `upstream` Git submodule at its independent repository.
 
-`upstream/` contiene [CLI-CV-UMA-UNCHAINED](https://github.com/Sauvageduck24/CLI-CV-UMA-UNCHAINED) como submódulo. La instalación general del monorepo no lo instala. Consulta [su README](upstream/README.md) si decides usarlo.
+Initialize sources with `git submodule update --init`. Follow the upstream README and instructions for installation and use.

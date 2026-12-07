@@ -1,6 +1,6 @@
 ---
 name: "boja-cli"
-description: "Preparar b?squedas en el bolet?n oficial andaluz."
+description: "Use the boja command-line tool in ultimate-sauvageduck-clis."
 ---
 
-Lee `README.md` y ejecuta `python -m clis.boja.cli --help`. Usa `--json` para resultados de m?quina.
+Read this folder?s `README.md` for commands and data limitations. Run `boja --help` to inspect the installed interface. Add `--json` for machine-readable output. Read `AGENTS.md` and `PROMPT.md` before changing the CLI.

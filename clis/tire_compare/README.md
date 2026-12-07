@@ -1,9 +1,7 @@
-# Comparador de neum?ticos
+# Tire quote comparison
 
-Comparar importes de neum?ticos aportados en CSV. El comando ofrece ?nicamente el alcance descrito aqu?; no automatiza acciones autenticadas ni elude restricciones.
+Compare user-provided tire quotes from a local CSV. Required columns are `size,provider,unit_eur,shipping_eur`. This CLI does not query tire stores.
 
-Instalaci?n desde la ra?z: `python -m pip install -e .`.
-
-Comandos disponibles: `python -m clis.tire_compare.cli --help`. A?ade `--json` para salida de agente.
-
-CSV UTF-8: `size,provider,unit_eur,shipping_eur`.
+```powershell
+tire-compare quotes.csv --size 205/55R16 --quantity 4 --json
+```

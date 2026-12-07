@@ -1,6 +1,6 @@
-# eurostat
+# Eurostat
 
-Devuelve JSON-stat por zona y período exacto. Puedes repetir `--dimension CLAVE VALOR`. Usa códigos de la Statistics API general.
+Return JSON-stat data for an exact geography and period. Repeat `--dimension KEY VALUE` as needed. Use codes from the general Statistics API.
 
 ```powershell
 eurostat data demo_pjan --geo ES --time 2024 --dimension sex T --dimension age TOTAL --json

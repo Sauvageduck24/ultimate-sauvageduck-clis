@@ -1,7 +1,7 @@
 # BOJA
 
-Preparar b?squedas en el bolet?n oficial andaluz. El comando ofrece ?nicamente el alcance descrito aqu?; no automatiza acciones autenticadas ni elude restricciones.
+Opens the official Andalusian gazette portal so the query can be entered manually. It does not automate authenticated actions or bypass restrictions.
 
-Instalaci?n desde la ra?z: `python -m pip install -e .`.
-
-Comandos disponibles: `python -m clis.boja.cli --help`. A?ade `--json` para salida de agente.
+```powershell
+boja search scholarship --json
+```

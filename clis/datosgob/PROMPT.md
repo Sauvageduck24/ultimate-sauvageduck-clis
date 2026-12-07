@@ -1,3 +1,5 @@
-# Actualiza datosgob
+# Update datosgob
 
-> Implementa [cambio solicitado] en datosgob. Consulta [la API de datos.gob.es](https://datos.gob.es/es/accessible-apidata). Comprueba el tamaño y el inicio de página, el campo `next` y los títulos multilingües. Valida el cambio, conserva los comandos existentes y actualiza README.md.
+> Implement **[requested change]** for `datosgob`. Read this folder?s `AGENTS.md`, `README.md`, and only the affected code and tests. Preserve current commands and JSON output. Add a focused test, update this README, and validate locally. Keep network use within documented public interfaces and service limits. Do not change unrelated CLIs.
+
+Respect documented service terms, attribution, and rate limits. Use local user-provided data when no authorized API is available.

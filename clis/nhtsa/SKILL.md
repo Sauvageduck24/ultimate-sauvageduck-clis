@@ -1,6 +1,6 @@
 ---
 name: "nhtsa-cli"
-description: "Decodificar VIN con el API p?blico oficial."
+description: "Use the nhtsa command-line tool in ultimate-sauvageduck-clis."
 ---
 
-Lee `README.md` y ejecuta `python -m clis.nhtsa.cli --help`. Usa `--json` para resultados de m?quina.
+Read this folder?s `README.md` for commands and data limitations. Run `nhtsa --help` to inspect the installed interface. Add `--json` for machine-readable output. Read `AGENTS.md` and `PROMPT.md` before changing the CLI.

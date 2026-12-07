@@ -1,6 +1,6 @@
 ---
-name: insurance-renewal-cli
-description: Usa o mantén el CLI insurance-renewal de ultimate-sauvageduck-clis.
+name: "insurance-renewal-cli"
+description: "Use the insurance-renewal command-line tool in ultimate-sauvageduck-clis."
 ---
 
-Lee README.md para los comandos y PROMPT.md para su mantenimiento.
+Read this folder?s `README.md` for commands and data limitations. Run `insurance-renewal --help` to inspect the installed interface. Add `--json` for machine-readable output. Read `AGENTS.md` and `PROMPT.md` before changing the CLI.

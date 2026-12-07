@@ -1,3 +1,5 @@
-# Actualiza academic-deadlines
+# Update academic-deadlines
 
-> Implementa [cambio solicitado] en academic-deadlines. Conserva la deduplicación y la separación por asignatura. Prueba entradas duplicadas de varios archivos y fechas en los extremos. Valida el cambio, conserva los comandos existentes y actualiza README.md.
+> Implement **[requested change]** for `academic-deadlines`. Read this folder?s `AGENTS.md`, `README.md`, and only the affected code and tests. Preserve current commands and JSON output. Add a focused test, update this README, and validate locally. Keep network use within documented public interfaces and service limits. Do not change unrelated CLIs.
+
+Respect documented service terms, attribution, and rate limits. Use local user-provided data when no authorized API is available.

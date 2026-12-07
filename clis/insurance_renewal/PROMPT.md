@@ -1,3 +1,5 @@
-# Actualiza insurance-renewal
+# Update insurance-renewal
 
-> Implementa [cambio solicitado] en insurance-renewal. Conserva el cálculo local de rangos. Prueba las dos columnas de fecha y los límites del intervalo. Usa plazos de aviso facilitados por el usuario. Valida el cambio, conserva los comandos existentes y actualiza README.md.
+> Implement **[requested change]** for `insurance-renewal`. Read this folder?s `AGENTS.md`, `README.md`, and only the affected code and tests. Preserve current commands and JSON output. Add a focused test, update this README, and validate locally. Keep network use within documented public interfaces and service limits. Do not change unrelated CLIs.
+
+Respect documented service terms, attribution, and rate limits. Use local user-provided data when no authorized API is available.

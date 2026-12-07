@@ -1,5 +1,7 @@
-# Safety Gate
+# EU Safety Gate
 
-Abre el portal oficial de alertas de seguridad de la UE y conserva el t?rmino de b?squeda para introducirlo manualmente. No extrae p?ginas ni datos del portal.
+Open the official EU product safety alerts portal and keep the search term in the result for manual entry. This CLI does not scrape portal pages or data.
 
-Uso: `eu-recalls search juguetes --json`. Fuente: https://ec.europa.eu/safety-gate-alerts/screen/webReport
+```powershell
+eu-recalls search toys --json
+```

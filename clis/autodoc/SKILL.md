@@ -1,6 +1,6 @@
 ---
-name: autodoc-cli
-description: Usa o mantén el CLI autodoc de ultimate-sauvageduck-clis.
+name: "autodoc-cli"
+description: "Use the autodoc command-line tool in ultimate-sauvageduck-clis."
 ---
 
-Lee README.md para los comandos y AGENTS.md para las restricciones de la integración. Usa PROMPT.md para una tarea de mantenimiento.
+Read this folder?s `README.md` for commands and data limitations. Run `autodoc --help` to inspect the installed interface. Add `--json` for machine-readable output. Read `AGENTS.md` and `PROMPT.md` before changing the CLI.

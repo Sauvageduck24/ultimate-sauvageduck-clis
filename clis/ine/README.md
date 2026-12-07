@@ -1,6 +1,6 @@
-# ine
+# INE
 
-Consulta una tabla del INE. `--latest` se aplica a la API por serie. `--limit` acota las series mostradas en la salida. Los datos se devuelven tal como los proporciona Tempus.
+Query an INE table. `--latest` applies to each series; `--limit` caps the number of series displayed. Data is returned as provided by Tempus.
 
 ```powershell
 ine table 50902 --latest 2 --limit 5 --json

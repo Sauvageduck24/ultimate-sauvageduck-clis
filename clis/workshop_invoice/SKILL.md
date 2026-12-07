@@ -1,6 +1,6 @@
 ---
-name: "workshop_invoice-cli"
-description: "Sumar presupuestos propios en CSV."
+name: "workshop-invoice-cli"
+description: "Use the workshop-invoice command-line tool in ultimate-sauvageduck-clis."
 ---
 
-Lee `README.md` y ejecuta `python -m clis.workshop_invoice.cli --help`. Usa `--json` para resultados de m?quina.
+Read this folder?s `README.md` for commands and data limitations. Run `workshop-invoice --help` to inspect the installed interface. Add `--json` for machine-readable output. Read `AGENTS.md` and `PROMPT.md` before changing the CLI.

@@ -1,29 +1,38 @@
-# Pruebas iniciales
+# Test plan and results
 
-- Comprueba que los comandos producen JSON y rechazan filtros inválidos.
-- Verifica el parseo de sumarios y la agrupación de referencias con datos de prueba pequeños.
-- Ejecuta comprobaciones reales de BOE y BORME con su API.
-- Verifica que Wallapop y AUTODOC preparan enlaces sin abrir el navegador.
+## Plan
 
-## Resultado
+- Test JSON output and reject invalid filters and malformed local input.
+- Test parsers and grouping logic with small controlled fixtures.
+- Query official BOE/BORME and public-data services where reasonable.
+- Verify Wallapop and AUTODOC produce search links without scraping.
+- Exercise local comparisons with synthetic CSV files.
+- Do not use personal academic data or write to Moodle. UMA submodules are excluded from this test suite.
 
-- Instalación editable en Windows con Python 3.11.
-- pytest -q: 6 pruebas superadas.
-- Entradas instaladas: wallapop y autodoc produjeron enlaces en JSON.
-- API oficial: el 4 de diciembre de 2026 devolvió 213 entradas BOE y 72 BORME. Se recuperaron los metadatos de BOE-A-2006-20764.
-- Los dos submódulos UMA se verificaron por referencia Git. Las comprobaciones anteriores solo ejecutaron los tres comandos de este monorepo.
+## Initial release
 
-## Ampliación 0.2.0
+- Editable install on Windows with Python 3.11. Six tests passed.
+- BOE API returned 213 BOE items and 72 BORME items for 2026-12-04; metadata for BOE-A-2006-20764 was retrieved.
+- UMA submodules were checked by their Git references; the main suite ran only the three initial commands.
 
-- `python -m pip install -e ".[test]"` y `python -m pytest -q`: 19 pruebas superadas.
-- Se comprobó `--help` en los diez comandos instalados.
-- Respuestas reales verificadas en INE, Eurostat, Datos.gob.es y BOE Subastas. El sumario del 5 de diciembre de 2026 incluyó 49 avisos que mencionaban subastas.
-- El servicio REST de carburantes respondió HTTP 503. Se verificó el filtrado por provincia, la ordenación y el uso de una copia local en sus pruebas.
-- Ovoko, Rastreator e Idealista se probaron con enlaces y datos locales. Los submódulos UMA quedaron fuera de estas pruebas.
+## Version 0.2.0
 
-## Ampliación 0.3.0
+- 19 tests passed. Help output was checked for the ten installed commands.
+- Live results were verified for INE, Eurostat, datos.gob.es, and BOE auctions.
+- The fuel-price service returned HTTP 503; filtering and saved JSON input were checked locally.
+- Ovoko, Rastreator, and Idealista used links and local data.
 
-- `python -m pip install -e ".[test]"` y `python -m pytest -q`: 30 pruebas superadas.
-- Se comprobó `--help` en los diez comandos instalados y la documentación de los 23 puntos de entrada.
-- Se verificaron datos descriptivos del Catastro con la referencia que publica su documentación y tres registros reales del feed de contratación.
-- Los enlaces de recambios y vehículos se verificaron sin abrir un navegador. Las comparativas y el mantenimiento usaron datos sintéticos.
+## Version 0.3.0
+
+- 30 tests passed. Help output was checked for ten commands, and all 23 project entry points were inspected.
+- Catastro public example data and three real procurement feed entries were verified.
+- Vehicle and parts links were checked without opening a browser; comparisons used synthetic data.
+
+## Version 0.4.0
+
+- Test plan: ten new CLIs, including vPIC response parsing, Open Charge Map key handling, public portal links, local cost calculations, and CSV validation.
+- Result: `python -m pytest -q` passed 41 tests.
+- All ten new installed commands returned help successfully.
+- The NHTSA vPIC API returned a successful response for a public sample VIN. The flat response parser was verified against that response.
+- Open Charge Map live use requires a user's API key and was not tested without one.
+- Manual portal linkers do not claim to fetch or scrape results.

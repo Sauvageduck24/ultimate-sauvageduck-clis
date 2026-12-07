@@ -1,3 +1,5 @@
-# Actualiza contratacion
+# Update contratacion
 
-> Implementa [cambio solicitado] en contratacion. Revisa [las fuentes oficiales de Hacienda](https://www.hacienda.gob.es/eu-ES/GobiernoAbierto/Datos%20Abiertos/Paginas/licitaciones_plataforma_contratacion.aspx). Mantén el límite de tamaño y el rechazo de DTD. Prueba el filtro con Atom sintético. Valida el cambio, conserva los comandos existentes y actualiza README.md.
+> Implement **[requested change]** for `contratacion`. Read this folder?s `AGENTS.md`, `README.md`, and only the affected code and tests. Preserve current commands and JSON output. Add a focused test, update this README, and validate locally. Keep network use within documented public interfaces and service limits. Do not change unrelated CLIs.
+
+Use public Atom feeds or user-supplied copies. Do not submit tenders or automate authenticated actions.

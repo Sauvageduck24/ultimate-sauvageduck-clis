@@ -1,9 +1,7 @@
-# Historial de veh?culo
+# Vehicle history
 
-Validar y ordenar un historial propio en CSV. El comando ofrece ?nicamente el alcance descrito aqu?; no automatiza acciones autenticadas ni elude restricciones.
+Validate and sort a locally supplied vehicle history CSV. Required columns are `date,odometer_km,description`; odometer readings must not decrease. This does not query external vehicle records.
 
-Instalaci?n desde la ra?z: `python -m pip install -e .`.
-
-Comandos disponibles: `python -m clis.vehicle_history.cli --help`. A?ade `--json` para salida de agente.
-
-CSV UTF-8: `date,odometer_km,description` con kilometraje no decreciente.
+```powershell
+vehicle-history history.csv --json
+```

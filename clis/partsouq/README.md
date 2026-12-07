@@ -1,6 +1,6 @@
-# partsouq
+# PartSouq
 
-Abre el catálogo de PartSouq por referencia OEM con `--open`. El comando genera un enlace y no recupera precios.
+Open the PartSouq catalog by OEM reference with `--open`. The command creates a link and does not retrieve prices.
 
 ```powershell
 partsouq search --oem 90915YZZE1 --json

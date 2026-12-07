@@ -1,7 +1,7 @@
-# datosgob
+# datos.gob.es
 
-Lista datasets del catálogo por etiqueta exacta. La primera página es 0. La salida JSON contiene `page`, `next` y `datasets`.
+List datasets by exact catalog tag. The first page is 0. JSON output contains `page`, `next`, and `datasets`.
 
 ```powershell
-datosgob datasets --keyword transporte --limit 5 --json
+datosgob datasets --keyword transport --limit 5 --json
 ```

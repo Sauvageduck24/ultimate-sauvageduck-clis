@@ -1,7 +1,7 @@
 # insurance-compare
 
-Lee presupuestos propios en CSV UTF-8 con `provider,annual_eur,deductible_eur` y los campos opcionales `coverage,exclusions`. Separa las etiquetas con `|`. `--sort deductible` ordena por franquicia en vez de prima.
+Read your own UTF-8 CSV quotes with `provider,annual_eur,deductible_eur` and optional `coverage,exclusions` fields. Separate labels with `|`. `--sort deductible` sorts by deductible instead of premium.
 
 ```powershell
-insurance-compare compare ofertas.csv --require lunas --json
+insurance-compare compare quotes.csv --require glass --json
 ```

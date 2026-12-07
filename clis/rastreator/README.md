@@ -1,8 +1,8 @@
-# rastreator
+# Rastreator
 
-Abre el comparador de seguros. Ordena un CSV UTF-8 con `provider,annual_eur` y columnas opcionales `coverage,notes`. Los importes son primas anuales en euros aportadas por el usuario.
+Open the insurance comparison portal. Sort your own UTF-8 CSV with `provider,annual_eur` and optional `coverage,notes`. Premiums are user-provided annual amounts in euros.
 
 ```powershell
-rastreator browse coche --open
-rastreator compare presupuestos.csv --json
+rastreator browse car --open
+rastreator compare quotes.csv --json
 ```

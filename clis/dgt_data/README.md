@@ -1,7 +1,7 @@
-# DGT Datos Abiertos
+# DGT open data catalog
 
-Preparar b?squedas en el cat?logo oficial datos.gob.es. El comando ofrece ?nicamente el alcance descrito aqu?; no automatiza acciones autenticadas ni elude restricciones.
+Prepare a public catalog search for DGT datasets on datos.gob.es. Review the search and data manually on the official portal.
 
-Instalaci?n desde la ra?z: `python -m pip install -e .`.
-
-Comandos disponibles: `python -m clis.dgt_data.cli --help`. A?ade `--json` para salida de agente.
+```powershell
+dgt-opendata search traffic --json
+```

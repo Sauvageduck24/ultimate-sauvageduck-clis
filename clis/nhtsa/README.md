@@ -1,9 +1,9 @@
 # NHTSA vPIC
 
-Decodificar VIN con el API p?blico oficial. El comando ofrece ?nicamente el alcance descrito aqu?; no automatiza acciones autenticadas ni elude restricciones.
+Decode a 17-character VIN using the public official NHTSA vPIC API. Vehicles not registered in the United States may have incomplete data.
 
-Instalaci?n desde la ra?z: `python -m pip install -e .`.
+```powershell
+nhtsa decode 1HGCM82633A004352 --year 2003 --json
+```
 
-Comandos disponibles: `python -m clis.nhtsa.cli --help`. A?ade `--json` para salida de agente.
-
-Fuente: https://vpic.nhtsa.dot.gov/api/. vPIC cubre principalmente fabricantes con datos de EE.UU.; no garantiza decodificaci?n completa de veh?culos europeos.
+Source: https://vpic.nhtsa.dot.gov/api/. vPIC is mainly populated from manufacturers that report U.S. vehicle data.

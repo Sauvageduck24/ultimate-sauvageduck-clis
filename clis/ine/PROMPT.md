@@ -1,3 +1,5 @@
-# Actualiza ine
+# Update ine
 
-> Implementa [cambio solicitado] en ine. Consulta [la API JSON del INE](https://www.ine.es/dyngs/DAB/index.htm?cid=1102). Mantén separado el límite de series del número de observaciones por serie. Valida el cambio, conserva los comandos existentes y actualiza README.md.
+> Implement **[requested change]** for `ine`. Read this folder?s `AGENTS.md`, `README.md`, and only the affected code and tests. Preserve current commands and JSON output. Add a focused test, update this README, and validate locally. Keep network use within documented public interfaces and service limits. Do not change unrelated CLIs.
+
+Respect documented service terms, attribution, and rate limits. Use local user-provided data when no authorized API is available.

@@ -1,6 +1,6 @@
 ---
-name: "dgt_data-cli"
-description: "Preparar b?squedas en el cat?logo oficial datos.gob.es."
+name: "dgt-data-cli"
+description: "Use the dgt-data command-line tool in ultimate-sauvageduck-clis."
 ---
 
-Lee `README.md` y ejecuta `python -m clis.dgt_data.cli --help`. Usa `--json` para resultados de m?quina.
+Read this folder?s `README.md` for commands and data limitations. Run `dgt-data --help` to inspect the installed interface. Add `--json` for machine-readable output. Read `AGENTS.md` and `PROMPT.md` before changing the CLI.

@@ -1,5 +1,5 @@
 # wallapop
 
-Trabaja con enlaces oficiales y con SQLite para las búsquedas que escribe el usuario. Conserva los filtros en euros y el contrato JSON.
+Read `README.md` and `PROMPT.md` in this folder first. Preserve existing commands and JSON contracts. Modify only this CLI, required shared utilities, and its tests. Use documented, authorized interfaces, protect credentials and private data, and update the catalog only for implemented behavior.
 
-Para cambios, lee [PROMPT.md](PROMPT.md) y conserva la interfaz pública.
+Use official search links and the local SQLite store for user-created searches. Do not scrape listings or imply that saved searches are live alerts.

@@ -1,6 +1,6 @@
 ---
-name: ine-cli
-description: Usa o mantén el CLI ine de ultimate-sauvageduck-clis.
+name: "ine-cli"
+description: "Use the ine command-line tool in ultimate-sauvageduck-clis."
 ---
 
-Lee README.md para los comandos y PROMPT.md para su mantenimiento.
+Read this folder?s `README.md` for commands and data limitations. Run `ine --help` to inspect the installed interface. Add `--json` for machine-readable output. Read `AGENTS.md` and `PROMPT.md` before changing the CLI.

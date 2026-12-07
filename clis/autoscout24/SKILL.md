@@ -1,6 +1,6 @@
 ---
-name: autoscout24-cli
-description: Usa o mantén el CLI autoscout24 de ultimate-sauvageduck-clis.
+name: "autoscout24-cli"
+description: "Use the autoscout24 command-line tool in ultimate-sauvageduck-clis."
 ---
 
-Lee README.md para los comandos y PROMPT.md para su mantenimiento.
+Read this folder?s `README.md` for commands and data limitations. Run `autoscout24 --help` to inspect the installed interface. Add `--json` for machine-readable output. Read `AGENTS.md` and `PROMPT.md` before changing the CLI.

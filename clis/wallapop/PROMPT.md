@@ -1,3 +1,5 @@
-# Actualiza wallapop
+# Update wallapop
 
-> Implementa [cambio solicitado] en wallapop. Lee las condiciones de Wallapop antes de añadir capturas de anuncios o llamadas a servidores. Para mejorar búsqueda o favoritos locales, valida la codificación, las URLs y la persistencia sin abrir el navegador. Documenta el ejemplo nuevo y qué has comprobado.
+> Implement **[requested change]** for `wallapop`. Read this folder?s `AGENTS.md`, `README.md`, and only the affected code and tests. Preserve current commands and JSON output. Add a focused test, update this README, and validate locally. Keep network use within documented public interfaces and service limits. Do not change unrelated CLIs.
+
+Use official search links and the local SQLite store for user-created searches. Do not scrape listings or imply that saved searches are live alerts.

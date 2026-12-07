@@ -1,5 +1,3 @@
-# uma-unchained
+# UMA CV UNCHAINED
 
-El código vive en upstream. El usuario confirma los envíos y publicaciones en Moodle. Mantén visible la advertencia y separa esta herramienta de la de solo lectura.
-
-Para cambios, lee [PROMPT.md](PROMPT.md) y conserva la interfaz pública.
+The implementation lives in the `upstream` Git submodule. Keep it as an independent project. Read its upstream README and instructions before making changes.

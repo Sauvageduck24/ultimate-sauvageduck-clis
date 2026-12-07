@@ -1,3 +1,5 @@
-# Actualiza eurostat
+# Update eurostat
 
-> Implementa [cambio solicitado] en eurostat. Revisa [la Statistics API](https://ec.europa.eu/eurostat/en/web/user-guides/data-browser/api-data-access/api-getting-started/api). Mantén los filtros obligatorios y no aplanes las dimensiones sin preservar su correspondencia con los valores. Valida el cambio, conserva los comandos existentes y actualiza README.md.
+> Implement **[requested change]** for `eurostat`. Read this folder?s `AGENTS.md`, `README.md`, and only the affected code and tests. Preserve current commands and JSON output. Add a focused test, update this README, and validate locally. Keep network use within documented public interfaces and service limits. Do not change unrelated CLIs.
+
+Respect documented service terms, attribution, and rate limits. Use local user-provided data when no authorized API is available.

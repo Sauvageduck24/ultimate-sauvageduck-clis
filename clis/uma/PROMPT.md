@@ -1,3 +1,3 @@
-# Actualiza uma
+# Update UMA CV
 
-> Implementa [cambio solicitado] en uma. Lee upstream/AGENTS.md. Si la mejora requiere código, trabaja en el repositorio de origen con autorización y actualiza aquí la referencia del submódulo a un commit publicado. Documenta el ejemplo nuevo y qué has comprobado.
+> Read the upstream project instructions and implement the requested change in this submodule. Preserve its public interface and tests. Keep credentials and academic data out of Git. Do not modify unrelated CLIs.

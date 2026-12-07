@@ -1,6 +1,6 @@
 ---
 name: "eu-recalls-cli"
-description: "Abre el portal EU Safety Gate para consultar alertas manualmente."
+description: "Use the eu-recalls command-line tool in ultimate-sauvageduck-clis."
 ---
 
-Ejecuta `eu-recalls search <t?rmino> --json`. La b?squeda se completa manualmente en la web oficial.
+Read this folder?s `README.md` for commands and data limitations. Run `eu-recalls --help` to inspect the installed interface. Add `--json` for machine-readable output. Read `AGENTS.md` and `PROMPT.md` before changing the CLI.

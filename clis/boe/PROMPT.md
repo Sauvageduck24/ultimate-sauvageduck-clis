@@ -1,3 +1,5 @@
-# Actualiza boe
+# Update boe
 
-> Implementa [cambio solicitado] en boe. Si cambia el sumario, verifica la estructura JSON con una fecha publicada de BOE y BORME y cubre el nuevo caso en tests/test_clis.py. Reutiliza public_json y mantén los resultados anteriores. Documenta el ejemplo nuevo y qué has comprobado.
+> Implement **[requested change]** for `boe`. Read this folder?s `AGENTS.md`, `README.md`, and only the affected code and tests. Preserve current commands and JSON output. Add a focused test, update this README, and validate locally. Keep network use within documented public interfaces and service limits. Do not change unrelated CLIs.
+
+Use the official BOE open-data API. Preserve document identifiers, official links, gazette selection, and accent-insensitive title filtering.

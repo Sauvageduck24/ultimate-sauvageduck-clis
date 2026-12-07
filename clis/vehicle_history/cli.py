@@ -7,11 +7,11 @@ from duck_core import emit, input_file, json_option
 @click.argument("file",type=input_file)
 @json_option
 def cli(file,as_json):
-    """Lee columnas date, odometer_km, description; no consulta historiales externos."""
+    """Read date, odometer_km, and description columns; no external history is queried."""
     try:
         with file.open(encoding="utf-8-sig",newline="") as stream:
             reader=csv.DictReader(stream)
-            if not {"date","odometer_km","description"}.issubset(reader.fieldnames or []): raise click.ClickException("CSV requiere date,odometer_km,description.")
+            if not {"date","odometer_km","description"}.issubset(reader.fieldnames or []): raise click.ClickException("CSV requires date,odometer_km,description.")
             rows=[]; previous=-1
             for line,row in enumerate(reader,2):
                 try: day=date.fromisoformat(row["date"]); km=int(row["odometer_km"])

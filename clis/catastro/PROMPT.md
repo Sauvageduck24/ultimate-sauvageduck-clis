@@ -1,3 +1,5 @@
-# Actualiza catastro
+# Update catastro
 
-> Implementa [cambio solicitado] en catastro. Usa [Consulta_DNPRC](https://www.catastro.hacienda.gob.es/ws/Webservices_Libres.pdf#page=23) y su referencia pública de ejemplo. Mantén la salida limitada a los campos descriptivos de la herramienta. Valida el cambio, conserva los comandos existentes y actualiza README.md.
+> Implement **[requested change]** for `catastro`. Read this folder?s `AGENTS.md`, `README.md`, and only the affected code and tests. Preserve current commands and JSON output. Add a focused test, update this README, and validate locally. Keep network use within documented public interfaces and service limits. Do not change unrelated CLIs.
+
+Use only the public, non-protected property query. Never expose a user property reference in examples or logs.

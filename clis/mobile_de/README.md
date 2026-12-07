@@ -1,6 +1,6 @@
-# mobile-de
+# mobile.de
 
-Abre mobile.de en español con `--open`. `estimate` suma el precio, el transporte y otros importes que ya conoces. Los importes se expresan en euros.
+Use `--open` to open mobile.de in Spanish. `estimate` adds the purchase price, transport, and other amounts you already know. All amounts are in euros.
 
 ```powershell
 mobile-de browse --json

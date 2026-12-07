@@ -1,6 +1,6 @@
-# realoem
+# RealOEM
 
-Genera un enlace al buscador de referencias BMW de RealOEM. Usa `--json` para obtener solo los datos del enlace.
+Create a link to the RealOEM BMW part reference search. Use `--json` to retrieve link data.
 
 ```powershell
 realoem search --oem 11427512300 --open

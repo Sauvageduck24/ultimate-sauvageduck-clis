@@ -1,3 +1,5 @@
-# TED Europa
+# ted
 
-Modifica solo esta CLI y sus pruebas. Conserva contratos JSON y usa fuentes p?blicas/documentadas. No a?adas scraping ni acciones autenticadas.
+Read `README.md` and `PROMPT.md` in this folder first. Preserve existing commands and JSON contracts. Modify only this CLI, required shared utilities, and its tests. Use documented, authorized interfaces, protect credentials and private data, and update the catalog only for implemented behavior.
+
+Use only the public TED portal and manual search. Do not automate authenticated actions.

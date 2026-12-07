@@ -1,7 +1,7 @@
-# Coste de veh?culo
+# Vehicle ownership cost
 
-Estimar costes de uso introducidos por el usuario. El comando ofrece ?nicamente el alcance descrito aqu?; no automatiza acciones autenticadas ni elude restricciones.
+Estimate ownership costs using amounts provided by the user. The calculation does not estimate taxes, legal fees, or resale values.
 
-Instalaci?n desde la ra?z: `python -m pip install -e .`.
-
-Comandos disponibles: `python -m clis.vehicle_cost.cli --help`. A?ade `--json` para salida de agente.
+```powershell
+vehicle-cost --purchase 15000 --resale 3000 --fuel-year 1000 --insurance-year 500 --tax-year 100 --maintenance-year 400 --years 5 --json
+```

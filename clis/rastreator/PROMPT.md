@@ -1,3 +1,5 @@
-# Actualiza rastreator
+# Update rastreator
 
-> Implementa [cambio solicitado] en rastreator. Consulta [el comparador oficial](https://www.rastreator.com/seguros-de-coche). Conserva la lectura local y ordena usando decimales. Prueba cotizaciones con prima y cobertura distintas. Valida el cambio, conserva los comandos existentes y actualiza README.md.
+> Implement **[requested change]** for `rastreator`. Read this folder?s `AGENTS.md`, `README.md`, and only the affected code and tests. Preserve current commands and JSON output. Add a focused test, update this README, and validate locally. Keep network use within documented public interfaces and service limits. Do not change unrelated CLIs.
+
+Respect documented service terms, attribution, and rate limits. Use local user-provided data when no authorized API is available.

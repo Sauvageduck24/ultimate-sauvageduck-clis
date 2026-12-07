@@ -97,7 +97,7 @@ def dated_rows(files, label_key, date_key, start, days, *, source_key=None):
             try:
                 day = date.fromisoformat(row[date_key])
             except ValueError as exc:
-                raise click.ClickException(f"{file.name}, línea {line}: {date_key} debe ser AAAA-MM-DD.") from exc
+                raise click.ClickException(f"{file.name}, línea {line}: {date_key} must use YYYY-MM-DD.") from exc
             if start <= day <= end:
                 result.add((day, row[label_key], row.get(source_key) or ""))
     return sorted(result)
@@ -114,4 +114,4 @@ def public_json(url, *, params=None, headers=None):
     except requests.HTTPError as exc:
         raise click.ClickException(f"La API devolvió HTTP {exc.response.status_code}.") from exc
     except requests.RequestException as exc:
-        raise click.ClickException("No se pudo leer una respuesta JSON de la API.") from exc
+        raise click.ClickException("Could not read a JSON response from the API.") from exc

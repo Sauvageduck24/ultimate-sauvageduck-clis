@@ -1,6 +1,6 @@
 ---
-name: uma-cli
-description: Usa o mantén el CLI uma de ultimate-sauvageduck-clis.
+name: "uma-cli"
+description: "Use or maintain UMA CV from its independent upstream project."
 ---
 
-Lee README.md para los comandos y AGENTS.md para las restricciones de la integración. Usa PROMPT.md para una tarea de mantenimiento.
+Read this wrapper README, then initialize the upstream submodule and follow its own `SKILL.md` and README.

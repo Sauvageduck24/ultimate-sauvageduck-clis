@@ -1,6 +1,6 @@
 ---
-name: uma-unchained-cli
-description: Usa o mantén el CLI uma-unchained de ultimate-sauvageduck-clis.
+name: "uma-unchained-cli"
+description: "Use or maintain UMA CV UNCHAINED from its independent upstream project."
 ---
 
-Lee README.md para los comandos y AGENTS.md para las restricciones de la integración. Usa PROMPT.md para una tarea de mantenimiento.
+Read this wrapper README, then initialize the upstream submodule and follow its own `SKILL.md` and README.

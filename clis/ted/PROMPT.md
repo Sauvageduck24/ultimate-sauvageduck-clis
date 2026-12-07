@@ -1,3 +1,5 @@
-# Actualizar TED Europa
+# Update ted
 
-Implementa el cambio solicitado en `clis/ted`. Lee primero `AGENTS.md`, `README.md` y `cli.py`. Conserva comandos y JSON, respeta l?mites del servicio, actualiza pruebas y cat?logo. Evita nuevas dependencias y no automatices accesos restringidos.
+> Implement **[requested change]** for `ted`. Read this folder?s `AGENTS.md`, `README.md`, and only the affected code and tests. Preserve current commands and JSON output. Add a focused test, update this README, and validate locally. Keep network use within documented public interfaces and service limits. Do not change unrelated CLIs.
+
+Use only the public TED portal and manual search. Do not automate authenticated actions.

@@ -1,5 +1,5 @@
 # autodoc
 
-Genera enlaces y normaliza referencias en local. El catálogo no está conectado a una API verificada.
+Read `README.md` and `PROMPT.md` in this folder first. Preserve existing commands and JSON contracts. Modify only this CLI, required shared utilities, and its tests. Use documented, authorized interfaces, protect credentials and private data, and update the catalog only for implemented behavior.
 
-Para cambios, lee [PROMPT.md](PROMPT.md) y conserva la interfaz pública.
+Use generated catalog links and local reference normalization only. Do not scrape listings or claim a reference proves fitment.

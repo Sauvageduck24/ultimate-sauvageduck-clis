@@ -1,18 +1,19 @@
 # ultimate-sauvageduck-clis
 
-Colección open source de herramientas de línea de comandos para personas y agentes de IA. Cada CLI tiene su propia carpeta, instrucciones de mantenimiento y un prompt listo para Codex.
+An open source collection of command-line tools for people and AI agents. Each CLI has its own folder, maintenance instructions, and an update prompt for Codex and Claude.
 
-## Hoja de ruta
+## Roadmap
 
-- [x] [Wallapop](clis/wallapop). Enlaces de búsqueda con precio y apertura manual de fichas.
-- [x] [BOE](clis/boe). API oficial para sumarios del BOE y BORME y metadatos de legislación.
-- [x] [AUTODOC](clis/autodoc). Enlaces de búsqueda por OEM y normalización local de referencias.
-- [x] [CV UMA](clis/uma) y [CV UMA UNCHAINED](clis/uma_unchained). Proyectos independientes incluidos como submódulos.
-- [ ] Resto de propuestas en la [checklist completa del catálogo](CATALOGO.md).
+- [x] [Wallapop](clis/wallapop): search links, explicit browser opening, and local SQLite saved searches.
+- [x] [BOE](clis/boe): official BOE and BORME daily summaries and legislation metadata.
+- [x] [AUTODOC](clis/autodoc): OEM search links and local reference normalization.
+- [x] [UMA CV](clis/uma) and [UMA CV UNCHAINED](clis/uma_unchained): independent projects included as submodules.
+- [x] 30 additional CLI entry points for public data, catalogs, vehicle costs, and local comparisons.
+- [ ] Remaining proposals are listed in the [full catalog checklist](CATALOGO.md).
 
-Las marcas de arriba indican que hay una primera versión. La checklist conserva las capacidades pendientes y separa el catálogo de los comandos ya implementados.
+The checklist starts with a `Done` section containing implemented first versions, followed by pending ideas grouped by category. A checked item means only the documented initial scope is implemented.
 
-## Empezar
+## Getting started
 
 ```powershell
 git clone https://github.com/Sauvageduck24/ultimate-sauvageduck-clis.git
@@ -20,27 +21,24 @@ cd ultimate-sauvageduck-clis
 python -m pip install -e .
 wallapop search --query "Mercedes 190D" --max-price 3000 --json
 boe daily 2026-12-04 --contains "real decreto" --json
-autodoc search --oem 9815524580 --json
+nhtsa decode 1HGCM82633A004352 --year 2003 --json
 ```
 
-En Wallapop y AUTODOC, `--open` abre el enlace en el navegador para consultar el sitio manualmente. El BOE devuelve datos mediante la API oficial. Para instalar las dependencias de pruebas, usa `python -m pip install -e ".[test]"` y ejecuta `python -m pytest -q`.
+Use `--json` for agent-friendly output. `--open` explicitly opens a supported public search page in your browser. Some commands use official APIs; others work with local user-supplied files. Each CLI README describes its scope, data source, and limitations.
 
-Las herramientas UMA conservan su propia instalación. Para obtener también sus fuentes, usa `git submodule update --init`.
+Install test dependencies and run the test suite with `python -m pip install -e ".[test]"` and `python -m pytest -q`.
 
-## Diez herramientas adicionales
+The UMA tools retain their own installation instructions. Initialize their source submodules with `git submodule update --init`.
 
-- Catálogos y comparadores: [Ovoko](clis/ovoko), [Rastreator](clis/rastreator) e [Idealista](clis/idealista).
-- Datos públicos: [BOE Subastas](clis/boe_subastas), [carburantes](clis/fuel_spain), [INE](clis/ine), [Eurostat](clis/eurostat) y [Datos.gob.es](clis/datosgob).
-- Archivos propios: [renovaciones de seguros](clis/insurance_renewal) y [plazos académicos](clis/academic_deadlines).
+## Included tools
 
-## Más catálogos y comparadores
+- Vehicle parts and listings: [Ovoko](clis/ovoko), [PartSouq](clis/partsouq), [RealOEM](clis/realoem), [AUTODOC](clis/autodoc), [Coches.net](clis/cochesnet), [AutoScout24](clis/autoscout24), [mobile.de](clis/mobile_de), and [unified OEM search](clis/automotive_unified).
+- Property and public records: [Idealista](clis/idealista), [Catastro](clis/catastro), [BOE auctions](clis/boe_subastas), [BOJA](clis/boja), [TED Europe](clis/ted), and [public procurement](clis/contratacion).
+- Official datasets and services: [BOE](clis/boe), [INE](clis/ine), [Eurostat](clis/eurostat), [datos.gob.es](clis/datosgob), [DGT open data catalog](clis/dgt_data), [NHTSA vPIC](clis/nhtsa), [Open Charge Map](clis/ev_chargers), and [EU Safety Gate](clis/eu_recalls).
+- Local tools: [fuel prices](clis/fuel_spain), [insurance comparisons](clis/insurance_compare), [renewal dates](clis/insurance_renewal), [academic deadlines](clis/academic_deadlines), [maintenance plans](clis/maintenance), [vehicle costs](clis/vehicle_cost), [vehicle history](clis/vehicle_history), [workshop estimates](clis/workshop_invoice), and [tire quotes](clis/tire_compare).
 
-- Recambios: [PartSouq](clis/partsouq), [RealOEM](clis/realoem) y [búsqueda unificada por OEM](clis/automotive_unified).
-- Vehículos: [Coches.net](clis/cochesnet), [AutoScout24](clis/autoscout24), [mobile.de](clis/mobile_de) y [planes de mantenimiento](clis/maintenance).
-- Datos públicos y presupuestos: [Catastro](clis/catastro), [Contratación del Sector Público](clis/contratacion) y [comparador local de seguros](clis/insurance_compare).
+## Improve or add a CLI
 
-## Mejorar o añadir una CLI
+Anyone can improve an existing CLI or propose a new one. Open an issue describing the operation, or submit a pull request with a focused change, example, and validation result. Each CLI folder contains an `AGENTS.md`, `PROMPT.md`, and `SKILL.md` to make future maintenance easier. [PROMPTS.md](PROMPTS.md) explains how to update or build a CLI with a small context window.
 
-Cualquiera puede mejorar una CLI existente o proponer otra. Abre un issue para describir la operación o un pull request con un cambio concreto, un ejemplo y su resultado de validación. Cada carpeta tiene un `PROMPT.md` para pedirle a Codex que actualice esa herramienta. [PROMPTS.md](PROMPTS.md) contiene el punto de entrada para añadir otra.
-
-Licencia [MIT](LICENSE). Las plataformas y sus marcas tienen sus propios titulares.
+MIT license. Platforms and trademarks remain the property of their respective owners.

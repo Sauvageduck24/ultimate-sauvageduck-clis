@@ -1,3 +1,5 @@
-# Actualiza autodoc
+# Update autodoc
 
-> Implementa [cambio solicitado] en autodoc. Comprueba cómo se construye el enlace a partir de una referencia. Conserva la distinción entre formato, equivalencia OEM y compatibilidad real. Para añadir precios utiliza una API autorizada. Documenta el ejemplo nuevo y qué has comprobado.
+> Implement **[requested change]** for `autodoc`. Read this folder?s `AGENTS.md`, `README.md`, and only the affected code and tests. Preserve current commands and JSON output. Add a focused test, update this README, and validate locally. Keep network use within documented public interfaces and service limits. Do not change unrelated CLIs.
+
+Use generated catalog links and local reference normalization only. Do not scrape listings or claim a reference proves fitment.

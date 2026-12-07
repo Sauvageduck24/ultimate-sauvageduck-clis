@@ -9,7 +9,7 @@ def cli(): """Busca conjuntos de datos DGT en el cat?logo estatal."""
 @click.option("--open", "open_browser", is_flag=True, help="Abre el cat?logo en el navegador.")
 @json_option
 def search(query,open_browser,as_json):
-    """Abre el cat?logo p?blico; confirma manualmente la consulta y sus datos."""
+    """Open the public catalog; review the query and data manually."""
     url="https://datos.gob.es/es/catalogo?q="+quote_plus("DGT "+query.strip())
     if open_browser: click.launch(url)
     emit({"query":query,"url":url,"source":"https://datos.gob.es/"},as_json)

@@ -1,7 +1,7 @@
-# TED Europa
+# TED Europe
 
-Preparar b?squedas de licitaciones europeas. El comando ofrece ?nicamente el alcance descrito aqu?; no automatiza acciones autenticadas ni elude restricciones.
+Open the official European procurement portal so the query can be entered manually. This CLI does not automate authenticated actions or bypass restrictions.
 
-Instalaci?n desde la ra?z: `python -m pip install -e .`.
-
-Comandos disponibles: `python -m clis.ted.cli --help`. A?ade `--json` para salida de agente.
+```powershell
+ted search "software services" --json
+```
