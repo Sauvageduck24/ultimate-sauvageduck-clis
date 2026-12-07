@@ -27,6 +27,12 @@ En Wallapop y AUTODOC, `--open` abre el enlace en el navegador para consultar el
 
 Las herramientas UMA conservan su propia instalación. Para obtener también sus fuentes, usa `git submodule update --init`.
 
+## Diez herramientas adicionales
+
+- Catálogos y comparadores: [Ovoko](clis/ovoko), [Rastreator](clis/rastreator) e [Idealista](clis/idealista).
+- Datos públicos: [BOE Subastas](clis/boe_subastas), [carburantes](clis/fuel_spain), [INE](clis/ine), [Eurostat](clis/eurostat) y [Datos.gob.es](clis/datosgob).
+- Archivos propios: [renovaciones de seguros](clis/insurance_renewal) y [plazos académicos](clis/academic_deadlines).
+
 ## Mejorar o añadir una CLI
 
 Cualquiera puede mejorar una CLI existente o proponer otra. Abre un issue para describir la operación o un pull request con un cambio concreto, un ejemplo y su resultado de validación. Cada carpeta tiene un `PROMPT.md` para pedirle a Codex que actualice esa herramienta. [PROMPTS.md](PROMPTS.md) contiene el punto de entrada para añadir otra.

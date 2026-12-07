@@ -8,6 +8,10 @@ import click
 from duck_core import emit, json_option, open_link, open_option, search_url
 
 
+def catalog_url(keyword):
+    return search_url("https://www.autodoc.es/search", keyword=keyword)
+
+
 def canonical(reference):
     value = unicodedata.normalize("NFKC", reference).upper()
     result = re.sub(r"[\s.\-_/]+", "", value)
@@ -33,8 +37,7 @@ def search(oem, query, open_browser, as_json):
     keyword = canonical(oem) if oem is not None else query.strip()
     if not keyword:
         raise click.BadParameter("usa texto no vacío", param_hint="--query")
-    open_link(search_url("https://www.autodoc.es/search", keyword=keyword),
-              as_json, open_browser, keyword=keyword)
+    open_link(catalog_url(keyword), as_json, open_browser, keyword=keyword)
 
 
 @cli.command()

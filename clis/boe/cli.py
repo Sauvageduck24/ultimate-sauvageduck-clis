@@ -42,14 +42,19 @@ def cli():
 @json_option
 def daily(day, gazette, contains, as_json):
     """Lista las disposiciones de un día indicado como AAAA-MM-DD."""
+    terms = normalize(contains or "").split()
+    output = [row for row in daily_records(day, gazette)
+              if all(term in normalize(row["title"]) for term in terms)]
+    emit(output, as_json)
+
+
+def daily_records(day, gazette):
     payload = public_json(f"{API}/{gazette}/sumario/{day:%Y%m%d}")
     try:
         summary = payload["data"]["sumario"]
     except (KeyError, TypeError) as exc:
         raise click.ClickException("La respuesta no contiene el sumario esperado.") from exc
-    terms = normalize(contains or "").split()
-    output = [row for row in records(summary) if all(term in normalize(row["title"]) for term in terms)]
-    emit(output, as_json)
+    return records(summary)
 
 
 @cli.command()

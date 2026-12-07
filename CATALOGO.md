@@ -54,7 +54,7 @@
 - [ ] desguaceslatorre-cli | Desguaces La Torre | Consultar stock de piezas
 - [ ] desguacesmelli-cli | Desguaces Melli | Buscar recambios usados
 - [ ] rodes-cli | RO-DES | Localizar piezas entre desguaces
-- [ ] ovoko-cli | Ovoko | Comparar recambios usados europeos
+- [x] [ovoko-cli](clis/ovoko) | Ovoko | Comparar recambios usados europeos (inicial: busqueda manual por OEM)
 - [ ] bparts-cli | B-Parts | Buscar piezas originales usadas
 - [ ] opisto-cli | Opisto | Consultar desguaces franceses
 - [ ] proxyparts-cli | ProxyParts | Comparar piezas usadas
@@ -112,7 +112,7 @@
 
 ## COMPARADORES DE SEGUROS Y SERVICIOS
 
-- [ ] rastreator-cli | Rastreator | Comparar seguros y servicios
+- [x] [rastreator-cli](clis/rastreator) | Rastreator | Comparar seguros y servicios (inicial: comparador web y presupuestos propios en CSV)
 - [ ] acierto-cli | Acierto | Comparar presupuestos de seguros
 - [ ] kelisto-cli | Kelisto | Comparar seguros, energía y telecomunicaciones
 - [ ] check24-cli | CHECK24 | Comparar seguros y productos
@@ -124,7 +124,7 @@
 - [ ] iahorro-cli | iAhorro | Comparar hipotecas
 - [ ] seguro-match-cli | Seguro Match | Comparar pólizas
 - [ ] insurance-pdf-cli | Multiplataforma | Extraer y normalizar condiciones de pólizas
-- [ ] insurance-renewal-cli | Multiplataforma | Controlar vencimientos y renovaciones
+- [x] [insurance-renewal-cli](clis/insurance_renewal) | Multiplataforma | Controlar vencimientos y renovaciones
 - [ ] insurance-compare-cli | Multiplataforma | Comparar precios y exclusiones
 - [ ] insurance-claims-cli | Multiplataforma | Preparar documentación de siniestros
 
@@ -170,7 +170,7 @@
 - [ ] applus-itv-cli | Applus+ | Consultar centros y citas
 - [ ] tuv-itv-cli | TÜV Rheinland | Consultar servicios ITV
 - [ ] itv-monitor-cli | Multiplataforma | Detectar disponibilidad de citas
-- [ ] fuel-spain-cli | MITECO | Consultar precios de combustible
+- [x] [fuel-spain-cli](clis/fuel_spain) | MITECO | Consultar precios de combustible
 - [ ] repsol-cli | Repsol | Consultar estaciones y servicios
 - [ ] moeve-cli | Moeve | Consultar estaciones y precios
 - [ ] bp-cli | BP | Localizar estaciones
@@ -231,7 +231,7 @@
 
 ## INMOBILIARIA Y SUBASTAS
 
-- [ ] idealista-cli | Idealista | Analizar anuncios inmobiliarios
+- [x] [idealista-cli](clis/idealista) | Idealista | Analizar anuncios inmobiliarios (inicial: busqueda manual y comparacion local por m2)
 - [ ] fotocasa-cli | Fotocasa | Comparar precios por zona
 - [ ] pisoscom-cli | Pisos.com | Detectar cambios de precio
 - [ ] habitaclia-cli | Habitaclia | Analizar mercado inmobiliario
@@ -243,7 +243,7 @@
 - [ ] altamira-cli | Altamira | Analizar propiedades
 - [ ] haya-cli | Haya | Consultar activos inmobiliarios
 - [ ] catastro-cli | Catastro | Consultar referencias y superficies
-- [ ] boe-subastas-cli | BOE | Detectar subastas de bienes
+- [x] [boe-subastas-cli](clis/boe_subastas) | BOE | Detectar subastas de bienes
 - [ ] escrapalia-cli | Escrapalia | Consultar subastas industriales
 - [ ] surplex-cli | Surplex | Buscar maquinaria en subasta
 - [ ] troostwijk-cli | Troostwijk | Analizar subastas industriales
@@ -261,9 +261,9 @@
 - [ ] cdti-cli | CDTI | Detectar ayudas tecnológicas
 - [ ] enisa-cli | ENISA | Consultar financiación empresarial
 - [ ] redes-cli | Red.es | Detectar programas de ayudas
-- [ ] ine-cli | INE | Consultar estadísticas
-- [ ] eurostat-cli | Eurostat | Analizar datos europeos
-- [ ] datosgob-cli | Datos.gob.es | Descubrir datasets públicos
+- [x] [ine-cli](clis/ine) | INE | Consultar estadísticas
+- [x] [eurostat-cli](clis/eurostat) | Eurostat | Analizar datos europeos
+- [x] [datosgob-cli](clis/datosgob) | Datos.gob.es | Descubrir datasets públicos
 - [ ] informa-cli | Informa | Consultar información empresarial contratada
 - [ ] einforma-cli | eInforma | Analizar información empresarial
 - [ ] axesor-cli | Axesor | Consultar informes empresariales
@@ -349,7 +349,7 @@
 - [ ] researchgate-cli | ResearchGate | Consultar publicaciones accesibles
 - [ ] coursera-cli | Coursera | Gestionar cursos
 - [ ] udemy-cli | Udemy | Organizar formación
-- [ ] academic-deadlines-cli | Multiplataforma | Unificar fechas de entrega
+- [x] [academic-deadlines-cli](clis/academic_deadlines) | Multiplataforma | Unificar fechas de entrega
 
 ## PROYECTOS TRANSVERSALES ADICIONALES
 
