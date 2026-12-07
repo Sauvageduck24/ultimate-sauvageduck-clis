@@ -12,7 +12,7 @@ PAGES = {
 
 @click.group()
 def cli():
-    """Consulta el comparador de Rastreator y ordena tus presupuestos."""
+    """Open the Rastreator comparison portal and sort your quotes."""
 
 
 @cli.command()
@@ -20,7 +20,7 @@ def cli():
 @open_option
 @json_option
 def browse(category, open_browser, as_json):
-    """Genera el enlace al comparador para uso manual."""
+    """Generate a link to the comparison portal for manual use."""
     open_link(PAGES[category], as_json, open_browser, category=category)
 
 
@@ -28,7 +28,7 @@ def browse(category, open_browser, as_json):
 @click.argument("file", type=input_file)
 @json_option
 def compare(file, as_json):
-    """Ordena presupuestos propios por prima anual en euros."""
+    """Sort user-provided quotes by annual premium in euros."""
     entries = []
     for line, row in csv_rows(file, ("provider", "annual_eur")):
         premium = decimal_field(row["annual_eur"], "annual_eur", line)

@@ -16,7 +16,7 @@ def cli():
 @click.option("--kind", type=click.Choice(["renewal", "notice"]), default="renewal", show_default=True)
 @json_option
 def upcoming(file, start, days, kind, as_json):
-    """Lista renovaciones o avisos que caen dentro de un intervalo."""
+    """List renewals or notices within a date range."""
     key = "renewal_date" if kind == "renewal" else "notice_date"
     rows = dated_rows((file,), "policy", key, start, days)
     emit([{"policy": label, key: day.isoformat()} for day, label, _ in rows], as_json)

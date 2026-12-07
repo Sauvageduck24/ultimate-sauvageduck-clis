@@ -16,7 +16,7 @@ def cli():
 
 
 @cli.command()
-@click.option("--oem", required=True, help="Referencia OEM de la pieza.")
+@click.option("--oem", required=True, help="Part OEM reference.")
 @open_option
 @json_option
 def search(oem, open_browser, as_json):

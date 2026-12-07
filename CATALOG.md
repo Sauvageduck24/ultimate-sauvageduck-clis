@@ -1,0 +1,336 @@
+# CLI catalog checklist
+314 CLI ideas are tracked here. Implemented tools appear first under `Done`, followed by pending ideas grouped by category.
+
+## Done
+
+- [x] [wallapop-cli](clis/wallapop)
+- [x] [boe-cli](clis/boe)
+- [x] [autodoc-cli](clis/autodoc)
+- [x] [CLI-CV-UMA](clis/uma)
+- [x] [CLI-CV-UMA-UNCHAINED](clis/uma_unchained)
+- [x] [partsouq-cli](clis/partsouq) | Partsouq | Query OEM parts catalogs (initial version: OEM search link)
+- [x] [realoem-cli](clis/realoem) | RealOEM | Query BMW part references (initial version: BMW catalog search link)
+- [x] [ovoko-cli](clis/ovoko) | Ovoko | Compare used European spare parts (initial version: manual OEM search)
+- [x] [cochesnet-cli](clis/cochesnet) | Coches.net | Analyze vehicle prices (initial version: search links and local statistics)
+- [x] [autoscout24-cli](clis/autoscout24) | AutoScout24 | Compare European vehicles (initial version: search links and local comparison)
+- [x] [mobile-de-cli](clis/mobile_de) | Mobile.de | Find vehicle import opportunities (initial version: manual access and known-cost sum)
+- [x] [rastreator-cli](clis/rastreator) | Rastreator | Compare insurance and services (initial version: public portal link and local CSV quote comparison)
+- [x] [insurance-renewal-cli](clis/insurance_renewal) | Cross-platform | Track renewals and expiration dates
+- [x] [insurance-compare-cli](clis/insurance_compare) | Cross-platform | Compare premiums and exclusions
+- [x] [maintenance-cli](clis/maintenance) | Multibrand | Generate maintenance plans from a local file
+- [x] [fuel-spain-cli](clis/fuel_spain) | MITECO | Query published fuel prices
+- [x] [idealista-cli](clis/idealista) | Idealista | Analyze property listings (initial version: manual search and local price-per-square-meter comparison)
+- [x] [catastro-cli](clis/catastro) | Cadastre | Query public property references and areas
+- [x] [boe-subastas-cli](clis/boe_subastas) | BOE | Find asset auction notices
+- [x] [borme-cli](clis/boe) using boe daily --gazette borme
+- [x] [contratacion-cli](clis/contratacion) | Public Procurement Platform | Find public tenders (initial version: read one Atom page or local copy)
+- [x] [ine-cli](clis/ine) | INE | Query official statistics
+- [x] [eurostat-cli](clis/eurostat) | Eurostat | Analyze European statistics
+- [x] [datosgob-cli](clis/datosgob) | datos.gob.es | Discover public datasets
+- [x] [uma-campus-cli](clis/uma) through the project official submodule
+- [x] [academic-deadlines-cli](clis/academic_deadlines) | Cross-platform | Unify academic deadlines from local files
+- [x] [automotive-unified-cli](clis/automotive_unified) | Cross-platform | Unify catalogs and compare OEM part costs (initial version: search links and local comparison)
+- [x] [vehicle-history-cli](clis/vehicle_history) | Multibrand | Validate a local vehicle history CSV
+- [x] [workshop-invoice-cli](clis/workshop_invoice) | Multibrand | Sum line items from a local workshop estimate CSV
+- [x] [dgt-opendata-cli](clis/dgt_data) | DGT Open Data | Search the official public catalog
+- [x] [nhtsa-cli](clis/nhtsa) | NHTSA | Decode VINs with the public vPIC API
+- [x] [eu-recalls-cli](clis/eu_recalls) | Safety Gate | Open official safety alerts for manual search
+- [x] [openchargemap-cli](clis/ev_chargers) | Open Charge Map | Search EV chargers with a user-provided API key
+- [x] [vehicle-cost-cli](clis/vehicle_cost) | Cross-platform | Estimate ownership costs from user-provided figures
+- [x] [neumaticosonline-cli](clis/tire_compare) | Tire comparison | Compare user-provided tire quotes from a local CSV
+- [x] [boja-cli](clis/boja) | BOJA | Open the official Andalusian gazette for manual search
+- [x] [ted-cli](clis/ted) | TED Europe | Open the official procurement portal for manual search
+
+- [x] [obd2-cli](clis/obd2) | OBD-II | Inspect local OBD-II CSV logs and extract DTCs
+- [x] [dtc-cli](clis/dtc) | DTC lookup | Interpret common OBD-II codes offline
+## Pending
+## AUTOMOTIVE: PARTS AND CATALOGS
+- [ ] oscaro-cli | Oscaro | Compare parts by OEM reference
+- [ ] misterauto-cli | Mister-Auto | Query prices and availability
+- [ ] endado-cli | Endado | Search spare parts and equivalents
+- [ ] recambium-cli | Recambium | Query references and deals
+- [ ] recambioscoches-cli | Recambioscoches.es | Search parts for vehicle
+- [ ] motointegrator-cli | Motointegrator | Compare spare parts international
+- [ ] daparto-cli | Daparto | Compare prices between distributors
+- [ ] spareto-cli | Spareto | Search references and manufacturers
+- [ ] trodo-cli | Trodo | Compare parts compatible
+- [ ] tecdoc-cli | TecDoc | Query catalog and equivalents
+- [ ] 7zap-cli | 7zap | Query catalogs of manufacturers
+- [ ] catcar-cli | Catcar | Search diagrams and references
+- [ ] nemigaparts-cli | Nemiga Parts | Query parts diagrams OEM
+- [ ] ilcats-cli | ILCATS | Query catalogs of parts
+- [ ] amayama-cli | Amayama | Search spare parts original japoneses
+- [ ] rockauto-cli | RockAuto | Compare spare parts international
+- [ ] servicebox-cli | Peugeot / Citroen | Query repair documentation and parts
+- [ ] mercedes-epc-cli | Mercedes-Benz | Query references and parts diagrams
+- [ ] etka-cli | Volkswagen Group | Query parts original VAG
+- [ ] fiat-eper-cli | Fiat / Alfa Romeo | Query references original
+- [ ] microcat-cli | Microcat | Query catalogs OEM
+- [ ] mannfilter-cli | MANN-FILTER | Identify filters compatible
+- [ ] mahle-cli | MAHLE | Search filters and components
+- [ ] bosch-parts-cli | Bosch | Search references and equivalents
+- [ ] febi-cli | Febi Bilstein | Query compatibility of parts
+- [ ] brembo-cli | Brembo | Identify brake discs and pads
+- [ ] ngk-cli | NGK | Search bujias and glow plugs
+- [ ] liquimoly-cli | Liqui Moly | Identify lubricants recommended
+- [ ] motul-cli | Motul | Query oils and specifications
+- [ ] castrol-cli | Castrol | Search lubricants by engine
+## AUTOMOTIVE: SALVAGE AND USED GOODS
+- [ ] recambioverde-cli | Recambio Verde | Search parts of salvage
+- [ ] desguaceslatorre-cli | Desguaces La Torre | Query stock of parts
+- [ ] desguacesmelli-cli | Desguaces Melli | Search spare parts used
+- [ ] rodes-cli | RO-DES | Find parts between salvage yards
+- [ ] bparts-cli | B-Parts | Search parts original used
+- [ ] opisto-cli | Opisto | Query salvage yards French
+- [ ] proxyparts-cli | ProxyParts | Compare parts used
+- [ ] autoparts24-cli | Autoparts24 | Search spare parts of salvage European
+- [ ] milanuncios-cli | Milanuncios | Detect listings for filters
+- [ ] ebay-motors-cli | eBay Motors | Compare spare parts and auctions
+- [ ] autocasion-cli | Autocasion | Analyze vehicle deals
+- [ ] motorflash-cli | Motorflash | Analyze inventarios of dealers
+- [ ] flexicar-cli | Flexicar | Monitor prices of vehicles
+- [ ] ocasionplus-cli | OcasionPlus | Query inventory and changes
+- [ ] clicars-cli | Clicars | Analyze prices and availability
+- [ ] compramostucoche-cli | Compramostucoche | Manage valoraciones authorized
+- [ ] copart-cli | Copart | Analyze auctions of vehicles
+- [ ] iaai-cli | IAA | Analyze vehicles siniestrados
+- [ ] bca-cli | BCA | Analyze auctions profesionales
+- [ ] autorola-cli | Autorola | Query opportunities in auctions
+## INSURERS
+- [ ] mapfre-cli | MAPFRE | estimates and management of policies
+- [ ] mutua-cli | Mutua Madrilena | Compare insurance and coverage
+- [ ] lineadirecta-cli | Linea Directa | Price insurance
+- [ ] axa-cli | AXA | Query insurance and terms
+- [ ] allianz-cli | Allianz | Compare plans of insurance
+- [ ] allianzdirect-cli | Allianz Direct | Request insurance quotes
+- [ ] verti-cli | Verti | Compare insurance economicos
+- [ ] directseguros-cli | Direct Seguros | Price vehicles
+- [ ] reale-cli | Reale | Query products aseguradores
+- [ ] generali-cli | Generali | Query coverage and policies
+- [ ] zurich-cli | Zurich | Compare products aseguradores
+- [ ] occident-cli | Occident | Query plans and coverage
+- [ ] pelayo-cli | Pelayo | Compare insurance of car
+- [ ] balumba-cli | Balumba | Request estimates
+- [ ] qualitasauto-cli | Qualitas Auto | Compare insurance
+- [ ] prima-cli | Prima Seguros | Price cars
+- [ ] santalucia-cli | Santalucia | Compare personal insurance
+- [ ] caser-cli | Caser | Query insurance of home and car
+- [ ] helvetia-cli | Helvetia | Compare products
+- [ ] fiatc-cli | FIATC | Query insurance and terms
+- [ ] arag-cli | ARAG | Query defensa juridica and assistance
+- [ ] racc-cli | RACC | Query assistance and insurance
+- [ ] race-cli | RACE | Query services and assistance
+- [ ] tuio-cli | Tuio | Compare insurance digitales
+- [ ] cleverea-cli | Cleverea | Query products digitales
+- [ ] sanitas-cli | Sanitas | Compare insurance medicos
+- [ ] adeslas-cli | Adeslas | Query coverage and centers
+- [ ] asisa-cli | ASISA | Compare insurance medicos
+- [ ] dkv-cli | DKV | Query policies and cuadros medicos
+- [ ] hey-mondo-cli | Heymondo | Compare insurance of travel
+- [ ] iati-cli | IATI | Compare coverage of travel
+- [ ] intermundial-cli | InterMundial | Query insurance of travel
+## INSURANCE AND SERVICE COMPARISON
+- [ ] acierto-cli | Acierto | Compare estimates of insurance
+- [ ] kelisto-cli | Kelisto | Compare insurance, energia and telecommunications
+- [ ] check24-cli | CHECK24 | Compare insurance and products
+- [ ] roams-cli | Roams | Compare tarifas and insurance
+- [ ] seguroses-cli | Seguros.es | Query insurance estimates
+- [ ] isalud-cli | iSalud | Compare insurance medicos
+- [ ] selectra-cli | Selectra | Compare tarifas and insurance
+- [ ] helpmycash-cli | HelpMyCash | Compare products financieros
+- [ ] iahorro-cli | iAhorro | Compare mortgages
+- [ ] seguro-match-cli | Seguro Match | Compare policies
+- [ ] insurance-pdf-cli | Multiplataforma | Extract and normalize terms of policies
+- [ ] insurance-claims-cli | Multiplataforma | Prepare documentation of claims
+## DIAGNOSTICS AND MAINTENANCE
+- [ ] xentry-cli | Mercedes XENTRY | Query results of diagnostico
+- [ ] mercedes-wis-cli | Mercedes WIS | Query procedures of repair
+- [ ] mercedes-asra-cli | Mercedes ASRA | Query times of repair
+- [ ] diagbox-cli | PSA Diagbox | Read reports of diagnostico
+- [ ] ista-cli | BMW ISTA | Query results and procedures
+- [ ] odis-cli | Volkswagen ODIS | Analyze reports of diagnostico
+- [ ] vcds-cli | VCDS | Process codigos of fault
+- [ ] forscan-cli | FORScan | Query diagnosticos Ford
+- [ ] multiecuscan-cli | MultiECUScan | Analyze diagnosticos Fiat
+- [ ] delphi-ds-cli | Delphi Diagnostics | Process results of diagnostico
+- [ ] autel-cli | Autel | Analyze reports of vehicles
+- [ ] launch-x431-cli | Launch X431 | Extract information of diagnostico
+- [ ] obdeleven-cli | OBDeleven | Analyze data of diagnostico authorized
+- [ ] haynespro-cli | HaynesPro | Query procedures of repair
+- [ ] autodata-cli | Autodata | Query technical specifications
+- [ ] bosch-esitronic-cli | Bosch ESI[tronic] | Query documentation technical
+- [ ] alldata-cli | ALLDATA | Query information of repair
+- [ ] identifix-cli | Identifix | Search soluciones documentadas a faults
+- [ ] vehicle-repair-cli | Multimarca | Estimate costs of repair
+- [ ] car-manual-cli | Technical manuals | Search repair instructions and specifications
+## VEHICLES, INSPECTIONS, FUEL, AND TRANSPORT
+- [ ] dgt-cli | DGT | Query information and tramites authorized
+- [ ] midgt-cli | miDGT | Query documentation propia
+- [ ] carfax-cli | CARFAX | Process historiales contratados
+- [ ] carvertical-cli | carVertical | Analyze reports of vehicles
+- [ ] autodna-cli | autoDNA | Process historiales
+- [ ] veiasa-cli | VEIASA | Query availability of ITV in Andalucia
+- [ ] applus-itv-cli | Applus+ | Query centers and citas
+- [ ] tuv-itv-cli | TUV Rheinland | Query vehicle inspection services
+- [ ] itv-monitor-cli | Multiplataforma | Detect availability of citas
+- [ ] repsol-cli | Repsol | Query estaciones and services
+- [ ] moeve-cli | Moeve | Query estaciones and prices
+- [ ] bp-cli | BP | Find estaciones
+- [ ] ballenoil-cli | Ballenoil | Compare prices
+- [ ] petroprix-cli | Petroprix | Find fuel stations economicas
+- [ ] electromaps-cli | Electromaps | Query puntos of recarga
+- [ ] chargemap-cli | Chargemap | Planificar charging
+- [ ] telpark-cli | Telpark | Query aparcamientos and tarifas
+- [ ] elparking-cli | ElParking | Query aparcamientos
+- [ ] vehicle-tax-cli | Ayuntamientos | calculate impuestos of circulacion
+## TIRES AND EQUIPMENT
+- [ ] muchoneumatico-cli | Muchoneumatico | Query prices and tire sizes
+- [ ] oponeo-cli | Oponeo | Compare neumaticos compatible
+- [ ] popgom-cli | Popgom | Compare neumaticos and montaje
+- [ ] blackcircles-cli | Blackcircles | Compare prices
+- [ ] michelin-cli | Michelin | Query compatibility and caracteristicas
+- [ ] continental-cli | Continental | Search neumaticos compatible
+- [ ] bridgestone-cli | Bridgestone | Query specifications
+- [ ] pirelli-cli | Pirelli | Compare models of neumatico
+- [ ] norauto-cli | Norauto | Compare products and services
+- [ ] feuvert-cli | Feu Vert | Query prices of maintenance
+- [ ] midas-cli | Midas | Query services and estimates
+- [ ] euromaster-cli | Euromaster | Query neumaticos and services
+- [ ] osram-cli | OSRAM | Identify bombillas compatible
+- [ ] philips-auto-cli | Philips Automotive | Query iluminacion compatible
+- [ ] varta-cli | VARTA | Identify baterias compatible
+- [ ] exide-cli | Exide | Search baterias for vehicle
+## SHOPPING, DEALS, AND PRICE ARBITRAGE
+- [ ] amazon-cli | Amazon | Query products through permitted interfaces
+- [ ] keepa-cli | Keepa | Analyze historicos of prices
+- [ ] idealo-cli | Idealo | Compare prices
+- [ ] chollometro-cli | Chollometro | Detect deals
+- [ ] pccomponentes-cli | PcComponentes | Query products and prices
+- [ ] mediamarkt-cli | MediaMarkt | Monitor deals
+- [ ] coolmod-cli | Coolmod | Compare components informaticos
+- [ ] aliexpress-cli | AliExpress | Compare products and suppliers
+- [ ] alibaba-cli | Alibaba | Search suppliers mayoristas
+- [ ] banggood-cli | Banggood | Compare products
+- [ ] dhgate-cli | DHgate | Search suppliers
+- [ ] backmarket-cli | Back Market | Compare products reacondicionados
+- [ ] cex-cli | CeX | Compare prices of compra and venta
+- [ ] cashconverters-cli | Cash Converters | Detect opportunities of segunda mano
+- [ ] vinted-cli | Vinted | Monitor products
+- [ ] stockx-cli | StockX | Analyze prices of mercado
+- [ ] bricklink-cli | BrickLink | Compare parts LEGO
+- [ ] cardmarket-cli | Cardmarket | Analyze prices of cartas
+- [ ] chrono24-cli | Chrono24 | Analyze prices of relojes
+- [ ] catawiki-cli | Catawiki | Analyze auctions
+- [ ] pricehistory-cli | Multiplataforma | Build historicos of prices
+- [ ] retail-arbitrage-cli | Multiplataforma | Detect diferencias of price netas of costs
+## REAL ESTATE AND AUCTIONS
+- [ ] fotocasa-cli | Fotocasa | Compare prices by area
+- [ ] pisoscom-cli | Pisos.com | Detect cambios of price
+- [ ] habitaclia-cli | Habitaclia | Analyze mercado inmobiliario
+- [ ] yaencontre-cli | Yaencontre | Search opportunities
+- [ ] kyero-cli | Kyero | Search properties
+- [ ] solvia-cli | Solvia | Analyze assets property
+- [ ] servihabitat-cli | Servihabitat | Monitor properties
+- [ ] aliseda-cli | Aliseda | Query assets bancarios
+- [ ] altamira-cli | Altamira | Analyze property listings
+- [ ] haya-cli | Haya | Query assets property
+- [ ] escrapalia-cli | Escrapalia | Query auctions industrial
+- [ ] surplex-cli | Surplex | Search machinery in subasta
+- [ ] troostwijk-cli | Troostwijk | Analyze auctions industrial
+- [ ] machineseeker-cli | Machineseeker | Compare machinery used
+- [ ] realestate-roi-cli | Multiplataforma | Estimate return on investment real estate
+## PUBLIC ADMINISTRATION AND BUSINESS
+- [ ] bop-malaga-cli | BOP Malaga | Find notices and calls for applications
+- [ ] bdns-cli | BDNS | Search grants
+- [ ] cdti-cli | CDTI | Detect grants technology
+- [ ] enisa-cli | ENISA | Query financing business
+- [ ] redes-cli | Red.es | Detect programas of grants
+- [ ] informa-cli | Informa | Query information business contratada
+- [ ] einforma-cli | eInforma | Analyze information business
+- [ ] axesor-cli | Axesor | Query reports businesses
+- [ ] opencorporates-cli | OpenCorporates | Search information corporate
+- [ ] euipo-cli | EUIPO | Query trademarks
+- [ ] oepm-cli | OEPM | Monitor patents and brands
+- [ ] espacenet-cli | Espacenet | Investigar patents
+- [ ] tenders-agent-cli | Multiplataforma | Evaluate opportunities of tender
+## PROFESSIONAL AND BUSINESS SOFTWARE
+- [ ] factusol-cli | Factusol | Facturas e inventarios
+- [ ] contasol-cli | Contasol | Procesos contables
+- [ ] nominasol-cli | Nominasol | processing of nominas
+- [ ] a3-cli | Wolters Kluwer A3 | management contable
+- [ ] sage50-cli | Sage 50 | management business
+- [ ] holded-cli | Holded | Facturacion and contabilidad
+- [ ] factura-directa-cli | FacturaDirecta | management of facturas
+- [ ] quipu-cli | Quipu | Contabilidad of autonomous
+- [ ] presto-cli | Presto | estimates of construccion
+- [ ] cype-cli | CYPE | Process calculos technical
+- [ ] autocad-cli | AutoCAD | automate planos
+- [ ] revit-cli | Revit | Analyze models BIM
+- [ ] solidworks-cli | SolidWorks | automate disenos
+- [ ] catia-cli | CATIA | Process industrial models
+- [ ] inventor-cli | Autodesk Inventor | automate disenos mecanicos
+- [ ] fusion360-cli | Fusion | Generate and analyze models
+- [ ] dialux-cli | DIALux | automate estudios of iluminacion
+- [ ] labview-cli | LabVIEW | automate ensayos
+- [ ] originpro-cli | OriginPro | Analyze data cientificos
+- [ ] spss-cli | SPSS | automate analysis estadisticos
+- [ ] primavera-cli | Primavera P6 | Manage proyectos
+- [ ] msproject-cli | Microsoft Project | automate planificacion
+- [ ] tia-portal-cli | Siemens TIA Portal | Analyze proyectos industrial
+- [ ] eplan-cli | EPLAN | Process esquemas electric
+- [ ] proteus-cli | Proteus | automate simulaciones
+- [ ] altium-cli | Altium Designer | Analyze disenos electronicos
+- [ ] ltspice-cli | LTspice | Orchestrate simulations
+- [ ] multisim-cli | Multisim | Automate electronic tests
+- [ ] sap-gui-cli | SAP GUI | automate operaciones authorized
+- [ ] dynamics-cli | Microsoft Dynamics | Integrar procesos businesses
+## CYBERSECURITY AND ARTIFICIAL INTELLIGENCE
+- [ ] burpsuite-cli | Burp Suite | Orchestrate authorized audits
+- [ ] ghidra-cli | Ghidra | automate ingenieria inversa
+- [ ] ida-cli | IDA Pro | Analyze binarios
+- [ ] binaryninja-cli | Binary Ninja | Extract information of ejecutables
+- [ ] cutter-cli | Cutter | automate analysis of binarios
+- [ ] cobalt-graph-cli | Code graphs | Correlate analysis evidence
+- [ ] nessus-cli | Nessus | Manage scans authorized
+- [ ] maltego-cli | Maltego | automate investigaciones authorized
+- [ ] shodan-cli-agent | Shodan | normalize results of exposure
+- [ ] censys-cli-agent | Censys | Analyze assets authorized
+- [ ] virustotal-cli-agent | VirusTotal | correlate indicadores
+- [ ] hybridanalysis-cli | Hybrid Analysis | Query reports of malware
+- [ ] commoncriteria-cli | Common Criteria | automate assessments
+- [ ] sec-certs-cli | sec-certs | Query products certified
+- [ ] iso27001-cli | ISO 27001 | Manage evidence of audit
+- [ ] iec62443-cli | IEC 62443 | Evaluate requirements industrial
+- [ ] cra-compliance-cli | Cyber Resilience Act | Analyze compliance
+- [ ] mitre-attack-cli | MITRE ATT&CK | Query techniques and mitigations
+- [ ] cve-correlator-cli | CVE/NVD/OSV | correlate vulnerabilities
+- [ ] llm-benchmark-cli | Multimodelo | Evaluate models of language
+- [ ] agent-benchmark-cli | Multiagente | Evaluate agents autonomous
+- [ ] hf-model-selector-cli | Hugging Face | select models segun hardware
+- [ ] gpu-fit-cli | Multimodelo | calculate requirements of VRAM
+## UNIVERSITY AND EDUCATION
+- [ ] uma-duma-cli | DUMA | Query information academica
+- [ ] moodle-agent-cli | Moodle | Manage courses and activities
+- [ ] blackboard-cli | Blackboard | Query content
+- [ ] canvas-lms-cli | Canvas LMS | Manage activities
+- [ ] studocu-cli | Studocu | Organize accessible resources
+- [ ] wuolah-cli | Wuolah | Search notes
+- [ ] dialnet-cli | Dialnet | Search scientific publications
+- [ ] google-scholar-cli | Google Scholar | Investigar bibliografia
+- [ ] scopus-cli | Scopus | Query publications
+- [ ] webofscience-cli | Web of Science | Analyze references
+- [ ] ieee-xplore-cli | IEEE Xplore | Search documentation technical
+- [ ] researchgate-cli | ResearchGate | Query accessible publications
+- [ ] coursera-cli | Coursera | Manage courses
+- [ ] udemy-cli | Udemy | Organize training
+## ADDITIONAL CROSS-PROJECT TOOLS
+- [ ] insurance-unified-cli | Multiplataforma | normalize and compare deals aseguradoras
+- [ ] procurement-cli | Multiplataforma | Compare suppliers, shipping, availability and prepare orders
+- [ ] university-cli | Multiplataforma | Unify calendars, materials and assignments academicas
+- [ ] certification-cli | Cross-platform | Orchestrate assessments and certification evidence
+- [ ] marketplace-unified-cli | Multiplataforma | Unify searches and alerts of Wallapop, eBay and otros marketplaces
+- [ ] cli-generator | Multiplataforma | Generate, probar and mantener interfaces CLI for agents
+## Potential future expansions
+- [ ] Wallapop: alerts and comparisons through an authorized integration.
+- [ ] AUTODOC: compatibility and prices with a API authorized.
+- [ ] BOE: tracking by date range and alerts.

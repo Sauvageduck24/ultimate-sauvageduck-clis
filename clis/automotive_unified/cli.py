@@ -35,10 +35,10 @@ def search(oem, provider, as_json):
 
 @cli.command()
 @click.argument("file", type=input_file)
-@click.option("--oem", required=True, help="Referencia que se desea comparar.")
+@click.option("--oem", required=True, help="Reference to compare.")
 @json_option
 def compare(file, oem, as_json):
-    """Ordena ofertas aportadas por su coste total para una referencia."""
+    """Sort user-provided offers by total cost for one reference."""
     reference = canonical(oem)
     offers = []
     for line, row in csv_rows(file, ("provider", "oem", "part_eur", "shipping_eur")):

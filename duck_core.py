@@ -18,7 +18,7 @@ def emit(value, as_json):
         click.echo(json.dumps(value, indent=2))
     elif isinstance(value, list):
         if not value:
-            click.echo("Sin resultados.")
+            click.echo("No results.")
         for row in value:
             click.echo("  ".join(str(item) for item in row.values() if item is not None))
     else:
@@ -26,14 +26,14 @@ def emit(value, as_json):
             click.echo(f"{key}  {item}")
 
 
-json_option = click.option("--json", "as_json", is_flag=True, help="Salida JSON.")
-open_option = click.option("--open", "open_browser", is_flag=True, help="Abre el resultado en el navegador.")
+json_option = click.option("--json", "as_json", is_flag=True, help="JSON output.")
+open_option = click.option("--open", "open_browser", is_flag=True, help="Open the result in a browser.")
 input_file = click.Path(exists=True, dir_okay=False, readable=True, path_type=Path)
 
 
 def open_link(url, as_json, open_browser, **details):
     if open_browser and not webbrowser.open(url):
-        raise click.ClickException("No se pudo abrir el navegador.")
+        raise click.ClickException("Could not open the browser.")
     emit({**details, "url": url}, as_json)
 
 
@@ -45,7 +45,7 @@ def as_date(ctx, param, value):
     try:
         return date.fromisoformat(value)
     except ValueError as exc:
-        raise click.BadParameter("usa AAAA-MM-DD") from exc
+        raise click.BadParameter("use YYYY-MM-DD") from exc
 
 
 def csv_rows(file, required, *, optional=()):
@@ -54,7 +54,7 @@ def csv_rows(file, required, *, optional=()):
             reader = csv.DictReader(stream)
             fields = reader.fieldnames or []
             if not set(required).issubset(fields) or len(fields) != len(set(fields)):
-                raise click.ClickException(f"{file.name}: columnas obligatorias: {', '.join(required)}.")
+                raise click.ClickException(f"{file.name}: required columns: {', '.join(required)}.")
             for row in reader:
                 if None in row or any(not row.get(key) or not row[key].strip() for key in required):
                     raise click.ClickException(f"{file.name}, line {reader.line_num}: incomplete or invalid row.")
@@ -62,16 +62,16 @@ def csv_rows(file, required, *, optional=()):
                 values.update({key: (value or "").strip() for key, value in row.items()})
                 yield reader.line_num, values
     except (OSError, UnicodeError, csv.Error) as exc:
-        raise click.ClickException(f"No se pudo leer el CSV UTF-8 {file.name}.") from exc
+        raise click.ClickException(f"Could not read the UTF-8 CSV {file.name}.") from exc
 
 
 def decimal_field(value, key, line, *, positive=False):
     location = f"Line {line}: " if line is not None else ""
     if not re.fullmatch(r"[0-9]{1,14}(?:[.,][0-9]{1,6})?", value):
-        raise click.ClickException(f"{location}{key} requiere un decimal no negativo sin separador de miles.")
+        raise click.ClickException(f"{location}{key} requires a non-negative decimal without a thousands separator.")
     number = Decimal(value.replace(",", "."))
     if positive and number == 0:
-        raise click.ClickException(f"{location}{key} debe ser mayor que cero.")
+        raise click.ClickException(f"{location}{key} must be greater than zero.")
     return number
 
 
@@ -85,7 +85,7 @@ def url_segment(value):
 def date_options(func):
     day_count = click.option("--days", type=click.IntRange(0, 366), default=30, show_default=True)
     start_date = click.option("--from", "start", callback=as_date, default=lambda: date.today().isoformat(),
-                              help="Fecha de origen (por defecto, hoy).")
+                              help="Start date (defaults to today).")
     return start_date(day_count(func))
 
 

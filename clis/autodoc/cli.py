@@ -22,18 +22,18 @@ def canonical(reference):
 
 @click.group()
 def cli():
-    """Prepara consultas manuales de recambios en AUTODOC."""
+    """Prepare manual parts searches on AUTODOC."""
 
 
 @cli.command()
-@click.option("--oem", help="Referencia OEM.")
+@click.option("--oem", help="OEM reference.")
 @click.option("--query", help="Free text to search the catalog.")
 @open_option
 @json_option
 def search(oem, query, open_browser, as_json):
     """Build a search link to open in your browser."""
     if (oem is None) == (query is None):
-        raise click.UsageError("Especifica --oem o --query.")
+        raise click.UsageError("Provide --oem or --query.")
     keyword = canonical(oem) if oem is not None else query.strip()
     if not keyword:
         raise click.BadParameter("enter non-empty text", param_hint="--query")
@@ -44,7 +44,7 @@ def search(oem, query, open_browser, as_json):
 @click.argument("references", nargs=-1, required=True)
 @json_option
 def normalize(references, as_json):
-    """Normaliza referencias y agrupa variantes de escritura."""
+    """Normalize references and group spelling variants."""
     groups = {}
     for value in references:
         groups.setdefault(canonical(value), []).append(value)

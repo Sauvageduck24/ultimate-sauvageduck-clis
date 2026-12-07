@@ -33,11 +33,11 @@ def search(query, min_price, max_price, open_browser, as_json):
 def listing_url(query, min_price, max_price):
     query = query.strip()
     if not query:
-        raise click.BadParameter("indica al menos una palabra", param_hint="--query")
+        raise click.BadParameter("provide at least one search term", param_hint="--query")
     if any(value is not None and not math.isfinite(value) for value in (min_price, max_price)):
-        raise click.UsageError("Usa precios finitos.")
+        raise click.UsageError("Use finite prices.")
     if min_price is not None and max_price is not None and min_price > max_price:
-        raise click.UsageError("--min-price debe ser menor o igual que --max-price.")
+        raise click.UsageError("--min-price must be less than or equal to --max-price.")
     return search_url(SEARCH, keywords=query, min_sale_price=min_price, max_sale_price=max_price)
 
 
@@ -103,5 +103,5 @@ def item(url, open_browser, as_json):
     except ValueError:
         valid = False
     if not valid:
-        raise click.BadParameter("usa un enlace HTTPS de anuncio de Wallapop", param_hint="URL")
+        raise click.BadParameter("use an HTTPS Wallapop listing URL", param_hint="URL")
     open_link(parsed._replace(query="", fragment="").geturl(), as_json, open_browser)

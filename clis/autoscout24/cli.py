@@ -7,7 +7,7 @@ from duck_core import decimal_field, csv_rows, emit, input_file, json_option, op
 
 @click.group()
 def cli():
-    """Abre AutoScout24 y compara ofertas aportadas por el usuario."""
+    """Open AutoScout24 and compare user-provided listings."""
 
 
 @cli.command()
@@ -26,7 +26,7 @@ def browse(make, model, open_browser, as_json):
 @click.option("--country", help="Filter by the country code in your CSV.")
 @json_option
 def compare(file, country, as_json):
-    """Ordena ofertas propias por precio en euros."""
+    """Sort user-provided listings by price in euros."""
     rows = []
     for line, row in csv_rows(file, ("label", "country", "price_eur")):
         if country and row["country"].casefold() != country.strip().casefold():

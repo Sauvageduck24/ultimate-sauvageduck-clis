@@ -18,24 +18,24 @@ def normalize(text):
 
 @click.group()
 def cli():
-    """Consulta precios de carburantes publicados por el ministerio."""
+    """Query fuel prices published by the ministry."""
 
 
 @cli.command()
-@click.option("--province", type=click.IntRange(1, 52), required=True, help="Identificador de provincia del servicio.")
-@click.option("--municipality", help="Nombre del municipio.")
+@click.option("--province", type=click.IntRange(1, 52), required=True, help="Province identifier used by the service.")
+@click.option("--municipality", help="Municipality name.")
 @click.option("--fuel", type=click.Choice(FUELS), default="gasolina95", show_default=True)
 @click.option("--limit", type=click.IntRange(1, 250), default=10, show_default=True)
-@click.option("--input", "source_file", type=input_file, help="Lee una copia JSON de la API guardada en el equipo.")
+@click.option("--input", "source_file", type=input_file, help="Read a saved API JSON copy from this computer.")
 @json_option
 def prices(province, municipality, fuel, limit, source_file, as_json):
-    """Ordena las estaciones por el precio publicado por litro."""
+    """Sort stations by the published price per liter."""
     if source_file:
         try:
             with source_file.open(encoding="utf-8-sig") as stream:
                 payload = json.load(stream)
         except (OSError, ValueError) as exc:
-            raise click.ClickException("No se pudo leer la copia JSON de precios.") from exc
+            raise click.ClickException("Could not read the saved fuel price JSON.") from exc
     else:
         payload = public_json(f"{BASE}/EstacionesTerrestres/FiltroProvincia/{province:02d}")
     try:

@@ -6,4 +6,4 @@
 
 ## Build the next CLI
 
-> Implement an initial version of **[idea from CATALOGO.md]**. Read only that catalog entry and the root instructions. Verify a public API, an authorized client, or a local data format. Create `clis/[name]/` with `cli.py`, `README.md`, `AGENTS.md`, `PROMPT.md`, and `SKILL.md`. Add an entry point and focused tests. Start read-only, support `--json`, and provide useful errors. Mark only working capabilities as done and document what remains. Keep the change reviewable as a single commit.
+> Implement an initial version of **[idea from CATALOG.md]**. Read only that catalog entry and the root instructions. Verify a public API, an authorized client, or a local data format. Create `clis/[name]/` with `cli.py`, `README.md`, `AGENTS.md`, `PROMPT.md`, and `SKILL.md`. Add an entry point and focused tests. Start read-only, support `--json`, and provide useful errors. Mark only working capabilities as done and document what remains. Keep the change reviewable as a single commit.

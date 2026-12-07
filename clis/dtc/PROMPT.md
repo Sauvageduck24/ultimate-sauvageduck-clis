@@ -1,0 +1,1 @@
+> Update `dtc` for **[requested change]**. Read this folder's `AGENTS.md`, `README.md`, and affected tests. Keep it offline, preserve JSON output, validate the code format, and avoid presenting a DTC as a confirmed diagnosis.

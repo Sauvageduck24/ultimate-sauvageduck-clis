@@ -1,4 +1,4 @@
-"""Open mobile.de in Spanish and add up quoted import costs."""
+"""Open mobile.de and add up quoted import costs."""
 
 import click
 
@@ -7,7 +7,7 @@ from duck_core import decimal_field, emit, json_option, open_link, open_option
 
 @click.group()
 def cli():
-    """Consulta mobile.de y suma los costes que ya conoces."""
+    """Open mobile.de and add known costs."""
 
 
 @cli.command()
@@ -20,11 +20,11 @@ def browse(open_browser, as_json):
 
 @cli.command()
 @click.option("--price", required=True, help="Vehicle price in euros.")
-@click.option("--transport", required=True, help="Presupuesto de transporte en euros.")
-@click.option("--fees", required=True, help="Otros costes ya conocidos, en euros.")
+@click.option("--transport", required=True, help="Transport budget in euros.")
+@click.option("--fees", required=True, help="Other known costs in euros.")
 @json_option
 def estimate(price, transport, fees, as_json):
-    """Suma los tres importes facilitados sin calcular tasas ni impuestos."""
+    """Add the three supplied amounts without estimating fees or taxes."""
     values = {f"{key}_eur": decimal_field(value, key, None)
               for key, value in (("price", price), ("transport", transport), ("fees", fees))}
     total = sum(values.values())

@@ -21,7 +21,7 @@ def property(cadastral_reference, as_json):
     """Return property use, built area, and year when available."""
     reference = re.sub(r"\s+", "", cadastral_reference).upper()
     if not re.fullmatch(r"[A-Z0-9]{18}(?:[A-Z0-9]{2})?", reference):
-        raise click.BadParameter("usa la referencia del inmueble de 18 o 20 caracteres", param_hint="CADASTRAL_REFERENCE")
+        raise click.BadParameter("use an 18- or 20-character property reference", param_hint="CADASTRAL_REFERENCE")
     payload = public_json(search_url(BASE, RefCat=reference))
     try:
         details = payload["consulta_dnprcResult"]["bico"]["bi"]["debi"]

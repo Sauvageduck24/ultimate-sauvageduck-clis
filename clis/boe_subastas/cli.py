@@ -8,7 +8,7 @@ from duck_core import as_date, emit, json_option
 
 @click.group()
 def cli():
-    """Encuentra anuncios relacionados con subastas en el BOE."""
+    """Find auction notices in the BOE."""
 
 
 @cli.command()

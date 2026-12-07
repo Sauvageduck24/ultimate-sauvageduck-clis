@@ -18,9 +18,9 @@ def cli(file,as_json):
                 try:
                     qty=Decimal(row["quantity"].replace(",",".")); unit=Decimal(row["unit_eur"].replace(",",".")); vat=Decimal(row["vat_pct"].replace(",","."))
                     if not all(x.is_finite() for x in (qty,unit,vat)) or qty<=0 or unit<0 or not 0<=vat<=100: raise ValueError
-                except (ValueError,InvalidOperation,AttributeError) as exc: raise click.ClickException(f"Fila {no}: invalid numeric values.") from exc
+                except (ValueError,InvalidOperation,AttributeError) as exc: raise click.ClickException(f"Row {no}: invalid numeric values.") from exc
                 gross=qty*unit*(1+vat/100); total+=gross
                 lines.append({"description":row["description"],"subtotal_eur":str(qty*unit),"vat_pct":str(vat),"total_eur":str(gross)})
     except (OSError,UnicodeError,csv.Error) as exc: raise click.ClickException("Could not read the UTF-8 CSV.") from exc
     emit({"lines":lines,"total_eur":str(total)},as_json)
-cli.help="Calcula un total orientativo de l?neas de presupuesto de taller."
+cli.help="Calculate an indicative total for workshop estimate line items."

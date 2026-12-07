@@ -15,7 +15,7 @@ def cli():
 @date_options
 @json_option
 def upcoming(files, start, days, as_json):
-    """Combina los plazos, elimina duplicados y ordena por fecha."""
+    """Merge deadlines, remove duplicates, and sort by date."""
     rows = dated_rows(files, "title", "due_date", start, days, source_key="course")
     emit([{"title": label, "due_date": day.isoformat(), "course": source}
           for day, label, source in rows], as_json)

@@ -24,7 +24,7 @@ def fetch_atom():
                 content.extend(chunk)
             return bytes(content)
     except requests.RequestException as exc:
-        raise click.ClickException("No se pudo consultar el feed oficial. Puedes usar una copia Atom con --input.") from exc
+        raise click.ClickException("Could not read the official feed. You can use an Atom copy with --input.") from exc
 
 
 def parse_atom(content):
@@ -36,7 +36,7 @@ def parse_atom(content):
         if root.tag != f"{ATOM}feed":
             raise ValueError
     except (UnicodeError, ValueError, ElementTree.ParseError) as exc:
-        raise click.ClickException("Se esperaba un feed Atom UTF-8 sin declaraciones DTD.") from exc
+        raise click.ClickException("Expected a UTF-8 Atom feed without DTD declarations.") from exc
     for entry in root.findall(f"{ATOM}entry"):
         title = entry.findtext(f"{ATOM}title", "").strip()
         if not title:
@@ -49,13 +49,13 @@ def parse_atom(content):
 
 @click.group()
 def cli():
-    """Explora licitaciones publicadas en PLACSP."""
+    """Browse tenders published on PLACSP."""
 
 
 @cli.command()
 @click.option("--contains", help="Filter title terms without accent sensitivity.")
 @click.option("--limit", type=click.IntRange(1, 200), default=20, show_default=True)
-@click.option("--input", "source_file", type=input_file, help="Lee un archivo Atom de la plataforma.")
+@click.option("--input", "source_file", type=input_file, help="Read an Atom file from the platform.")
 @json_option
 def notices(contains, limit, source_file, as_json):
     """Read one page from the official feed or a local copy."""
@@ -64,7 +64,7 @@ def notices(contains, limit, source_file, as_json):
             with source_file.open("rb") as stream:
                 content = stream.read(MAX_BYTES + 1)
         except OSError as exc:
-            raise click.ClickException("No se pudo leer el archivo Atom.") from exc
+            raise click.ClickException("Could not read the Atom file.") from exc
         if len(content) > MAX_BYTES:
             raise click.ClickException("The file exceeds the 16 MiB limit.")
     else:

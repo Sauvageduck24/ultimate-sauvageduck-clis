@@ -1,0 +1,1 @@
+> Update `obd2` for **[requested change]**. Read this folder's `AGENTS.md`, `README.md`, and affected tests. Keep processing local and read-only, preserve JSON output, and document accepted CSV assumptions.

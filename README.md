@@ -8,8 +8,8 @@ An open source collection of command-line tools for people and AI agents. Each C
 - [x] [BOE](clis/boe): official BOE and BORME daily summaries and legislation metadata.
 - [x] [AUTODOC](clis/autodoc): OEM search links and local reference normalization.
 - [x] [UMA CV](clis/uma) and [UMA CV UNCHAINED](clis/uma_unchained): independent projects included as submodules.
-- [x] 30 additional CLI entry points for public data, catalogs, vehicle costs, and local comparisons.
-- [ ] Remaining proposals are listed in the [full catalog checklist](CATALOGO.md).
+- [x] 32 additional CLI entry points for public data, catalogs, vehicle costs, local comparisons, and offline OBD-II diagnostics.
+- [ ] Remaining proposals are listed in the [full catalog checklist](CATALOG.md).
 
 The checklist starts with a `Done` section containing implemented first versions, followed by pending ideas grouped by category. A checked item means only the documented initial scope is implemented.
 
@@ -36,6 +36,7 @@ The UMA tools retain their own installation instructions. Initialize their sourc
 - Property and public records: [Idealista](clis/idealista), [Catastro](clis/catastro), [BOE auctions](clis/boe_subastas), [BOJA](clis/boja), [TED Europe](clis/ted), and [public procurement](clis/contratacion).
 - Official datasets and services: [BOE](clis/boe), [INE](clis/ine), [Eurostat](clis/eurostat), [datos.gob.es](clis/datosgob), [DGT open data catalog](clis/dgt_data), [NHTSA vPIC](clis/nhtsa), [Open Charge Map](clis/ev_chargers), and [EU Safety Gate](clis/eu_recalls).
 - Local tools: [fuel prices](clis/fuel_spain), [insurance comparisons](clis/insurance_compare), [renewal dates](clis/insurance_renewal), [academic deadlines](clis/academic_deadlines), [maintenance plans](clis/maintenance), [vehicle costs](clis/vehicle_cost), [vehicle history](clis/vehicle_history), [workshop estimates](clis/workshop_invoice), and [tire quotes](clis/tire_compare).
+- Offline diagnostics: [DTC lookup](clis/dtc) and [OBD-II CSV inspection](clis/obd2).
 
 ## Improve or add a CLI
 

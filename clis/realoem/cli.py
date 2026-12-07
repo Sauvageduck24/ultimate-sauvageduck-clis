@@ -16,10 +16,10 @@ def cli():
 
 
 @cli.command()
-@click.option("--oem", required=True, help="Referencia BMW.")
+@click.option("--oem", required=True, help="BMW reference.")
 @open_option
 @json_option
 def search(oem, open_browser, as_json):
-    """Genera un enlace para consultar aplicaciones de la pieza."""
+    """Generate a link to check part applications."""
     reference = canonical(oem)
     open_link(part_url(reference), as_json, open_browser, oem=reference)

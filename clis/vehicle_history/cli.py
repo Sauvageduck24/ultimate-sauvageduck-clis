@@ -15,10 +15,10 @@ def cli(file,as_json):
             rows=[]; previous=-1
             for line,row in enumerate(reader,2):
                 try: day=date.fromisoformat(row["date"]); km=int(row["odometer_km"])
-                except (ValueError,TypeError) as exc: raise click.ClickException(f"Fila {line}: fecha AAAA-MM-DD y kilometraje entero requeridos.") from exc
-                if km<0 or km<previous: raise click.ClickException(f"Fila {line}: el kilometraje debe ser no negativo y no decreciente.")
-                if not row["description"].strip(): raise click.ClickException(f"Fila {line}: description vac?a.")
+                except (ValueError,TypeError) as exc: raise click.ClickException(f"Line {line}: date must use YYYY-MM-DD and odometer must be an integer.") from exc
+                if km<0 or km<previous: raise click.ClickException(f"Line {line}: odometer must be non-negative and must not decrease.")
+                if not row["description"].strip(): raise click.ClickException(f"Line {line}: description cannot be empty.")
                 previous=km; rows.append({"date":day.isoformat(),"odometer_km":km,"description":row["description"].strip()})
     except (OSError,UnicodeError,csv.Error) as exc: raise click.ClickException("Could not read the UTF-8 CSV.") from exc
     emit({"count":len(rows),"events":rows},as_json)
-cli.help="Valida un historial de veh?culo en CSV local."
+cli.help="Validate a vehicle history in a local CSV file."

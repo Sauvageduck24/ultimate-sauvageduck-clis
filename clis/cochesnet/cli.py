@@ -15,7 +15,7 @@ def cli():
 @cli.command()
 @click.argument("make")
 @click.argument("model")
-@click.option("--province", help="Identificador de provincia que usa Coches.net.")
+@click.option("--province", help="Province identifier used by Coches.net.")
 @open_option
 @json_option
 def browse(make, model, province, open_browser, as_json):

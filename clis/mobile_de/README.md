@@ -1,6 +1,6 @@
 # mobile.de
 
-Use `--open` to open mobile.de in Spanish. `estimate` adds the purchase price, transport, and other amounts you already know. All amounts are in euros.
+Use `--open` to open the Spanish-language mobile.de site. `estimate` adds the purchase price, transport, and other amounts you already know. All amounts are in euros.
 
 ```powershell
 mobile-de browse --json

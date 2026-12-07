@@ -25,7 +25,7 @@ def thresholds(row, line):
 
 @click.group()
 def cli():
-    """Revisa un plan de mantenimiento que ya tienes documentado."""
+    """Review a maintenance plan you already documented."""
 
 
 @cli.command()

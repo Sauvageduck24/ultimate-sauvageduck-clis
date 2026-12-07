@@ -3,10 +3,10 @@ import click
 from urllib.parse import quote_plus
 from duck_core import emit, json_option
 @click.group()
-def cli(): """Busca conjuntos de datos DGT en el cat?logo estatal."""
+def cli(): """Search DGT datasets in the national catalog."""
 @cli.command()
 @click.argument("query")
-@click.option("--open", "open_browser", is_flag=True, help="Abre el cat?logo en el navegador.")
+@click.option("--open", "open_browser", is_flag=True, help="Open the catalog in your browser.")
 @json_option
 def search(query,open_browser,as_json):
     """Open the public catalog; review the query and data manually."""

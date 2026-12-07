@@ -12,7 +12,7 @@ def catalog_url(keyword, *, exact=False):
 
 @click.group()
 def cli():
-    """Busca recambios usados en Ovoko."""
+    """Search for used parts on Ovoko."""
 
 
 @cli.command()
@@ -23,7 +23,7 @@ def cli():
 def search(oem, query, open_browser, as_json):
     """Build a link to the Ovoko catalog."""
     if (oem is None) == (query is None):
-        raise click.UsageError("Indica --oem o --query.")
+        raise click.UsageError("Provide --oem or --query.")
     keyword = canonical(oem) if oem is not None else query.strip()
     if not keyword:
         raise click.BadParameter("enter non-empty text", param_hint="--query")

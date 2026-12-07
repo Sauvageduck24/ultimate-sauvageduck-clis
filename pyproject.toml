@@ -48,6 +48,8 @@ workshop-invoice = "clis.workshop_invoice.cli:cli"
 tire-compare = "clis.tire_compare.cli:cli"
 eu-recalls = "clis.eu_recalls.cli:cli"
 insurance-compare = "clis.insurance_compare.cli:cli"
+dtc = "clis.dtc.cli:cli"
+obd2 = "clis.obd2.cli:cli"
 
 [tool.setuptools]
 py-modules = ["duck_core"]

@@ -12,7 +12,7 @@ ROUTES = {"venta": "venta-viviendas", "alquiler": "alquiler-viviendas"}
 
 @click.group()
 def cli():
-    """Prepara consultas de Idealista y compara tus propios datos."""
+    """Prepare Idealista searches and compare your own data."""
 
 
 @cli.command()
@@ -21,10 +21,10 @@ def cli():
 @open_option
 @json_option
 def browse(operation, location, open_browser, as_json):
-    """Genera un enlace. Usa el identificador de zona de la URL oficial."""
+    """Generate a link using the area identifier from the official URL."""
     location = location.lower().strip()
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", location):
-        raise click.BadParameter("usa el identificador de zona de la URL oficial", param_hint="LOCATION")
+        raise click.BadParameter("use the area identifier from the official URL", param_hint="LOCATION")
     open_link(f"https://www.idealista.com/{ROUTES[operation]}/{location}/",
               as_json, open_browser, operation=operation, location=location)
 
@@ -34,7 +34,7 @@ def browse(operation, location, open_browser, as_json):
 @click.option("--sort", "sort_by", type=click.Choice(["price", "price-per-m2"]), default="price-per-m2")
 @json_option
 def compare(file, sort_by, as_json):
-    """Calcula y ordena el precio por m² a partir de un CSV propio."""
+    """Calculate and sort price per square meter from your own CSV."""
     entries = []
     for line, row in csv_rows(file, ("label", "price_eur", "area_m2")):
         price = decimal_field(row["price_eur"], "price_eur", line)

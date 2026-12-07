@@ -53,7 +53,7 @@ def daily_records(day, gazette):
     try:
         summary = payload["data"]["sumario"]
     except (KeyError, TypeError) as exc:
-        raise click.ClickException("La respuesta no contiene el sumario esperado.") from exc
+        raise click.ClickException("The response does not contain the expected summary.") from exc
     return records(summary)
 
 
@@ -61,14 +61,14 @@ def daily_records(day, gazette):
 @click.argument("identifier")
 @json_option
 def law(identifier, as_json):
-    """Consulta los metadatos de una norma por identificador BOE-A."""
+    """Query legal document metadata by BOE-A identifier."""
     identifier = identifier.upper()
     if not re.fullmatch(r"BOE-A-[0-9]{4}-[0-9]+", identifier):
-        raise click.BadParameter("usa el formato BOE-A-AAAA-N", param_hint="IDENTIFIER")
+        raise click.BadParameter("use the BOE-A-YYYY-N format", param_hint="IDENTIFIER")
     payload = public_json(f"{API}/legislacion-consolidada/id/{identifier}/metadatos")
     data = payload.get("data") if isinstance(payload, dict) else None
     if isinstance(data, list) and len(data) == 1:
         data = data[0]
     if not isinstance(data, dict):
-        raise click.ClickException("La respuesta no contiene los metadatos esperados.")
+        raise click.ClickException("The response does not contain the expected metadata.")
     emit(data, as_json)

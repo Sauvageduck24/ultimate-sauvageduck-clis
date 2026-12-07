@@ -11,16 +11,16 @@ def labels(value):
 
 @click.group()
 def cli():
-    """Compara primas, franquicias y exclusiones anotadas en tu propio CSV."""
+    """Compare premiums, deductibles, and exclusions in your own CSV."""
 
 
 @cli.command()
 @click.argument("file", type=input_file)
-@click.option("--require", "required", multiple=True, help="Coberturas a exigir literalmente.")
+@click.option("--require", "required", multiple=True, help="Coverage labels to require exactly.")
 @click.option("--sort", "sort_by", type=click.Choice(["premium", "deductible"]), default="premium")
 @json_option
 def compare(file, required, sort_by, as_json):
-    """Lista las ofertas que contienen todas las coberturas solicitadas."""
+    """List offers containing all requested coverage labels."""
     required_set = {value.casefold().strip() for value in required if value.strip()}
     rows = []
     for line, row in csv_rows(file, ("provider", "annual_eur", "deductible_eur"), optional=("coverage", "exclusions")):

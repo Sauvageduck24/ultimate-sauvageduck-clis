@@ -5,8 +5,8 @@ from duck_core import emit, json_option
 
 def amount(value):
     try: result=Decimal(value.replace(",","."))
-    except (InvalidOperation,AttributeError) as exc: raise click.BadParameter("usa una cantidad decimal no negativa") from exc
-    if not result.is_finite() or result<0: raise click.BadParameter("la cantidad debe ser finita y no negativa")
+    except (InvalidOperation,AttributeError) as exc: raise click.BadParameter("use a non-negative decimal amount") from exc
+    if not result.is_finite() or result<0: raise click.BadParameter("the amount must be finite and non-negative")
     return result
 @click.command()
 @click.option("--purchase", callback=lambda c,p,v:amount(v), required=True)
@@ -18,8 +18,8 @@ def amount(value):
 @click.option("--years", type=click.IntRange(1,60), required=True)
 @json_option
 def cli(purchase,resale,fuel_year,insurance_year,tax_year,maintenance_year,years,as_json):
-    """Calcula coste neto seg?n cifras aportadas; no estima impuestos ni costes legales."""
+    """Calculate net cost from user-provided figures; taxes and legal costs are not estimated."""
     fixed=purchase-resale
     operating=(fuel_year+insurance_year+tax_year+maintenance_year)*years
     emit({"years":years,"depreciation_eur":str(fixed),"operating_eur":str(operating),"total_eur":str(fixed+operating),"inputs_are_user_estimates":True},as_json)
-cli.help="Estima el coste de uso con importes introducidos por el usuario."
+cli.help="Estimate ownership costs from user-provided amounts."
