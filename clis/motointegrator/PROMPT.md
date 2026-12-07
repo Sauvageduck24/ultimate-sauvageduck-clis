@@ -1,0 +1,1 @@
+> Update `motointegrator` for **[requested change]**. Read this folder's `AGENTS.md`, `README.md`, and affected tests. Keep portal access manual and read-only, preserve JSON output, and do not scrape inventory or automate purchase actions.

@@ -43,38 +43,38 @@
 
 - [x] [obd2-cli](clis/obd2) | OBD-II | Inspect local OBD-II CSV logs and extract DTCs
 - [x] [dtc-cli](clis/dtc) | DTC lookup | Interpret common OBD-II codes offline
+- [x] [oscaro-cli](clis/oscaro) | Oscaro | Prepare manual domain search and compare local quotes
+- [x] [mister-auto-cli](clis/mister_auto) | Mister-Auto | Prepare manual domain search and compare local quotes
+- [x] [endado-cli](clis/endado) | Endado | Prepare manual domain search and compare local quotes
+- [x] [recambium-cli](clis/recambium) | Recambium | Prepare manual domain search and compare local quotes
+- [x] [recambioscoches-cli](clis/recambioscoches) | Recambioscoches.es | Prepare manual domain search and compare local quotes
+- [x] [motointegrator-cli](clis/motointegrator) | Motointegrator | Prepare manual domain search and compare local quotes
+- [x] [daparto-cli](clis/daparto) | DAPARTO | Prepare manual domain search and compare local quotes
+- [x] [spareto-cli](clis/spareto) | Spareto | Prepare manual domain search and compare local quotes
+- [x] [trodo-cli](clis/trodo) | Trodo | Prepare manual domain search and compare local quotes
+- [x] [tecdoc-cli](clis/tecdoc) | TecDoc | Prepare manual domain search and compare local quotes
+- [x] [7zap-cli](clis/seven_zap) | 7zap | Prepare manual domain search and compare local quotes
+- [x] [catcar-cli](clis/catcar) | Catcar | Prepare manual domain search and compare local quotes
+- [x] [nemigaparts-cli](clis/nemigaparts) | Nemiga Parts | Prepare manual domain search and compare local quotes
+- [x] [ilcats-cli](clis/ilcats) | ILCATS | Prepare manual domain search and compare local quotes
+- [x] [amayama-cli](clis/amayama) | Amayama | Prepare manual domain search and compare local quotes
+- [x] [rockauto-cli](clis/rockauto) | RockAuto | Prepare manual domain search and compare local quotes
+- [x] [servicebox-cli](clis/servicebox) | Peugeot Service Box | Prepare manual domain search and compare local quotes
+- [x] [mercedes-epc-cli](clis/mercedes_epc) | Mercedes-Benz EPC | Prepare manual domain search and compare local quotes
+- [x] [etka-cli](clis/etka) | ETKA | Prepare manual domain search and compare local quotes
+- [x] [fiat-eper-cli](clis/fiat_eper) | Fiat ePER | Prepare manual domain search and compare local quotes
+- [x] [microcat-cli](clis/microcat) | Microcat | Prepare manual domain search and compare local quotes
+- [x] [mannfilter-cli](clis/mannfilter) | MANN-FILTER | Prepare manual domain search and compare local quotes
+- [x] [mahle-cli](clis/mahle) | MAHLE | Prepare manual domain search and compare local quotes
+- [x] [bosch-parts-cli](clis/bosch_parts) | Bosch Aftermarket | Prepare manual domain search and compare local quotes
+- [x] [febi-cli](clis/febi) | Febi Bilstein | Prepare manual domain search and compare local quotes
+- [x] [brembo-cli](clis/brembo) | Brembo | Prepare manual domain search and compare local quotes
+- [x] [ngk-cli](clis/ngk) | NGK Spark Plugs | Prepare manual domain search and compare local quotes
+- [x] [liquimoly-cli](clis/liquimoly) | LIQUI MOLY | Prepare manual domain search and compare local quotes
+- [x] [motul-cli](clis/motul) | MOTUL | Prepare manual domain search and compare local quotes
+- [x] [castrol-cli](clis/castrol) | Castrol | Prepare manual domain search and compare local quotes
 ## Pending
 ## AUTOMOTIVE: PARTS AND CATALOGS
-- [ ] oscaro-cli | Oscaro | Compare parts by OEM reference
-- [ ] misterauto-cli | Mister-Auto | Query prices and availability
-- [ ] endado-cli | Endado | Search spare parts and equivalents
-- [ ] recambium-cli | Recambium | Query references and deals
-- [ ] recambioscoches-cli | Recambioscoches.es | Search parts for vehicle
-- [ ] motointegrator-cli | Motointegrator | Compare spare parts international
-- [ ] daparto-cli | Daparto | Compare prices between distributors
-- [ ] spareto-cli | Spareto | Search references and manufacturers
-- [ ] trodo-cli | Trodo | Compare parts compatible
-- [ ] tecdoc-cli | TecDoc | Query catalog and equivalents
-- [ ] 7zap-cli | 7zap | Query catalogs of manufacturers
-- [ ] catcar-cli | Catcar | Search diagrams and references
-- [ ] nemigaparts-cli | Nemiga Parts | Query parts diagrams OEM
-- [ ] ilcats-cli | ILCATS | Query catalogs of parts
-- [ ] amayama-cli | Amayama | Search spare parts original japoneses
-- [ ] rockauto-cli | RockAuto | Compare spare parts international
-- [ ] servicebox-cli | Peugeot / Citroen | Query repair documentation and parts
-- [ ] mercedes-epc-cli | Mercedes-Benz | Query references and parts diagrams
-- [ ] etka-cli | Volkswagen Group | Query parts original VAG
-- [ ] fiat-eper-cli | Fiat / Alfa Romeo | Query references original
-- [ ] microcat-cli | Microcat | Query catalogs OEM
-- [ ] mannfilter-cli | MANN-FILTER | Identify filters compatible
-- [ ] mahle-cli | MAHLE | Search filters and components
-- [ ] bosch-parts-cli | Bosch | Search references and equivalents
-- [ ] febi-cli | Febi Bilstein | Query compatibility of parts
-- [ ] brembo-cli | Brembo | Identify brake discs and pads
-- [ ] ngk-cli | NGK | Search bujias and glow plugs
-- [ ] liquimoly-cli | Liqui Moly | Identify lubricants recommended
-- [ ] motul-cli | Motul | Query oils and specifications
-- [ ] castrol-cli | Castrol | Search lubricants by engine
 ## AUTOMOTIVE: SALVAGE AND USED GOODS
 - [ ] recambioverde-cli | Recambio Verde | Search parts of salvage
 - [ ] desguaceslatorre-cli | Desguaces La Torre | Query stock of parts
