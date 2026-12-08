@@ -1,0 +1,3 @@
+# FORScan CLI skill
+
+Use `forscan inspect FILE --json` to summarize an authorized local report. Treat output as a clue for a qualified technician, never as a diagnosis.

@@ -1,0 +1,1 @@
+> Update `mercedes-wis` for **[requested change]**. Read this folder's `AGENTS.md`, `README.md`, and affected tests. Keep processing local and read-only, preserve JSON output, and do not bypass tool licensing or vehicle protections.

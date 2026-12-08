@@ -48,6 +48,32 @@ def daily(day, gazette, contains, as_json):
     emit(output, as_json)
 
 
+@cli.command("range")
+@click.argument("start", callback=as_date)
+@click.argument("end", callback=as_date)
+@click.option("--gazette", type=click.Choice(["boe", "borme"]), default="boe", show_default=True)
+@click.option("--contains", help="Filter title terms without accent sensitivity.")
+@json_option
+def date_range(start, end, gazette, contains, as_json):
+    """List official BOE/BORME notices across a range of at most 31 days."""
+    from datetime import timedelta
+    import time
+    if end < start:
+        raise click.BadParameter("end date must be on or after start date", param_hint="END")
+    if (end - start).days > 30:
+        raise click.BadParameter("range cannot exceed 31 calendar days")
+    terms = normalize(contains or "").split()
+    output = []
+    day = start
+    while day <= end:
+        output.extend({**row, "date": day.isoformat()} for row in daily_records(day, gazette)
+                      if all(term in normalize(row["title"]) for term in terms))
+        day += timedelta(days=1)
+        if day <= end:
+            time.sleep(0.25)
+    emit(output, as_json)
+
+
 def daily_records(day, gazette):
     payload = public_json(f"{API}/{gazette}/sumario/{day:%Y%m%d}")
     try:

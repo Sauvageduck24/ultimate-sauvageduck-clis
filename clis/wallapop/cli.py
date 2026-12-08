@@ -87,6 +87,56 @@ def watch_list(db, as_json):
     emit(rows, as_json)
 
 
+@watch.command("alert")
+@click.argument("file", type=click.Path(exists=True, dir_okay=False, readable=True, path_type=Path))
+@json_option
+@click.pass_obj
+def alert_matches(db, file, as_json):
+    """Match a locally supplied authorized listing snapshot against saved searches."""
+    import csv
+    from urllib.parse import parse_qs
+    try:
+        with file.open(encoding="utf-8-sig", newline="") as stream:
+            reader = csv.DictReader(stream)
+            if not {"id", "title", "price_eur", "url"}.issubset(reader.fieldnames or []):
+                raise click.ClickException("CSV requires id,title,price_eur,url columns.")
+            listings = list(reader)
+    except click.ClickException:
+        raise
+    except (OSError, UnicodeError, csv.Error) as exc:
+        raise click.ClickException("Could not read UTF-8 listing snapshot.") from exc
+    matches = []
+    try:
+        db.parent.mkdir(parents=True, exist_ok=True)
+        with closing(sqlite3.connect(db)) as conn, conn:
+            conn.execute("CREATE TABLE IF NOT EXISTS searches (name TEXT PRIMARY KEY, url TEXT NOT NULL)")
+            conn.execute("CREATE TABLE IF NOT EXISTS listing_matches (watch TEXT NOT NULL, item_id TEXT NOT NULL, title TEXT NOT NULL, price_eur REAL NOT NULL, url TEXT NOT NULL, PRIMARY KEY (watch, item_id))")
+            searches = list(conn.execute("SELECT name, url FROM searches ORDER BY name"))
+            for name, search in searches:
+                params = parse_qs(urlsplit(search).query)
+                terms = params.get("keywords", [""])[0].casefold().split()
+                minimum = float(params.get("min_sale_price", ["0"])[0] or 0)
+                maximum = float(params.get("max_sale_price", ["inf"])[0] or "inf")
+                for row in listings:
+                    try:
+                        price = float(row["price_eur"])
+                    except (ValueError, TypeError) as exc:
+                        raise click.ClickException("Listing prices must be numeric.") from exc
+                    if not all(term in row["title"].casefold() for term in terms) or not minimum <= price <= maximum:
+                        continue
+                    parsed = urlsplit(row["url"])
+                    if parsed.scheme != "https" or parsed.hostname not in {"es.wallapop.com", "www.wallapop.com", "wallapop.com"}:
+                        continue
+                    previous = conn.execute("SELECT title, price_eur, url FROM listing_matches WHERE watch=? AND item_id=?", (name, row["id"])).fetchone()
+                    state = "new" if previous is None else "modified" if previous != (row["title"], price, row["url"]) else "unchanged"
+                    conn.execute("INSERT OR REPLACE INTO listing_matches VALUES (?, ?, ?, ?, ?)", (name, row["id"], row["title"], price, row["url"]))
+                    if state != "unchanged":
+                        matches.append({"watch": name, "id": row["id"], "title": row["title"], "price_eur": price, "url": row["url"], "change": state})
+    except (sqlite3.Error, OSError, ValueError) as exc:
+        raise click.ClickException("Could not read saved searches or listing prices.") from exc
+    emit({"matches": matches, "count": len(matches), "new_count": sum(row["change"] == "new" for row in matches), "modified_count": sum(row["change"] == "modified" for row in matches), "source": "user-supplied listing snapshot", "note": "Compares local snapshots; no website is polled. Supply an authorized export or manually collected snapshot."}, as_json)
+
+
 @cli.command()
 @click.argument("url")
 @open_option

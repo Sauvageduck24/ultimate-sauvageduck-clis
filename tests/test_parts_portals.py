@@ -67,3 +67,81 @@ def test_manufacturer_catalog_search_links():
         data = json.loads(result.output)
         assert data["mode"] == "manual_domain_search"
         assert data["portal_url"].startswith("https://")
+
+
+def test_salvage_marketplace_search_links():
+    modules = ["recambioverde", "desguaceslatorre", "desguacesmelli", "rodes",
+               "bparts", "opisto", "proxyparts", "autoparts24", "milanuncios", "ebay_motors"]
+    runner = CliRunner()
+    for module in modules:
+        command = importlib.import_module(f"clis.{module}.cli").cli
+        result = runner.invoke(command, ["search", "W124 headlight", "--json"])
+        assert result.exit_code == 0, result.output
+        data = json.loads(result.output)
+        assert data["mode"] == "manual_domain_search"
+        assert data["portal_url"].startswith("https://")
+
+
+def test_vehicle_and_auction_portal_search_links():
+    modules = ["autocasion", "motorflash", "flexicar", "ocasionplus", "clicars",
+               "compramostucoche", "copart", "iaai", "bca", "autorola"]
+    runner = CliRunner()
+    for module in modules:
+        command = importlib.import_module(f"clis.{module}.cli").cli
+        result = runner.invoke(command, ["search", "vehicle search", "--json"])
+        assert result.exit_code == 0, result.output
+        data = json.loads(result.output)
+        assert data["mode"] == "manual_domain_search"
+        assert data["portal_url"].startswith("https://")
+
+
+def test_insurer_portal_search_links():
+    modules = ["mapfre", "mutua", "lineadirecta", "axa", "allianz", "allianzdirect",
+               "verti", "directseguros", "reale", "generali"]
+    runner = CliRunner()
+    for module in modules:
+        command = importlib.import_module(f"clis.{module}.cli").cli
+        result = runner.invoke(command, ["search", "coverage options", "--json"])
+        assert result.exit_code == 0, result.output
+        data = json.loads(result.output)
+        assert data["mode"] == "manual_domain_search"
+        assert data["portal_url"].startswith("https://")
+
+
+def test_second_insurer_batch_search_links():
+    modules = ["zurich", "occident", "pelayo", "balumba", "qualitasauto", "prima",
+               "santalucia", "caser", "helvetia", "fiatc"]
+    runner = CliRunner()
+    for module in modules:
+        command = importlib.import_module(f"clis.{module}.cli").cli
+        result = runner.invoke(command, ["search", "vehicle policy", "--json"])
+        assert result.exit_code == 0, result.output
+        data = json.loads(result.output)
+        assert data["mode"] == "manual_domain_search"
+        assert data["portal_url"].startswith("https://")
+
+
+def test_specialty_insurer_portal_search_links():
+    modules = ["arag", "racc", "race", "tuio", "cleverea", "sanitas", "adeslas",
+               "asisa", "dkv", "heymondo"]
+    runner = CliRunner()
+    for module in modules:
+        command = importlib.import_module(f"clis.{module}.cli").cli
+        result = runner.invoke(command, ["search", "coverage options", "--json"])
+        assert result.exit_code == 0, result.output
+        data = json.loads(result.output)
+        assert data["mode"] == "manual_domain_search"
+        assert data["portal_url"].startswith("https://")
+
+
+def test_comparison_portal_search_links():
+    modules = ["iati", "intermundial", "acierto", "kelisto", "check24", "roams",
+               "seguroses", "isalud", "selectra", "helpmycash"]
+    runner = CliRunner()
+    for module in modules:
+        command = importlib.import_module(f"clis.{module}.cli").cli
+        result = runner.invoke(command, ["search", "insurance comparison", "--json"])
+        assert result.exit_code == 0, result.output
+        data = json.loads(result.output)
+        assert data["mode"] == "manual_domain_search"
+        assert data["portal_url"].startswith("https://")

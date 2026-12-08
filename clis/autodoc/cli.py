@@ -40,6 +40,20 @@ def search(oem, query, open_browser, as_json):
     open_link(catalog_url(keyword), as_json, open_browser, keyword=keyword)
 
 
+@cli.command("vehicle-search")
+@click.option("--make", required=True)
+@click.option("--model", required=True)
+@click.option("--year", required=True, type=click.IntRange(1900, 2100))
+@click.option("--engine", default="", help="Optional engine identifier.")
+@json_option
+def vehicle_search(make, model, year, engine, as_json):
+    """Build a manual vehicle/part search; does not certify compatibility."""
+    from urllib.parse import quote_plus
+    query = " ".join(part for part in (make.strip(), model.strip(), str(year), engine.strip()) if part)
+    url = "https://www.google.com/search?q=" + quote_plus(f"site:autodoc.es {query}")
+    emit({"query": query, "url": url, "mode": "manual_vehicle_search", "note": "Confirm exact engine, OE reference, fitment, and price with the seller."}, as_json)
+
+
 @cli.command()
 @click.argument("references", nargs=-1, required=True)
 @json_option
